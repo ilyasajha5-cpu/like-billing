@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1795950663309-436","29/11/2026","18:11:03","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795949962587-825","29/11/2026","17:59:22","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 11-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 11-2026"
 "LOG-1795949678861-940","29/11/2026","17:54:38","ILYAS","ILYAS","Super Admin","EDIT","Catatan Pengeluaran","19-11-2026 (November 2026)","Edit bon Rp 50.000 — ERVAN BON (beli token rumah situbondo)"
 "LOG-1795949675742-731","29/11/2026","17:54:35","ILYAS","ILYAS","Super Admin","EDIT","Catatan Pengeluaran","21-11-2026 (November 2026)","Edit bon Rp 25.000 — ERVAN BON (bayari cod)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158414377-462","20/11/2026","14:06:54","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG132 - BUK RAFI AJUNGTENGAH","Ubah status tagihan BUK RAFI AJUNGTENGAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158413417-999","20/11/2026","14:06:53","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG130 - BUK FAREL AJUNGTENGAH","Ubah status tagihan BUK FAREL AJUNGTENGAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158412515-574","20/11/2026","14:06:52","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG129 - BUK DEVA AJUNGTENGAH","Ubah status tagihan BUK DEVA AJUNGTENGAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158411730-211","20/11/2026","14:06:51","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG128 - BUK ANGGUN AJUNGTENGAH","Ubah status tagihan BUK ANGGUN AJUNGTENGAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
