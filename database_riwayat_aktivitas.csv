@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1795915411873-192","29/11/2026","08:23:31","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795915403469-756","29/11/2026","08:23:23","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","29-11-2026 (November 2026)","Tambah pengeluaran Rp 200.000 — Sedekah ke mbah ji utara"
 "LOG-1795915388461-303","29/11/2026","08:23:08","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","29-11-2026 (November 2026)","Tambah pengeluaran Rp 500.000 — Sedekah ke ibu utara"
 "LOG-1795915370902-257","29/11/2026","08:22:50","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","29-11-2026 (November 2026)","Tambah pengeluaran Rp 200.000 — Ongkos mobil anam nganter ibu ke pondok adit"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158385305-343","20/11/2026","14:06:25","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG096 - MAS AGUS AJUNGSELATAN","Ubah status tagihan MAS AGUS AJUNGSELATAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158384577-969","20/11/2026","14:06:24","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG095 - LUT AJUNGSELATAN","Ubah status tagihan LUT AJUNGSELATAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158383921-914","20/11/2026","14:06:23","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG094 - LEK SAMSUL SELATAN","Ubah status tagihan LEK SAMSUL SELATAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158383217-365","20/11/2026","14:06:23","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG093 - JAROT AJUNGSELATAN","Ubah status tagihan JAROT AJUNGSELATAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
