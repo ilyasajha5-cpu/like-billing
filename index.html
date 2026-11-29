@@ -1645,7 +1645,13 @@
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
                     <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
                         <div class="px-4 py-3 bg-amber-400 text-slate-950 font-black text-xs flex items-center justify-between">
-                            <span>TOTAL PSB BULAN INI</span>
+                            <div class="flex flex-wrap items-center gap-3">
+                                <span id="gaji-psb-period-title">TOTAL PSB BULAN SEBELUMNYA</span>
+                                <label class="inline-flex items-center gap-1.5 text-[10px] font-extrabold normal-case cursor-pointer">
+                                    <input type="checkbox" id="gaji-manual-psb-toggle" onchange="toggleGajiManualPSB(this.checked)" class="w-3.5 h-3.5 accent-slate-900">
+                                    Edit Manual PSB
+                                </label>
+                            </div>
                             <span id="gaji-total-psb-badge" class="px-2.5 py-0.5 bg-slate-900 text-amber-300 rounded-lg">0 ORANG</span>
                         </div>
                         <table class="w-full text-xs text-left">
@@ -1729,7 +1735,16 @@
                     <div class="flex flex-wrap items-center gap-2.5 flex-1">
                         <div class="relative flex-1 min-w-[220px] max-w-md">
                             <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-                            <input type="text" id="pengeluaran-search" oninput="pengeluaranPage=1; renderPengeluaranView()" placeholder="Cari keterangan pengeluaran, tanggal, atau nominal..." class="w-full pl-10 pr-3.5 py-2 rounded-xl border border-slate-300 outline-none focus:border-blue-600">
+                            <input type="text" id="pengeluaran-search" oninput="pengeluaranPage=1; renderPengeluaranView()" placeholder="Cari keterangan, tanggal, nominal, atau jenis..." class="w-full pl-10 pr-3.5 py-2 rounded-xl border border-slate-300 outline-none focus:border-blue-600">
+                        </div>
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="font-extrabold text-slate-700">Jenis:</span>
+                            <select id="pengeluaran-jenis-filter" onchange="pengeluaranPage=1; renderPengeluaranView()" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                                <option value="ALL" selected>Semua Catatan Pengeluaran</option>
+                                <option value="PENGELUARAN">Pengeluaran</option>
+                                <option value="HUTANG">Hutang</option>
+                                <option value="BON">Bon</option>
+                            </select>
                         </div>
                         <div class="flex items-center gap-2">
                             <span class="font-extrabold text-slate-700">Periode:</span>
@@ -1746,7 +1761,7 @@
                         </div>
                     </div>
                     <div class="px-4 py-2 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 font-black">
-                        Total Pengeluaran Periode Ini: <span id="pengeluaran-total-rp">Rp 0</span>
+                        Total Nominal Catatan Periode Ini: <span id="pengeluaran-total-rp">Rp 0</span>
                     </div>
                 </div>
 
@@ -1762,7 +1777,8 @@
                                     <th class="px-4 py-3 font-extrabold w-12 text-center">No</th>
                                     <th class="px-4 py-3 font-extrabold">Tanggal Pengeluaran</th>
                                     <th class="px-4 py-3 font-extrabold text-center">Periode (Bulan &amp; Tahun)</th>
-                                    <th class="px-4 py-3 font-extrabold">Keterangan Pengeluaran</th>
+                                    <th class="px-4 py-3 font-extrabold text-center">Jenis</th>
+                                    <th class="px-4 py-3 font-extrabold">Keterangan</th>
                                     <th class="px-4 py-3 font-extrabold text-right">Nominal (Rp)</th>
                                     <th class="px-4 py-3 font-extrabold text-center w-28">Aksi</th>
                                 </tr>
@@ -2910,6 +2926,20 @@
                         </select>
                     </div>
                 </div>
+                <div class="space-y-1.5">
+                    <label class="font-bold text-slate-700">Jenis Catatan *</label>
+                    <div class="grid grid-cols-3 gap-2 rounded-xl border border-slate-200 bg-slate-50 p-2">
+                        <label class="flex items-center gap-1.5 rounded-lg bg-white px-2.5 py-2 font-extrabold text-slate-700 cursor-pointer">
+                            <input type="checkbox" id="pengeluaran-jenis-pengeluaran" checked onchange="handlePengeluaranJenisCheckbox('PENGELUARAN', this.checked)" class="w-4 h-4 accent-rose-600"> Pengeluaran
+                        </label>
+                        <label class="flex items-center gap-1.5 rounded-lg bg-white px-2.5 py-2 font-extrabold text-slate-700 cursor-pointer">
+                            <input type="checkbox" id="pengeluaran-jenis-hutang" onchange="handlePengeluaranJenisCheckbox('HUTANG', this.checked)" class="w-4 h-4 accent-amber-600"> Hutang
+                        </label>
+                        <label class="flex items-center gap-1.5 rounded-lg bg-white px-2.5 py-2 font-extrabold text-slate-700 cursor-pointer">
+                            <input type="checkbox" id="pengeluaran-jenis-bon" onchange="handlePengeluaranJenisCheckbox('BON', this.checked)" class="w-4 h-4 accent-blue-600"> Bon
+                        </label>
+                    </div>
+                </div>
                 <div class="space-y-1">
                     <label class="font-bold text-slate-700">Nominal Pengeluaran (Rp) *</label>
                     <input type="text" id="pengeluaran-nominal" required oninput="formatInputRibuan(this)" placeholder="Contoh: 150.000" class="w-full px-3.5 py-2 rounded-xl border border-rose-300 font-black text-right text-rose-700">
@@ -3254,7 +3284,9 @@
                 { nama: "", pokok: 0, freelance: 0, bonus: 0, bonusPsbManual: 0, bon: 0, tanpaAbsen: 0 },
                 { nama: "", pokok: 0, freelance: 0, bonus: 0, bonusPsbManual: 0, bon: 0, tanpaAbsen: 0 }
             ],
-            telatCounts: { RENDI: 4, AREP: 6, FERDI: 3, ERVAN: 2, TIAR: 4 }
+            telatCounts: { RENDI: 4, AREP: 6, FERDI: 3, ERVAN: 2, TIAR: 4 },
+            psbManualEnabled: false,
+            psbManualPoints: {}
         };
 
         // ==================== HELPER ANGKA, TANGGAL & STORAGE ====================
@@ -3359,7 +3391,11 @@
         let allPSB = loadValidArrayFromStorage("like_billing_psb", DEFAULT_PSB_DATA);
         let allOff = loadValidArrayFromStorage("like_billing_off", DEFAULT_OFF_DATA);
         let allJanjiBayar = loadValidArrayFromStorage("like_billing_janji_bayar", []);
-        let allPengeluaran = loadValidArrayFromStorage("like_billing_pengeluaran", []);
+        let allPengeluaran = loadValidArrayFromStorage("like_billing_pengeluaran", []).map(item => ({
+            ...item,
+            jenis: ["PENGELUARAN", "HUTANG", "BON"].includes(String(item.jenis || "").toUpperCase())
+                ? String(item.jenis).toUpperCase() : "PENGELUARAN"
+        }));
         let allActivityLogs = loadValidArrayFromStorage("like_billing_activity_logs", []);
         let allGangguanISP = JSON.parse(localStorage.getItem("like_billing_gg_isp") || "[]");
         if (!Array.isArray(allGangguanISP)) allGangguanISP = [];
@@ -6679,6 +6715,8 @@
             if (!Array.isArray(state.rows)) state.rows = [];
             if (!Array.isArray(state.manualRows)) state.manualRows = [];
             if (!state.telatCounts || typeof state.telatCounts !== "object") state.telatCounts = {};
+            if (typeof state.psbManualEnabled !== "boolean") state.psbManualEnabled = false;
+            if (!state.psbManualPoints || typeof state.psbManualPoints !== "object" || Array.isArray(state.psbManualPoints)) state.psbManualPoints = {};
 
             const syncedRows = allPetugas.map(ptg => {
                 const upName = ptg.nama.toUpperCase();
@@ -6725,15 +6763,77 @@
             return { map: res, totalPsbOrang };
         }
 
+        // Khusus menu Gaji Tim: bonus PSB dihitung dari periode satu bulan sebelumnya.
+        // Menu lain tetap menggunakan getTechnicianPSBBonusMap() dengan periode aslinya.
+        function getGajiTechnicianPSBBonusMap(m, y, state = null) {
+            const monthNum = parseInt(m, 10) || 1;
+            const yearNum = parseInt(y, 10) || new Date().getFullYear();
+            const prevDate = new Date(yearNum, monthNum - 2, 1);
+            const prevMonth = String(prevDate.getMonth() + 1).padStart(2, "0");
+            const prevYear = String(prevDate.getFullYear());
+            const automatic = getTechnicianPSBBonusMap(prevMonth, prevYear);
+            const result = { ...automatic.map };
+
+            if (state?.psbManualEnabled) {
+                allPetugas.forEach(ptg => {
+                    const upName = ptg.nama.toUpperCase();
+                    const base = automatic.map[upName] || { poin: 0, rate: parseNumber(ptg.bonusRate) || parseNumber(appConfig.psbBonusRate || 20000) };
+                    const poin = Math.max(0, parseInt(state.psbManualPoints?.[upName] ?? base.poin, 10) || 0);
+                    result[upName] = { poin, rate: base.rate, bonus: poin * base.rate };
+                });
+            }
+
+            return {
+                map: result,
+                totalPsbOrang: automatic.totalPsbOrang,
+                sourceMonth: prevMonth,
+                sourceYear: prevYear
+            };
+        }
+
+        function toggleGajiManualPSB(enabled) {
+            const key = getActiveGajiPeriodKey();
+            const state = ensureSyncedGajiState(key);
+            if (enabled) {
+                const m = document.getElementById("gaji-month")?.value || getCurrentPeriodMonth();
+                const y = document.getElementById("gaji-year")?.value || getCurrentPeriodYear();
+                const automatic = getGajiTechnicianPSBBonusMap(m, y, { psbManualEnabled: false });
+                allPetugas.forEach(ptg => {
+                    const name = ptg.nama.toUpperCase();
+                    if (state.psbManualPoints[name] === undefined) {
+                        state.psbManualPoints[name] = automatic.map[name]?.poin || 0;
+                    }
+                });
+            }
+            state.psbManualEnabled = !!enabled;
+            monthlyGajiStore[key] = state;
+            triggerAutoSave("database_gaji_dan_users.csv", true);
+            renderGajiView();
+        }
+
+        function onGajiPSBManualInput(technicianName, value) {
+            const key = getActiveGajiPeriodKey();
+            const state = ensureSyncedGajiState(key);
+            state.psbManualEnabled = true;
+            state.psbManualPoints[technicianName] = Math.max(0, parseInt(value || "0", 10) || 0);
+            monthlyGajiStore[key] = state;
+            triggerAutoSave("database_gaji_dan_users.csv");
+            renderGajiView();
+        }
+
         function renderGajiView() {
             const m = document.getElementById("gaji-month")?.value || getCurrentPeriodMonth();
             const y = document.getElementById("gaji-year")?.value || getCurrentPeriodYear();
             const key = `${m}-${y}`;
             const state = ensureSyncedGajiState(key);
-            const { map: psbMap, totalPsbOrang } = getTechnicianPSBBonusMap(m, y);
+            const { map: psbMap, totalPsbOrang, sourceMonth, sourceYear } = getGajiTechnicianPSBBonusMap(m, y, state);
             const dendaRate = parseNumber(appConfig.telatDendaRp || 10000);
 
             document.getElementById("gaji-total-psb-badge").textContent = `${totalPsbOrang} ORANG`;
+            const manualPsbToggle = document.getElementById("gaji-manual-psb-toggle");
+            if (manualPsbToggle) manualPsbToggle.checked = !!state.psbManualEnabled;
+            const psbTitle = document.getElementById("gaji-psb-period-title");
+            if (psbTitle) psbTitle.textContent = `TOTAL PSB BULAN SEBELUMNYA (${MONTH_NAMES_ID[sourceMonth] || sourceMonth} ${sourceYear})`;
             let sumPsbBonus = 0;
             const psbBody = document.getElementById("gaji-psb-tbody");
             if (psbBody) {
@@ -6744,7 +6844,9 @@
                     return `
                         <tr>
                             <td class="px-3.5 py-2 font-extrabold text-slate-900">${escapeHTML(upName)}</td>
-                            <td class="px-3.5 py-2 text-center font-bold">${info.poin}</td>
+                            <td class="px-3.5 py-2 text-center font-bold">${state.psbManualEnabled
+                                ? `<input type="number" min="0" step="1" value="${info.poin}" onchange="onGajiPSBManualInput('${escapeHTML(upName)}', this.value)" class="w-16 px-2 py-1 rounded-lg border border-amber-300 text-center font-extrabold">`
+                                : info.poin}</td>
                             <td class="px-3.5 py-2 text-right text-slate-600">${formatRibuan(info.rate)}</td>
                             <td class="px-3.5 py-2 text-right font-extrabold text-orange-600">${formatRibuan(info.bonus)}</td>
                         </tr>
@@ -6861,7 +6963,7 @@
             const y = document.getElementById("gaji-year")?.value || getCurrentPeriodYear();
             const key = `${m}-${y}`;
             const state = ensureSyncedGajiState(key);
-            const { map: psbMap } = getTechnicianPSBBonusMap(m, y);
+            const { map: psbMap } = getGajiTechnicianPSBBonusMap(m, y, state);
 
             if (field === "nama") {
                 state.manualRows[idx].nama = el.value.toUpperCase();
@@ -6910,7 +7012,7 @@
             const y = document.getElementById("gaji-year")?.value || getCurrentPeriodYear();
             const key = `${m}-${y}`;
             const state = ensureSyncedGajiState(key);
-            const { map: psbMap } = getTechnicianPSBBonusMap(m, y);
+            const { map: psbMap } = getGajiTechnicianPSBBonusMap(m, y, state);
 
             let totPokok = 0, totFree = 0, totBonus = 0, totPsb = 0, totBon = 0, totPot = 0, totBersih = 0;
 
@@ -6992,6 +7094,8 @@
             cloned.rows.forEach(r => { r.bon = 0; r.tanpaAbsen = 0; });
             cloned.manualRows.forEach(mr => { mr.bon = 0; mr.tanpaAbsen = 0; });
             cloned.telatCounts = {};
+            cloned.psbManualEnabled = false;
+            cloned.psbManualPoints = {};
             monthlyGajiStore[curKey] = cloned;
             recordUserActivity("TAMBAH", "Gaji Tim", `Periode ${curKey}`, `Menyalin gaji pokok tim dari periode ${prevKey} ke ${curKey}`);
             renderGajiView();
@@ -7025,6 +7129,8 @@
                         { nama: "", pokok: 0, freelance: 0, bonus: 0, bonusPsbManual: 0, bon: 0, tanpaAbsen: 0 }
                     ];
                     state.telatCounts = {};
+                    state.psbManualEnabled = false;
+                    state.psbManualPoints = {};
                     allPetugas.forEach(p => {
                         state.telatCounts[p.nama.toUpperCase()] = 0;
                     });
@@ -7070,6 +7176,7 @@
             const q = (document.getElementById("pengeluaran-search")?.value || "").toLowerCase();
             const pMonth = document.getElementById("pengeluaran-month")?.value || getCurrentPeriodMonth();
             const pYear = document.getElementById("pengeluaran-year")?.value || getCurrentPeriodYear();
+            const pJenis = document.getElementById("pengeluaran-jenis-filter")?.value || "ALL";
             const periodTitle = pMonth === "ALL" ? `Semua Bulan ${pYear}` : `${MONTH_NAMES_ID[pMonth] || pMonth} ${pYear}`;
 
             const badgeEl = document.getElementById("pengeluaran-period-badge");
@@ -7079,20 +7186,21 @@
 
             const filtered = allPengeluaran.map((item, idx) => ({ ...item, _idx: idx }))
                 .filter(item => matchesPengeluaranPeriodFilter(item, pMonth, pYear))
-                .filter(item => !q || [item.tanggal, item.keterangan, String(item.nominal || ""), MONTH_NAMES_ID[item.bulan] || ""].some(v => String(v || "").toLowerCase().includes(q)))
+                .filter(item => pJenis === "ALL" || String(item.jenis || "PENGELUARAN").toUpperCase() === pJenis)
+                .filter(item => !q || [item.tanggal, item.keterangan, String(item.nominal || ""), MONTH_NAMES_ID[item.bulan] || "", getPengeluaranJenisLabel(item.jenis)].some(v => String(v || "").toLowerCase().includes(q)))
                 .sort(sortPengeluaranNewestFirst);
 
             const totalNominal = filtered.reduce((s, it) => s + parseNumber(it.nominal), 0);
             const totalEl = document.getElementById("pengeluaran-total-rp");
             if (totalEl) totalEl.textContent = `Rp ${formatRibuan(totalNominal)}`;
             const countEl = document.getElementById("pengeluaran-count-label");
-            if (countEl) countEl.textContent = `${filtered.length} Pengeluaran (${periodTitle})`;
+            if (countEl) countEl.textContent = `${filtered.length} Catatan (${periodTitle})`;
 
             const tbody = document.getElementById("pengeluaran-tbody");
             if (!tbody) return;
 
             if (filtered.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="6" class="px-4 py-8 text-center text-slate-400 font-semibold">Belum ada catatan pengeluaran pada periode ${escapeHTML(periodTitle)}. Klik <b>+ Tambah Pengeluaran</b>.</td></tr>`;
+                tbody.innerHTML = `<tr><td colspan="7" class="px-4 py-8 text-center text-slate-400 font-semibold">Belum ada catatan pada filter/periode ${escapeHTML(periodTitle)}. Klik <b>+ Tambah Pengeluaran</b>.</td></tr>`;
                 renderPaginationBar("pengeluaran-pagination", 1, pengeluaranPageSize, 0, "setPengeluaranPage", "setPengeluaranPageSize");
                 return;
             }
@@ -7111,6 +7219,9 @@
                         <td class="px-4 py-3 text-center">
                             <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-bold text-[11px]">${escapeHTML(perLabel)}</span>
                         </td>
+                        <td class="px-4 py-3 text-center">
+                            <span class="px-2.5 py-1 rounded-lg ${String(item.jenis || "PENGELUARAN").toUpperCase() === "HUTANG" ? "bg-amber-100 text-amber-800" : String(item.jenis || "PENGELUARAN").toUpperCase() === "BON" ? "bg-blue-100 text-blue-800" : "bg-rose-100 text-rose-800"} font-extrabold text-[10px]">${escapeHTML(getPengeluaranJenisLabel(item.jenis))}</span>
+                        </td>
                         <td class="px-4 py-3 font-semibold text-slate-800">${escapeHTML(item.keterangan || "-")}</td>
                         <td class="px-4 py-3 text-right font-black text-rose-700 whitespace-nowrap">Rp ${formatRibuan(item.nominal)}</td>
                         <td class="px-4 py-3 text-center">
@@ -7127,6 +7238,39 @@
             scheduleLucideIcons(tbody);
         }
 
+        function getPengeluaranJenisLabel(jenis) {
+            const value = String(jenis || "PENGELUARAN").toUpperCase();
+            return value === "HUTANG" ? "Hutang" : value === "BON" ? "Bon" : "Pengeluaran";
+        }
+
+        function setPengeluaranJenisUI(jenis = "PENGELUARAN") {
+            const value = ["PENGELUARAN", "HUTANG", "BON"].includes(String(jenis).toUpperCase()) ? String(jenis).toUpperCase() : "PENGELUARAN";
+            const ids = {
+                PENGELUARAN: "pengeluaran-jenis-pengeluaran",
+                HUTANG: "pengeluaran-jenis-hutang",
+                BON: "pengeluaran-jenis-bon"
+            };
+            Object.entries(ids).forEach(([key, id]) => {
+                const input = document.getElementById(id);
+                if (input) input.checked = key === value;
+            });
+        }
+
+        function handlePengeluaranJenisCheckbox(jenis, checked) {
+            if (checked) {
+                setPengeluaranJenisUI(jenis);
+            } else {
+                const selected = document.querySelector('#pengeluaran-form input[id^="pengeluaran-jenis-"]:checked');
+                if (!selected) setPengeluaranJenisUI(jenis);
+            }
+        }
+
+        function getSelectedPengeluaranJenis() {
+            if (document.getElementById("pengeluaran-jenis-hutang")?.checked) return "HUTANG";
+            if (document.getElementById("pengeluaran-jenis-bon")?.checked) return "BON";
+            return "PENGELUARAN";
+        }
+
         function openPengeluaranModal(idx = -1) {
             document.getElementById("pengeluaran-edit-index").value = idx;
             document.getElementById("pengeluaran-modal-title").textContent = idx >= 0 ? "Edit Catatan Pengeluaran" : "Tambah Catatan Pengeluaran";
@@ -7141,6 +7285,7 @@
                 setSelectValueSafely("pengeluaran-inp-year", it.tahun || pcYear);
                 document.getElementById("pengeluaran-nominal").value = formatRibuan(it.nominal);
                 document.getElementById("pengeluaran-ket").value = it.keterangan || "";
+                setPengeluaranJenisUI(it.jenis || "PENGELUARAN");
             } else {
                 document.getElementById("pengeluaran-form").reset();
                 document.getElementById("pengeluaran-tanggal-picker").value = getLocalTodayIsoDate();
@@ -7148,6 +7293,7 @@
                 setSelectValueSafely("pengeluaran-inp-year", pcYear);
                 document.getElementById("pengeluaran-nominal").value = "";
                 document.getElementById("pengeluaran-ket").value = "";
+                setPengeluaranJenisUI("PENGELUARAN");
             }
 
             const m = document.getElementById("pengeluaran-modal");
@@ -7179,6 +7325,7 @@
             const tahun = document.getElementById("pengeluaran-inp-year").value;
             const nominal = parseNumber(document.getElementById("pengeluaran-nominal").value);
             const keterangan = document.getElementById("pengeluaran-ket").value.trim();
+            const jenis = getSelectedPengeluaranJenis();
 
             if (nominal <= 0) {
                 showToast("Nominal pengeluaran harus lebih besar dari Rp 0", "warning");
@@ -7191,23 +7338,24 @@
                 bulan,
                 tahun,
                 nominal,
-                keterangan
+                keterangan,
+                jenis
             };
 
             const perLabel = `${MONTH_NAMES_ID[bulan] || bulan} ${tahun}`;
             if (idx >= 0) {
                 allPengeluaran[idx] = obj;
-                recordUserActivity("EDIT", "Catatan Pengeluaran", `${tglFormatted} (${perLabel})`, `Edit pengeluaran Rp ${formatRibuan(nominal)} — ${keterangan}`);
+                recordUserActivity("EDIT", "Catatan Pengeluaran", `${tglFormatted} (${perLabel})`, `Edit ${getPengeluaranJenisLabel(jenis).toLowerCase()} Rp ${formatRibuan(nominal)} — ${keterangan}`);
             } else {
                 allPengeluaran.push(obj);
-                recordUserActivity("TAMBAH", "Catatan Pengeluaran", `${tglFormatted} (${perLabel})`, `Tambah pengeluaran Rp ${formatRibuan(nominal)} — ${keterangan}`);
+                recordUserActivity("TAMBAH", "Catatan Pengeluaran", `${tglFormatted} (${perLabel})`, `Tambah ${getPengeluaranJenisLabel(jenis).toLowerCase()} Rp ${formatRibuan(nominal)} — ${keterangan}`);
             }
 
             closePengeluaranModal();
             updateAllSidebarBadges();
             refreshActiveTabOnly();
             triggerAutoSave("database_pengeluaran.csv", true);
-            showToast(`Catatan pengeluaran Rp ${formatRibuan(nominal)} berhasil disimpan`, "success");
+            showToast(`Catatan ${getPengeluaranJenisLabel(jenis).toLowerCase()} Rp ${formatRibuan(nominal)} berhasil disimpan`, "success");
         }
 
         function deletePengeluaran(idx) {
@@ -7233,11 +7381,13 @@
             const q = (document.getElementById("pengeluaran-search")?.value || "").toLowerCase();
             const pMonth = document.getElementById("pengeluaran-month")?.value || getCurrentPeriodMonth();
             const pYear = document.getElementById("pengeluaran-year")?.value || getCurrentPeriodYear();
+            const pJenis = document.getElementById("pengeluaran-jenis-filter")?.value || "ALL";
             const periodTitle = pMonth === "ALL" ? `SEMUA BULAN ${pYear}` : `${(MONTH_NAMES_ID[pMonth] || pMonth).toUpperCase()} ${pYear}`;
 
             const rows = allPengeluaran.map((item, idx) => ({ ...item, _idx: idx }))
                 .filter(item => matchesPengeluaranPeriodFilter(item, pMonth, pYear))
-                .filter(item => !q || [item.tanggal, item.keterangan, String(item.nominal || "")].some(v => String(v || "").toLowerCase().includes(q)))
+                .filter(item => pJenis === "ALL" || String(item.jenis || "PENGELUARAN").toUpperCase() === pJenis)
+                .filter(item => !q || [item.tanggal, item.keterangan, String(item.nominal || ""), getPengeluaranJenisLabel(item.jenis)].some(v => String(v || "").toLowerCase().includes(q)))
                 .sort(sortPengeluaranNewestFirst);
 
             const totalNominal = rows.reduce((s, r) => s + parseNumber(r.nominal), 0);
@@ -7265,7 +7415,7 @@
                         </div>
                         <div style="text-align:right; font-weight:800;">
                             <div>PERIODE: ${escapeHTML(periodTitle)}</div>
-                            <div>TOTAL PENGELUARAN: Rp ${formatRibuan(totalNominal)}</div>
+                            <div>TOTAL NOMINAL CATATAN: Rp ${formatRibuan(totalNominal)}</div>
                         </div>
                     </div>
                     <table>
@@ -7274,7 +7424,8 @@
                                 <th style="width:40px;">No</th>
                                 <th style="width:110px;">Tanggal</th>
                                 <th style="width:130px;">Periode</th>
-                                <th>Keterangan Pengeluaran</th>
+                                <th style="width:110px;">Jenis</th>
+                                <th>Keterangan</th>
                                 <th style="width:140px;">Nominal (Rp)</th>
                             </tr>
                         </thead>
@@ -7284,6 +7435,7 @@
                                     <td style="text-align:center;">${i + 1}</td>
                                     <td style="text-align:center; white-space:nowrap;">${escapeHTML(r.tanggal)}</td>
                                     <td style="text-align:center;">${escapeHTML((MONTH_NAMES_ID[r.bulan] || r.bulan) + " " + r.tahun)}</td>
+                                    <td style="text-align:center; font-weight:700;">${escapeHTML(getPengeluaranJenisLabel(r.jenis))}</td>
                                     <td>${escapeHTML(r.keterangan)}</td>
                                     <td style="text-align:right; font-weight:700; white-space:nowrap;">Rp ${formatRibuan(r.nominal)}</td>
                                 </tr>
@@ -7291,7 +7443,7 @@
                         </tbody>
                         <tfoot>
                             <tr>
-                                <td colspan="4" style="text-align:right;">TOTAL PENGELUARAN (${rows.length} TRANSAKSI)</td>
+                                <td colspan="5" style="text-align:right;">TOTAL NOMINAL CATATAN (${rows.length} TRANSAKSI)</td>
                                 <td style="text-align:right;">Rp ${formatRibuan(totalNominal)}</td>
                             </tr>
                         </tfoot>
@@ -7402,7 +7554,9 @@
             });
 
             const gajiState = ensureSyncedGajiState(key);
-            const { map: psbMap } = getTechnicianPSBBonusMap(m, y);
+            // Laporan Keuangan harus mengikuti perhitungan Gaji Tim:
+            // PSB periode bulan sebelumnya dan poin manual jika diaktifkan.
+            const { map: psbMap } = getGajiTechnicianPSBBonusMap(m, y, gajiState);
             const dendaAbsenRate = parseNumber(appConfig.telatDendaRp || 10000);
             let totalDendaTelatAbsenTim = 0;
             allPetugas.forEach(p => {
@@ -8721,7 +8875,7 @@
             const key = `${m}-${y}`;
             const periodTitle = `${(MONTH_NAMES_ID[m] || m).toUpperCase()} ${y}`;
             const state = ensureSyncedGajiState(key);
-            const { map: psbMap, totalPsbOrang } = getTechnicianPSBBonusMap(m, y);
+            const { map: psbMap, totalPsbOrang, sourceMonth, sourceYear } = getGajiTechnicianPSBBonusMap(m, y, state);
             const dendaRate = parseNumber(appConfig.telatDendaRp || 10000);
 
             let sumPsbBonus = 0;
@@ -8846,8 +9000,8 @@
                     </div>
 
                     <div class="sec-title">
-                        <span>1. TOTAL PSB BULAN INI</span>
-                        <span>TOTAL PSB: ${totalPsbOrang} ORANG</span>
+                        <span>1. TOTAL PSB BULAN SEBELUMNYA (${escapeHTML((MONTH_NAMES_ID[sourceMonth] || sourceMonth) + " " + sourceYear)})</span>
+                        <span>TOTAL PSB: ${totalPsbOrang} ORANG${state.psbManualEnabled ? " — EDIT MANUAL" : ""}</span>
                     </div>
                     <table>
                         <thead>
@@ -9167,9 +9321,9 @@
                 return [header, ...rows].join("\n");
             }
             if (fileName === "database_pengeluaran.csv") {
-                const header = "ID_PENGELUARAN,TANGGAL,BULAN,TAHUN,NOMINAL,KETERANGAN";
+                const header = "ID_PENGELUARAN,TANGGAL,BULAN,TAHUN,NOMINAL,KETERANGAN,JENIS";
                 const rows = allPengeluaran.map(p => [
-                    p.id || "", p.tanggal || "", p.bulan || "", p.tahun || "", parseNumber(p.nominal), p.keterangan || ""
+                    p.id || "", p.tanggal || "", p.bulan || "", p.tahun || "", parseNumber(p.nominal), p.keterangan || "", p.jenis || "PENGELUARAN"
                 ].map(csvEscape).join(","));
                 return [header, ...rows].join("\n");
             }
@@ -9233,6 +9387,10 @@
                     (st.manualRows || []).forEach((mr, mIdx) => {
                         const pot = calcPotonganAbsen(mr.pokok, mr.tanpaAbsen);
                         rows.push(["GAJI_MANUAL", per, `MANUAL_${mIdx + 1}`, mr.nama || "", parseNumber(mr.pokok), parseNumber(mr.freelance), parseNumber(mr.bonus), parseNumber(mr.bon), parseNumber(mr.tanpaAbsen), pot, parseNumber(mr.bonusPsbManual || 0)].map(csvEscape).join(","));
+                    });
+                    allPetugas.forEach(ptg => {
+                        const upName = ptg.nama.toUpperCase();
+                        rows.push(["GAJI_PSB_MANUAL", per, upName, upName, parseNumber(st.psbManualPoints?.[upName] || 0), st.psbManualEnabled ? "YA" : "TIDAK", "", "", "", "", ""].map(csvEscape).join(","));
                     });
                 });
                 appUsers.forEach(u => {
@@ -9473,15 +9631,17 @@
             if (fileName === "database_pengeluaran.csv") {
                 const list = [];
                 rows.forEach(r => {
-                    const [id, tanggal, bulan, tahun, nominal, keterangan] = r;
+                    const [id, tanggal, bulan, tahun, nominal, keterangan, jenis] = r;
                     if (!tanggal && !keterangan) return;
+                    const jenisUp = String(jenis || "PENGELUARAN").trim().toUpperCase();
                     list.push({
                         id: id || `EXP-${list.length + 1}`,
                         tanggal: tanggal || "",
                         bulan: String(bulan || "11").padStart(2, "0"),
                         tahun: String(tahun || "2026"),
                         nominal: parseNumber(nominal),
-                        keterangan: keterangan || ""
+                        keterangan: keterangan || "",
+                        jenis: ["PENGELUARAN", "HUTANG", "BON"].includes(jenisUp) ? jenisUp : "PENGELUARAN"
                     });
                 });
                 allPengeluaran = list;
@@ -9550,13 +9710,16 @@
                 rows.forEach(r => {
                     const [tipe, periode, kode, namaLengkap, f1, f2, f3, f4, f5, f6, f7] = r;
                     const tipeUp = String(tipe || "").trim().toUpperCase();
-                    if (tipeUp === "GAJI_TIM" || tipeUp === "GAJI_MANUAL") {
+                    if (tipeUp === "GAJI_TIM" || tipeUp === "GAJI_MANUAL" || tipeUp === "GAJI_PSB_MANUAL") {
                         const pKey = periode && periode !== "ALL" ? periode : "11-2026";
                         if (!gajiMap[pKey]) {
-                            gajiMap[pKey] = { rows: [], manualRows: [], telatCounts: {} };
+                            gajiMap[pKey] = { rows: [], manualRows: [], telatCounts: {}, psbManualEnabled: false, psbManualPoints: {} };
                         }
                         const upKey = (kode || namaLengkap || "").toUpperCase().replace(/\s+22X$/i, "");
-                        if (tipeUp === "GAJI_TIM" && knownPetugasSet.has(upKey)) {
+                        if (tipeUp === "GAJI_PSB_MANUAL") {
+                            gajiMap[pKey].psbManualPoints[upKey] = parseNumber(f1);
+                            if (String(f2 || "").toUpperCase() === "YA") gajiMap[pKey].psbManualEnabled = true;
+                        } else if (tipeUp === "GAJI_TIM" && knownPetugasSet.has(upKey)) {
                             gajiMap[pKey].rows.push({
                                 key: upKey,
                                 nama: upKey,
