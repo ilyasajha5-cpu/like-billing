@@ -9,7 +9,7 @@ TIPE_DATA,PERIODE,KODE_ATAU_USERNAME,NAMA_LENGKAP,FIELD_1,FIELD_2,FIELD_3,FIELD_
 "GAJI_MANUAL","11-2026","MANUAL_3","","0","0","0","0","0","0","0"
 "GAJI_MANUAL","11-2026","MANUAL_4","","0","0","0","0","0","0","0"
 "GAJI_MANUAL","11-2026","MANUAL_5","","0","0","0","0","0","0","0"
-"GAJI_PSB_MANUAL","11-2026","RENDI","RENDI","0","YA","","","","",""
+"GAJI_PSB_MANUAL","11-2026","RENDI","RENDI","1","YA","","","","",""
 "GAJI_PSB_MANUAL","11-2026","AREP","AREP","0","YA","","","","",""
 "GAJI_PSB_MANUAL","11-2026","FERDI","FERDI","0","YA","","","","",""
 "GAJI_PSB_MANUAL","11-2026","ERVAN","ERVAN","0","YA","","","","",""
