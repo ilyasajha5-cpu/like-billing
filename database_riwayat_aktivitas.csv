@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1795949639710-383","29/11/2026","17:53:59","ILYAS","ILYAS","Super Admin","EDIT","Catatan Pengeluaran","06-11-2026 (November 2026)","Edit hutang Rp 3.000.000 — MAS FEBTU PINJAM"
 "LOG-1795949632750-766","29/11/2026","17:53:52","ILYAS","ILYAS","Super Admin","EDIT","Catatan Pengeluaran","09-11-2026 (November 2026)","Edit hutang Rp 500.000 — CAK NONO PINJAM ( janji 15hari ) dari tgl 9"
 "LOG-1795949629399-593","29/11/2026","17:53:49","ILYAS","ILYAS","Super Admin","EDIT","Catatan Pengeluaran","15-11-2026 (November 2026)","Edit hutang Rp 100.000 — CAK NONO PINJAM (buat bayar arisan keluarga dirumah de dodik kretek)"
 "LOG-1795949472346-249","29/11/2026","17:51:12","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158408668-949","20/11/2026","14:06:48","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG123 - AMEL AJUNGTENGAH","Ubah status tagihan AMEL AJUNGTENGAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158407889-162","20/11/2026","14:06:47","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG122 - AHONG AJUNGTENGAH","Ubah status tagihan AHONG AJUNGTENGAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158407169-209","20/11/2026","14:06:47","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG121 - AFAN AJUNGTENGAH","Ubah status tagihan AFAN AJUNGTENGAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158406401-557","20/11/2026","14:06:46","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG120 - ADIT AJUNGTENGAH","Ubah status tagihan ADIT AJUNGTENGAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
