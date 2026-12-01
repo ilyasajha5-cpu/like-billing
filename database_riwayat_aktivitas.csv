@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796140291855-833","01/12/2026","22:51:31","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796140272195-97","01/12/2026","22:51:12","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Tambah pengeluaran Rp 250.000 — bayar jasa orang pintar temannya bapak"
 "LOG-1796140247523-712","01/12/2026","22:50:47","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1796134138059-433","01/12/2026","21:08:58","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158570080-891","20/11/2026","14:09:30","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG400 - BUK ANI STASIUN","Ubah status tagihan BUK ANI STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158569086-550","20/11/2026","14:09:29","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG399 - BUK ANA STASIUN","Ubah status tagihan BUK ANA STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158568405-463","20/11/2026","14:09:28","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG398 - BRAMA STASIUN","Ubah status tagihan BRAMA STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158567327-9","20/11/2026","14:09:27","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG397 - BEVI STASIUN","Ubah status tagihan BEVI STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
