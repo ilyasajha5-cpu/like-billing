@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796194590685-556","02/12/2026","13:56:30","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796192600318-688","02/12/2026","13:23:20","RENDI","RENDI","Admin","HAPUS","Absensi & Perizinan","TIAR (11/11/2026)","Menghapus absensi & perizinan TIAR: TIDAK MASUK KERJA"
 "LOG-1796191385094-620","02/12/2026","13:03:05","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796183800000-370","02/12/2026","10:56:40","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158656607-220","20/11/2026","14:10:56","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG428 - RENA STASIUN","Ubah status tagihan RENA STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158655991-831","20/11/2026","14:10:55","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG427 - RATNA STASIUN","Ubah status tagihan RATNA STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158655431-851","20/11/2026","14:10:55","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG008 - PURI STASIUN","Ubah status tagihan PURI STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158654823-584","20/11/2026","14:10:54","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG007 - PEPENG STASIUN","Ubah status tagihan PEPENG STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
