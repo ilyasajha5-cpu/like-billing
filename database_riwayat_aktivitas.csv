@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796204337530-402","02/12/2026","16:38:57","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","02-12-2026 (Desember 2026)","Tambah pengeluaran Rp 450.000 — sedekah tambahin beli kalungnya bunda yang rusak dan ditukar baru"
 "LOG-1796204313386-749","02/12/2026","16:38:33","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","02-12-2026 (Desember 2026)","Tambah pengeluaran Rp 15.000 — beli tahu kocek tim"
 "LOG-1796204299848-888","02/12/2026","16:38:19","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796202463795-502","02/12/2026","16:07:43","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158668554-300","20/11/2026","14:11:08","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG547 - PAK YUSRIL UTARASAWAH","Ubah status tagihan PAK YUSRIL UTARASAWAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158667743-350","20/11/2026","14:11:07","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG546 - PAK QOIS UTARASAWAH","Ubah status tagihan PAK QOIS UTARASAWAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158667087-754","20/11/2026","14:11:07","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG545 - LILA UTARASAWAH","Ubah status tagihan LILA UTARASAWAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158666439-357","20/11/2026","14:11:06","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG544 - LANI HALILI UTARASAWAH","Ubah status tagihan LANI HALILI UTARASAWAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
