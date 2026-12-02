@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796194844091-766","02/12/2026","14:00:44","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 12-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 12-2026"
 "LOG-1796194601267-35","02/12/2026","13:56:41","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1796194590685-556","02/12/2026","13:56:30","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796192600318-688","02/12/2026","13:23:20","RENDI","RENDI","Admin","HAPUS","Absensi & Perizinan","TIAR (11/11/2026)","Menghapus absensi & perizinan TIAR: TIDAK MASUK KERJA"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158657847-196","20/11/2026","14:10:57","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG430 - SANTI STASIUN","Ubah status tagihan SANTI STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158657215-422","20/11/2026","14:10:57","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG429 - RUKIN STASIUN","Ubah status tagihan RUKIN STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158656607-220","20/11/2026","14:10:56","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG428 - RENA STASIUN","Ubah status tagihan RENA STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158655991-831","20/11/2026","14:10:55","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG427 - RATNA STASIUN","Ubah status tagihan RATNA STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
