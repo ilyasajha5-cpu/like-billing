@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796198517272-940","02/12/2026","15:01:57","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1796194982706-633","02/12/2026","14:03:02","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796194978978-104","02/12/2026","14:02:58","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 12-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 12-2026"
 "LOG-1796194970610-780","02/12/2026","14:02:50","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","30-11-2026 (November 2026)","Tambah bon Rp 50.000 — tiar bon bali"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158660927-17","20/11/2026","14:11:00","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG522 - SDN AJUNG 6 SUMBERMALANG","Ubah status tagihan SDN AJUNG 6 SUMBERMALANG (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158660215-760","20/11/2026","14:11:00","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG433 - YUSUF STASIUN","Ubah status tagihan YUSUF STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158659272-181","20/11/2026","14:10:59","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG432 - WINDA STASIUN","Ubah status tagihan WINDA STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158658480-58","20/11/2026","14:10:58","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG431 - VELA STASIUN","Ubah status tagihan VELA STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
