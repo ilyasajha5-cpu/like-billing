@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796198528525-970","02/12/2026","15:02:08","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG552 - NURI DAWUHAN","Ubah status tagihan NURI DAWUHAN (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
 "LOG-1796198517272-940","02/12/2026","15:01:57","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1796194982706-633","02/12/2026","14:03:02","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796194978978-104","02/12/2026","14:02:58","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 12-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 12-2026"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158661585-100","20/11/2026","14:11:01","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG538 - BUK FANI UTARASAWAH","Ubah status tagihan BUK FANI UTARASAWAH (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158660927-17","20/11/2026","14:11:00","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG522 - SDN AJUNG 6 SUMBERMALANG","Ubah status tagihan SDN AJUNG 6 SUMBERMALANG (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158660215-760","20/11/2026","14:11:00","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG433 - YUSUF STASIUN","Ubah status tagihan YUSUF STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158659272-181","20/11/2026","14:10:59","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG432 - WINDA STASIUN","Ubah status tagihan WINDA STASIUN (November 2026) dari BELUM LUNAS menjadi LUNAS"
