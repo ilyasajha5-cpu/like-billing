@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796316595700-278","03/12/2026","23:49:55","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796316567980-97","03/12/2026","23:49:27","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 12-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 12-2026"
 "LOG-1796316543571-143","03/12/2026","23:49:03","ILYAS","ILYAS","Super Admin","EDIT","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Edit pengeluaran Rp 30.000 — bensin ferdi (tagihan)"
 "LOG-1796316534362-122","03/12/2026","23:48:54","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Tambah pengeluaran Rp 30.000 — bensin rendi (tagihan)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158710495-390","20/11/2026","14:11:50","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG299 - HAJI MAY KARANGPAITON","Ubah status tagihan HAJI MAY KARANGPAITON (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158709807-209","20/11/2026","14:11:49","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG298 - HAJI ILYAS KARANGPAITON","Ubah status tagihan HAJI ILYAS KARANGPAITON (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158709287-167","20/11/2026","14:11:49","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG297 - GIO KARANGPAITON","Ubah status tagihan GIO KARANGPAITON (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158708695-905","20/11/2026","14:11:48","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG296 - FIRDA K.U","Ubah status tagihan FIRDA K.U (November 2026) dari BELUM LUNAS menjadi LUNAS"
