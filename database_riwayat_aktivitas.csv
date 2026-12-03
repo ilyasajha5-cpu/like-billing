@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796274323279-836","03/12/2026","12:05:23","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796273779359-372","03/12/2026","11:56:19","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796273708500-345","03/12/2026","11:55:08","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796273674668-801","03/12/2026","11:54:34","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158692056-507","20/11/2026","14:11:32","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG271 - AZRIL SOKAAN K.U","Ubah status tagihan AZRIL SOKAAN K.U (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158691255-96","20/11/2026","14:11:31","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG270 - ASES SOKAAN K.U","Ubah status tagihan ASES SOKAAN K.U (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158690423-528","20/11/2026","14:11:30","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG269 - ANYA LEK NIKI KARANGPAITON","Ubah status tagihan ANYA LEK NIKI KARANGPAITON (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158689703-483","20/11/2026","14:11:29","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG268 - ANIS KARANGPAITON","Ubah status tagihan ANIS KARANGPAITON (November 2026) dari BELUM LUNAS menjadi LUNAS"
