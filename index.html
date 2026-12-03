@@ -772,6 +772,9 @@
                             <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
                             <input type="text" id="mc-search" oninput="debouncedSearchMC()" placeholder="Cari ID, Nama, Alamat, No HP, PPPoE..." class="w-full pl-10 pr-3.5 py-2 rounded-xl border border-slate-300 outline-none focus:border-blue-600">
                         </div>
+                        <select id="mc-filter-lokasi" onchange="mcPage=1; renderMasterCustomerTable()" class="px-3.5 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                            <option value="ALL">Semua Lokasi / Area</option>
+                        </select>
                         <select id="mc-filter-petugas" onchange="mcPage=1; renderMasterCustomerTable()" class="px-3.5 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
                             <option value="ALL">Semua Petugas</option>
                         </select>
@@ -863,6 +866,9 @@
                             <option value="ISOLIR">ISOLIR</option>
                             <option value="DOUBLE">DOUBLE</option>
                             <option value="OFF">OFF</option>
+                        </select>
+                        <select id="bill-filter-lokasi" onchange="billPage=1; renderCustomerTable()" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                            <option value="ALL">Semua Lokasi / Area</option>
                         </select>
                         <select id="bill-filter-petugas" onchange="billPage=1; renderCustomerTable()" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
                             <option value="ALL">Semua Petugas</option>
@@ -3713,14 +3719,16 @@
             const q = (document.getElementById("mc-search")?.value || "").toLowerCase();
             const rawPtg = document.getElementById("mc-filter-petugas")?.value || "ALL";
             const fPtg = rawPtg.toLowerCase();
+            const fLokasi = document.getElementById("mc-filter-lokasi")?.value || "ALL";
             const fPaket = document.getElementById("mc-filter-paket")?.value || "ALL";
 
             const indexed = masterCustomers.map((c, idx) => ({ ...c, _idx: idx }))
                 .filter(c => {
                     const matchPtg = fPtg === "all" || !fPtg || (c.petugas || "").toLowerCase() === fPtg;
+                    const matchLokasi = fLokasi === "ALL" || String(c.alamat || "").toUpperCase() === String(fLokasi).toUpperCase();
                     const matchPaket = fPaket === "ALL" || String(parseNumber(c.paket)) === String(fPaket);
                     const matchQ = !q || [c.id, c.nama, c.alamat, c.hp, c.pppoe, c.petugas, String(c.paket || "")].some(v => String(v || "").toLowerCase().includes(q));
-                    return matchPtg && matchPaket && matchQ;
+                    return matchPtg && matchLokasi && matchPaket && matchQ;
                 })
                 .sort(sortByPetugasAlamatNama);
 
@@ -3954,11 +3962,13 @@
             const fStatus = document.getElementById("bill-filter-status")?.value || "ALL";
             const rawPtg = document.getElementById("bill-filter-petugas")?.value || "ALL";
             const fPtg = rawPtg.toLowerCase();
+            const fLokasi = document.getElementById("bill-filter-lokasi")?.value || "ALL";
             const filtered = list.filter(c => {
                 const mSt = fStatus === "ALL" || c.status === fStatus;
                 const mPtg = fPtg === "all" || !fPtg || (c.petugas || "").toLowerCase() === fPtg;
+                const mLokasi = fLokasi === "ALL" || String(c.alamat || "").toUpperCase() === String(fLokasi).toUpperCase();
                 const mQ = !q || [c.id, c.nama, c.alamat, c.hp, c.pppoe, c.petugas, c.ket].some(v => String(v || "").toLowerCase().includes(q));
-                return mSt && mPtg && mQ;
+                return mSt && mPtg && mLokasi && mQ;
             }).sort(sortByPetugasAlamatNama);
 
             if (!filtered.length) {
@@ -4011,13 +4021,15 @@
             const fStatus = document.getElementById("bill-filter-status")?.value || "ALL";
             const rawPtg = document.getElementById("bill-filter-petugas")?.value || "ALL";
             const fPtg = rawPtg.toLowerCase();
+            const fLokasi = document.getElementById("bill-filter-lokasi")?.value || "ALL";
 
             const filtered = list.map((c, idx) => ({ ...c, _idx: idx }))
                 .filter(c => {
                     const mSt = fStatus === "ALL" || c.status === fStatus;
                     const mPtg = fPtg === "all" || !fPtg || (c.petugas || "").toLowerCase() === fPtg;
+                    const mLokasi = fLokasi === "ALL" || String(c.alamat || "").toUpperCase() === String(fLokasi).toUpperCase();
                     const mQ = !q || [c.id, c.nama, c.alamat, c.hp, c.pppoe, c.petugas, c.ket].some(v => String(v || "").toLowerCase().includes(q));
-                    return mSt && mPtg && mQ;
+                    return mSt && mPtg && mLokasi && mQ;
                 })
                 .sort(sortByPetugasAlamatNama);
 
@@ -4380,13 +4392,15 @@
             const fStatus = document.getElementById("bill-filter-status")?.value || "ALL";
             const rawPtg = document.getElementById("bill-filter-petugas")?.value || "ALL";
             const fPtg = rawPtg.toLowerCase();
+            const fLokasi = document.getElementById("bill-filter-lokasi")?.value || "ALL";
 
             const rows = list
                 .filter(c => {
                     const mSt = fStatus === "ALL" || c.status === fStatus;
                     const mPtg = fPtg === "all" || !fPtg || (c.petugas || "").toLowerCase() === fPtg;
+                    const mLokasi = fLokasi === "ALL" || String(c.alamat || "").toUpperCase() === String(fLokasi).toUpperCase();
                     const mQ = !q || [c.id, c.nama, c.alamat, c.hp, c.pppoe, c.petugas, c.ket].some(v => String(v || "").toLowerCase().includes(q));
-                    return mSt && mPtg && mQ;
+                    return mSt && mPtg && mLokasi && mQ;
                 })
                 .sort(sortByPetugasAlamatNama);
 
@@ -5894,6 +5908,8 @@
             document.getElementById("new-lokasi-ket").value = "";
             renderLokasiView();
             populateDropdownOptions();
+            if (document.getElementById("view-data-pelanggan") && !document.getElementById("view-data-pelanggan").classList.contains("hidden")) renderMasterCustomerTable();
+            if (document.getElementById("view-pelanggan") && !document.getElementById("view-pelanggan").classList.contains("hidden")) renderCustomerTable();
             updateAllSidebarBadges();
             triggerAutoSave("database_master_konfigurasi.csv", true);
             showToast(`Lokasi "${nama}" berhasil ditambahkan`, "success");
@@ -5906,6 +5922,8 @@
                 recordUserActivity("HAPUS", "Input Lokasi / Area", deletedLok?.nama || "-", `Menghapus area lokasi: ${deletedLok?.nama}`);
                 renderLokasiView();
                 populateDropdownOptions();
+                if (document.getElementById("view-data-pelanggan") && !document.getElementById("view-data-pelanggan").classList.contains("hidden")) renderMasterCustomerTable();
+                if (document.getElementById("view-pelanggan") && !document.getElementById("view-pelanggan").classList.contains("hidden")) renderCustomerTable();
                 updateAllSidebarBadges();
                 triggerAutoSave("database_master_konfigurasi.csv", true);
                 showToast("Lokasi dihapus", "info");
@@ -10537,6 +10555,16 @@
                 psbMulaiEl.innerHTML = opts.join("");
                 if (prevMulai) setSelectValueSafely("psb-mulai", prevMulai, prevMulai);
             }
+
+            ["mc-filter-lokasi", "bill-filter-lokasi"].forEach(id => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                const prev = el.value || "ALL";
+                el.innerHTML = `<option value="ALL">Semua Lokasi / Area</option>` +
+                    allLokasi.map(l => `<option value="${escapeHTML(l.nama)}">${escapeHTML(l.nama)}</option>`).join("");
+                const hasOpt = Array.from(el.options).some(o => o.value.toUpperCase() === prev.toUpperCase());
+                el.value = hasOpt ? prev : "ALL";
+            });
 
             ["mc-filter-petugas", "bill-filter-petugas", "janji-filter-petugas"].forEach(id => {
                 const el = document.getElementById(id);
