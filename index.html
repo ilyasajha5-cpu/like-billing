@@ -10537,6 +10537,20 @@
                 el.value = hasOpt ? prev : "ALL";
             });
 
+            const paketSelects = ["mc-paket", "inp-paket", "psb-paket"];
+            paketSelects.forEach(id => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                const prev = el.value;
+                el.innerHTML = allPaket.map(p => {
+                    const hrg = parseNumber(p.harga);
+                    const val = formatRibuan(hrg);
+                    const speedText = p.speed ? ` (${escapeHTML(p.speed)})` : "";
+                    return `<option value="${escapeHTML(val)}">${escapeHTML(p.nama)}${speedText} — Rp ${escapeHTML(val)}</option>`;
+                }).join("");
+                if (prev) setSelectValueSafely(id, prev, `Paket Khusus — Rp ${prev}`);
+            });
+
             const psbMulaiEl = document.getElementById("psb-mulai");
             if (psbMulaiEl) {
                 const prevMulai = psbMulaiEl.value;
