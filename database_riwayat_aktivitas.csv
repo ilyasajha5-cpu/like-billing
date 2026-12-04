@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796347225663-416","04/12/2026","08:20:25","ILYAS","ILYAS","Super Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
 "LOG-1796347213256-493","04/12/2026","08:20:13","ILYAS","ILYAS","Super Admin","UPDATE","Tagihan Pelanggan","Terima Data Tagihan","0 data baru dan 174 data diperbarui dari modul Terima Data Tagihan."
 "LOG-1796347181878-347","04/12/2026","08:19:41","ILYAS","ILYAS","Super Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
 "LOG-1796347174109-938","04/12/2026","08:19:34","ILYAS","ILYAS","Super Admin","UPDATE","Tagihan Pelanggan","Terima Data Tagihan","0 data baru dan 82 data diperbarui dari modul Terima Data Tagihan."
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158720806-979","20/11/2026","14:12:00","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG313 - IRWAN K.U","Ubah status tagihan IRWAN K.U (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158719794-19","20/11/2026","14:11:59","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG312 - HOLISEH KARANGPAITON","Ubah status tagihan HOLISEH KARANGPAITON (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158718904-516","20/11/2026","14:11:58","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG311 - HOLIP RABEH K.U","Ubah status tagihan HOLIP RABEH K.U (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158718175-4","20/11/2026","14:11:58","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG310 - HOLIP K.U","Ubah status tagihan HOLIP K.U (November 2026) dari BELUM LUNAS menjadi LUNAS"
