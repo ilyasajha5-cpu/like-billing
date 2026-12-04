@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796350610645-933","04/12/2026","09:16:50","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","04-12-2026 (Desember 2026)","Tambah pengeluaran Rp 200.000 — sedekah ke orang tua + pekerja untuk yang bantu perbaiki rumah orang tua di situbondo"
 "LOG-1796349749937-97","04/12/2026","09:02:29","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","04-12-2026 (Desember 2026)","Tambah pengeluaran Rp 50.000 — beli bensin tim + rokok tim"
 "LOG-1796349713393-971","04/12/2026","09:01:53","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Tambah pengeluaran Rp 260.000 — beli rokok toppas ayah 1 pres"
 "LOG-1796349674841-876","04/12/2026","09:01:14","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","04-12-2026 (Desember 2026)","Tambah pengeluaran Rp 20.000 — belanja harian"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795158754809-689","20/11/2026","14:12:34","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG325 - PAK DEWI ROWO K.U","Ubah status tagihan PAK DEWI ROWO K.U (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158753338-734","20/11/2026","14:12:33","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG324 - PAK DANIL K.U","Ubah status tagihan PAK DANIL K.U (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795158751849-68","20/11/2026","14:12:31","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG323 - PAK DANI RABEH K.U","Ubah status tagihan PAK DANI RABEH K.U (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795158750441-980","20/11/2026","14:12:30","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG322 - PAK CLARA KARANGPAITON","Ubah status tagihan PAK CLARA KARANGPAITON (November 2026) dari BELUM LUNAS menjadi LUNAS"
