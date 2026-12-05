@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796471702684-238","05/12/2026","18:55:02","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","05-12-2026 (Desember 2026)","Tambah pengeluaran Rp 200.000 — sedekah tambah gaji ervan"
 "LOG-1796471684367-195","05/12/2026","18:54:44","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796469167480-740","05/12/2026","18:12:47","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 12-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 12-2026"
 "LOG-1796468573925-358","05/12/2026","18:02:53","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 12-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 12-2026"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795183596471-529","20/11/2026","21:06:36","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","RENDI (02/11/2026)","Tambah absensi & perizinan RENDI: IZIN TELAT ADA KEPENTINGAN"
 "LOG-1795183461836-848","20/11/2026","21:04:21","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1795181814736-838","20/11/2026","20:36:54","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
-"LOG-1795166541772-807","20/11/2026","16:22:21","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
