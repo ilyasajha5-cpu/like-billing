@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796459602309-47","05/12/2026","15:33:22","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796459579887-410","05/12/2026","15:32:59","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","05-12-2026 (Desember 2026)","Tambah bon Rp 250.000 — ervan bon (dipotong bulan depan januari 2027)"
 "LOG-1796459551362-831","05/12/2026","15:32:31","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1796456199397-666","05/12/2026","14:36:39","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795159339724-722","20/11/2026","14:22:19","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG003 - FATHOR PTP AJUNGUTARA","Ubah status tagihan FATHOR PTP AJUNGUTARA (November 2026) dari LUNAS menjadi BELUM LUNAS"
 "LOG-1795159330468-336","20/11/2026","14:22:10","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG002 - LELI AJUNG","Ubah status tagihan LELI AJUNG (November 2026) dari LUNAS menjadi BELUM LUNAS"
 "LOG-1795159298540-770","20/11/2026","14:21:38","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG537 - USTAD AUREL TAHUAN","Ubah status tagihan USTAD AUREL TAHUAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795159296316-881","20/11/2026","14:21:36","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG536 - SANTI TAHUAN","Ubah status tagihan SANTI TAHUAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
