@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796429165412-239","05/12/2026","07:06:05","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","05-12-2026 (Desember 2026)","Tambah pengeluaran Rp 30.000 — saku aira + bayar travel aira tasmik"
 "LOG-1796429143340-538","05/12/2026","07:05:43","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","05-12-2026 (Desember 2026)","Tambah pengeluaran Rp 20.000 — belanja harian"
 "LOG-1796429127260-156","05/12/2026","07:05:27","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1796404474992-878","05/12/2026","00:14:34","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795159250189-711","20/11/2026","14:20:50","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG391 - WAHYU PLALANGAN","Ubah status tagihan WAHYU PLALANGAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795159249013-116","20/11/2026","14:20:49","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG390 - TOTOK TOPAN PLALANGAN","Ubah status tagihan TOTOK TOPAN PLALANGAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795159247477-761","20/11/2026","14:20:47","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG389 - SUSI PAK DILA PLALANGAN","Ubah status tagihan SUSI PAK DILA PLALANGAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1795159246053-767","20/11/2026","14:20:46","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG388 - SUGIK PLALANGAN","Ubah status tagihan SUGIK PLALANGAN (November 2026) dari BELUM LUNAS menjadi LUNAS"
