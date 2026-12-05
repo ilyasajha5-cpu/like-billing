@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796478043399-486","05/12/2026","20:40:43","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796477865078-767","05/12/2026","20:37:45","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796476192151-360","05/12/2026","20:09:52","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796475978771-871","05/12/2026","20:06:18","RENDI","RENDI","Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795184251008-605","20/11/2026","21:17:31","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","ERVAN (05/11/2026)","Tambah absensi & perizinan ERVAN: IZIN TELAT, KARENA MALAMNYA LEMBUR SERVER"
 "LOG-1795184245144-555","20/11/2026","21:17:25","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","FERDI (05/11/2026)","Tambah absensi & perizinan FERDI: IZIN TELAT, KARENA MALAMNYA LEMBUR SERVER"
 "LOG-1795184238936-573","20/11/2026","21:17:18","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","AREP (05/11/2026)","Tambah absensi & perizinan AREP: IZIN TELAT, KARENA MALAMNYA LEMBUR SERVER"
-"LOG-1795184231720-520","20/11/2026","21:17:11","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","RENDI (05/11/2026)","Tambah absensi & perizinan RENDI: IZIN TELAT, KARENA MALAMNYA LEMBUR SERVER"
