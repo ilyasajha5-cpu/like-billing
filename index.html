@@ -444,7 +444,7 @@
                     <label class="font-bold text-slate-700 block">Username *</label>
                     <div class="relative">
                         <i data-lucide="user" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-                        <input type="text" id="login-username" required autocomplete="off" placeholder="Masukkan username..." class="w-full pl-10 pr-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-100 outline-none font-semibold text-slate-800">
+                        <input type="text" id="login-username" required autofocus autocomplete="off" placeholder="Masukkan username..." class="w-full pl-10 pr-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-100 outline-none font-semibold text-slate-800">
                     </div>
                 </div>
                 <div class="space-y-1.5">
@@ -10345,6 +10345,10 @@
                 if (uInp) uInp.value = "";
                 if (pInp) { pInp.value = ""; pInp.type = "password"; }
                 loginScreen.classList.remove("hidden");
+                if (uInp) {
+                    uInp.focus();
+                    requestAnimationFrame(() => uInp.focus());
+                }
                 return;
             }
             loginScreen.classList.add("hidden");
