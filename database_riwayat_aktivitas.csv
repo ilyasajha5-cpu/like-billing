@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796473150837-624","05/12/2026","19:19:10","RENDI","RENDI","Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
 "LOG-1796473143317-40","05/12/2026","19:19:03","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG472 - PAK DANIL SUMBERANGET","Edit tagihan PAK DANIL SUMBERANGET (Desember 2026 - Rp 75.000 - LUNAS)"
 "LOG-1796473122229-469","05/12/2026","19:18:42","RENDI","RENDI","Admin","UPDATE","Tagihan Pelanggan","Terima Data Tagihan","0 data baru dan 23 data diperbarui dari modul Terima Data Tagihan."
 "LOG-1796472991644-628","05/12/2026","19:16:31","RENDI","RENDI","Admin","EDIT","Data Pelanggan","PLG472 - PAK DANIL SUMBERANGET","Mengubah master pelanggan PAK DANIL SUMBERANGET (SUMBERANGET, Paket Rp 75.000, Petugas: RENDI)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795183814960-884","20/11/2026","21:10:14","ILYAS","ILYAS","Super Admin","HAPUS","Aktivitas Lembur Teknisi","RENDI (05/11/2026)","Menghapus aktivitas lembur RENDI: LEMBUR"
 "LOG-1795183804941-190","20/11/2026","21:10:04","ILYAS","ILYAS","Super Admin","TAMBAH","Aktivitas Lembur Teknisi","RENDI (05/11/2026)","Tambah aktivitas lembur RENDI: LEMBUR"
 "LOG-1795183746789-978","20/11/2026","21:09:06","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","ERVAN (04/11/2026)","Tambah absensi & perizinan ERVAN: IZIN TELAT ADA KEPENTINGAN"
-"LOG-1795183728605-648","20/11/2026","21:08:48","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","FERDI (03/11/2026)","Tambah absensi & perizinan FERDI: IZIN TELAT ADA KEPENTINGAN"
