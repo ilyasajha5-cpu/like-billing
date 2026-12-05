@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796471684367-195","05/12/2026","18:54:44","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796469167480-740","05/12/2026","18:12:47","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 12-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 12-2026"
 "LOG-1796468573925-358","05/12/2026","18:02:53","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 12-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 12-2026"
 "LOG-1796468140948-172","05/12/2026","17:55:40","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795183461836-848","20/11/2026","21:04:21","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1795181814736-838","20/11/2026","20:36:54","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795166541772-807","20/11/2026","16:22:21","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
-"LOG-1795166494173-762","20/11/2026","16:21:34","RENDI","RENDI","Admin","EDIT","Daftar PSB & Bonus","NURI DAWUHAN","Mengubah data PSB NURI DAWUHAN (DAWUHAN, Tgl: 05-11-2026, Teknisi: -)"
