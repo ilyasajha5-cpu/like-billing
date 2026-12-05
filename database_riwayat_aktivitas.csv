@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796482899585-673","05/12/2026","22:01:39","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG216 - ECHA WEDDING AJUNGUTARA","Ubah status tagihan ECHA WEDDING AJUNGUTARA (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796478401173-510","05/12/2026","20:46:41","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG475 - PAK FAIK SUMBERANGET","Edit tagihan PAK FAIK SUMBERANGET (Desember 2026 - Rp 50.000 - BELUM LUNAS)"
 "LOG-1796478356130-13","05/12/2026","20:45:56","RENDI","RENDI","Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
 "LOG-1796478318970-253","05/12/2026","20:45:18","RENDI","RENDI","Admin","UPDATE","Tagihan Pelanggan","Terima Data Tagihan","0 data baru dan 115 data diperbarui dari modul Terima Data Tagihan."
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795184361415-151","20/11/2026","21:19:21","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","TIAR (12/11/2026)","Tambah absensi & perizinan TIAR: TIDAK MASUK KERJA"
 "LOG-1795184354541-540","20/11/2026","21:19:14","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","TIAR (11/11/2026)","Tambah absensi & perizinan TIAR: TIDAK MASUK KERJA"
 "LOG-1795184336341-941","20/11/2026","21:18:56","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","ERVAN (11/11/2026)","Tambah absensi & perizinan ERVAN: TIDAK MASUK KERJA"
-"LOG-1795184322517-57","20/11/2026","21:18:42","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","TIAR (07/11/2026)","Tambah absensi & perizinan TIAR: TIDAK MASUK KERJA"
