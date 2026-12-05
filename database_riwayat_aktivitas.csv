@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796472977066-630","05/12/2026","19:16:17","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796471888530-503","05/12/2026","18:58:08","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796471866384-68","05/12/2026","18:57:46","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796471721958-151","05/12/2026","18:55:21","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795183706064-137","20/11/2026","21:08:26","ILYAS","ILYAS","Super Admin","EDIT","Absensi & Perizinan","ERVAN (03/11/2026)","Edit absensi & perizinan ERVAN: TIDAK MASUK KERJA"
 "LOG-1795183694580-171","20/11/2026","21:08:14","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","RENDI (03/11/2026)","Tambah absensi & perizinan RENDI: TIDAK MASUK KERJA"
 "LOG-1795183686119-83","20/11/2026","21:08:06","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","ERVAN (02/11/2026)","Tambah absensi & perizinan ERVAN: TIDAK MASUK KERJA"
-"LOG-1795183673070-917","20/11/2026","21:07:53","ILYAS","ILYAS","Super Admin","TAMBAH","Absensi & Perizinan","ERVAN (01/11/2026)","Tambah absensi & perizinan ERVAN: TIDAK MASUK KERJA"
