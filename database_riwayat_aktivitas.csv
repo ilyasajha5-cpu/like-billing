@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796484852529-737","05/12/2026","22:34:12","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Pengeluaran","03-12-2026 (12-2026)","Menghapus pengeluaran Rp 50.000 — Ferdi bon"
 "LOG-1796484847601-629","05/12/2026","22:34:07","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Pengeluaran","03-12-2026 (12-2026)","Menghapus pengeluaran Rp 17.000 — ervan bon (beli rokok waktu tagihan)"
 "LOG-1796484844473-549","05/12/2026","22:34:04","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Pengeluaran","04-12-2026 (12-2026)","Menghapus pengeluaran Rp 25.000 — Ervan bon (beli pulsa)"
 "LOG-1796484832570-621","05/12/2026","22:33:52","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","05-12-2026 (Desember 2026)","Tambah pengeluaran Rp 30.000 — beli rokok tim"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795185710572-689","20/11/2026","21:41:50","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1795184894793-974","20/11/2026","21:28:14","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1795184520945-271","20/11/2026","21:22:00","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Tema Visual","Mengubah tema visual (Aksen: blue, Sidebar: slate, Background: clean)"
-"LOG-1795184517209-220","20/11/2026","21:21:57","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Tema Visual","Mengubah tema visual (Aksen: emerald, Sidebar: slate, Background: clean)"
