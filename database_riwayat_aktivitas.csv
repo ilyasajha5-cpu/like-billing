@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796579005594-97","07/12/2026","00:43:25","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796578778332-164","07/12/2026","00:39:38","ILYAS","ILYAS","Super Admin","EDIT","Catatan Bayar Double","QOYYIM SUMBERANGET","Update total double Rp 150.000 ke Tagihan Pelanggan periode Desember 2026"
 "LOG-1796578727285-871","07/12/2026","00:38:47","ILYAS","ILYAS","Super Admin","EDIT","Catatan Bayar Double","QOYYIM SUMBERANGET","Membatalkan update tagihan double QOYYIM SUMBERANGET"
 "LOG-1796578567653-109","07/12/2026","00:36:07","ILYAS","ILYAS","Super Admin","EDIT","Catatan Bayar Double","QOYYIM SUMBERANGET","Update total double Rp 150.000 ke Tagihan Pelanggan periode Desember 2026"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795187705231-351","20/11/2026","22:15:05","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: zoom)"
 "LOG-1795187702360-654","20/11/2026","22:15:02","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: zoom)"
 "LOG-1795187698857-618","20/11/2026","22:14:58","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: gradient, Animasi: zoom)"
-"LOG-1795187660177-556","20/11/2026","22:14:20","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: gradient, Animasi: zoom)"
