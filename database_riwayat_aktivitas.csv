@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796570820363-133","06/12/2026","22:27:00","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Pengeluaran","21-11-2026 (11-2026)","Menghapus pengeluaran Rp 25.000 — ERVAN BON (bayari cod)"
 "LOG-1796570816827-145","06/12/2026","22:26:56","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Pengeluaran","27-11-2026 (11-2026)","Menghapus pengeluaran Rp 50.000 — TIAR BON"
 "LOG-1796570814755-666","06/12/2026","22:26:54","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Pengeluaran","28-11-2026 (11-2026)","Menghapus pengeluaran Rp 100.000 — AREP BON"
 "LOG-1796570812715-769","06/12/2026","22:26:52","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Pengeluaran","30-11-2026 (11-2026)","Menghapus pengeluaran Rp 50.000 — tiar bon bali"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795187508481-208","20/11/2026","22:11:48","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: zoom)"
 "LOG-1795187493625-660","20/11/2026","22:11:33","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: zoom)"
 "LOG-1795187475026-528","20/11/2026","22:11:15","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: zoom)"
-"LOG-1795187455576-213","20/11/2026","22:10:55","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: zoom)"
