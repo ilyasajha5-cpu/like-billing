@@ -356,6 +356,13 @@
         .btn-accent:hover {
             background-color: var(--accent-hover);
         }
+        @keyframes doubleAlertPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(168, 85, 247, 0.38); }
+            50% { box-shadow: 0 0 0 8px rgba(168, 85, 247, 0); }
+        }
+        .double-alert-card-active {
+            animation: doubleAlertPulse 2.2s infinite;
+        }
         /* Scrollbar halus */
         ::-webkit-scrollbar { width: 6px; height: 6px; }
         ::-webkit-scrollbar-track { background: transparent; }
@@ -528,6 +535,10 @@
                     <span class="flex items-center gap-2.5"><i data-lucide="calendar-clock" class="w-4 h-4"></i> Catatan Janji Bayar</span>
                     <span id="badge-janji-bayar" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-amber-500/20 text-amber-300">0</span>
                 </button>
+                <button type="button" data-tab="catatan-double" onclick="switchTab('catatan-double')" class="nav-item w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl font-bold text-slate-300 hover:bg-white/10 hover:text-white transition cursor-pointer">
+                    <span class="flex items-center gap-2.5"><i data-lucide="layers" class="w-4 h-4"></i> Catatan Bayar Double</span>
+                    <span id="badge-bayar-double" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-purple-500/20 text-purple-300">0</span>
+                </button>
                 <button type="button" data-tab="terima-tagihan" onclick="switchTab('terima-tagihan')" class="nav-item w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl font-bold text-slate-300 hover:bg-white/10 hover:text-white transition cursor-pointer">
                     <span class="flex items-center gap-2.5"><i data-lucide="file-spreadsheet" class="w-4 h-4"></i> Terima Data Tagihan</span>
                     <span id="badge-terima-tagihan" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-cyan-500/20 text-cyan-300">0</span>
@@ -650,6 +661,31 @@
 
             <!-- 1. DASHBOARD ANALITIK -->
             <section id="view-dashboard" class="space-y-6">
+                <!-- ALERT PENGINGAT CATATAN BAYAR DOUBLE (DARI BULAN SEBELUMNYA & PERIODE AKTIF) -->
+                <div id="dash-widget-double-card" class="rounded-2xl border-2 border-purple-500 bg-gradient-to-r from-purple-950 via-indigo-950 to-slate-900 text-white shadow-xl overflow-hidden double-alert-card-active">
+                    <div class="px-5 py-4 border-b border-purple-400/30 bg-purple-600/20 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-400 to-rose-500 text-slate-950 flex items-center justify-center shadow-lg shrink-0 animate-bounce">
+                                <i data-lucide="alert-triangle" class="w-6 h-6 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="px-2 py-0.5 rounded bg-rose-600 text-white text-[10px] font-black uppercase tracking-wider animate-pulse">PENTING &bull; ALERT BAYAR DOUBLE</span>
+                                    <h3 class="font-black text-sm sm:text-base text-white tracking-tight">Pengingat Pelanggan Bayar Double (Jatuh Tempo Bulan Ini)</h3>
+                                    <span id="dash-double-period-badge" class="px-2.5 py-0.5 rounded-full bg-white/15 text-amber-300 text-[10px] font-extrabold">Periode: Desember 2026</span>
+                                    <span id="dash-double-count-badge" class="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black">0 Pelanggan</span>
+                                </div>
+                                <p id="dash-double-subtitle" class="text-[11px] text-purple-200 font-medium mt-0.5">Daftar pelanggan yang terdaftar janji bayar double dari bulan sebelumnya dan harus dicek / diupdate total tagihan 2 bulannya di bulan ini</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="button" onclick="switchTab('catatan-double')" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black cursor-pointer transition shadow-md flex items-center gap-1.5">
+                                <i data-lucide="layers" class="w-4 h-4"></i> Buka Catatan Bayar Double &rarr;
+                            </button>
+                        </div>
+                    </div>
+                    <div id="dash-bayar-double-list" class="p-5 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5 text-xs"></div>
+                </div>
                 <!-- Ringkasan Status Tagihan Pelanggan (Mengikuti Bulan & Tahun Update PC) -->
                 <div id="dash-widget-status-card" class="bg-white rounded-2xl p-5 lg:p-6 border border-slate-200 shadow-xs space-y-5">
                     <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
@@ -1228,6 +1264,89 @@
                         </table>
                     </div>
                     <div id="janji-pagination" class="px-5 py-3 border-t border-slate-100 bg-slate-50/70 flex flex-wrap items-center justify-between gap-2 text-xs"></div>
+                </div>
+            </section>
+
+            <!-- 6C. CATATAN BAYAR DOUBLE PELANGGAN -->
+            <section id="view-catatan-double" class="hidden space-y-5">
+                <div class="bg-gradient-to-r from-slate-900 via-purple-950 to-slate-900 rounded-2xl p-5 text-white flex flex-wrap items-center justify-between gap-4 shadow-md">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="px-2 py-0.5 rounded-md bg-purple-500/25 border border-purple-400/40 text-purple-300 text-[10px] font-extrabold uppercase">Manajemen Pembayaran 2 Bulan</span>
+                            <span id="double-period-badge" class="px-2 py-0.5 rounded-md bg-blue-500/25 text-blue-200 text-[10px] font-extrabold uppercase">Periode Laporan: November 2026</span>
+                        </div>
+                        <h3 class="text-base font-black">Catatan Bayar Double Tagihan Pelanggan</h3>
+                        <p class="text-xs text-slate-300 mt-0.5">Catat pelanggan yang membayar double 2 bulan berturut-turut, tandai status DOUBLE di bulan pertama, dan update total double ke tagihan bulan berikutnya.</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2 text-xs">
+                        <button type="button" onclick="applyAllFilteredDoubleToBilling()" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold flex items-center gap-1.5 cursor-pointer shadow-lg shadow-emerald-600/30 transition">
+                            <i data-lucide="check-check" class="w-4 h-4"></i> Update Semua ke Tagihan
+                        </button>
+                        <button type="button" onclick="cancelAllFilteredDoubleFromBilling()" class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold flex items-center gap-1.5 cursor-pointer shadow-sm transition">
+                            <i data-lucide="rotate-ccw" class="w-4 h-4"></i> Batal Update Semua
+                        </button>
+                        <button type="button" onclick="printCatatanDoubleReport()" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-extrabold flex items-center gap-1.5 cursor-pointer transition">
+                            <i data-lucide="printer" class="w-4 h-4"></i> Cetak Laporan Double
+                        </button>
+                        <button type="button" onclick="openBayarDoubleModal(-1)" class="px-4 py-2.5 rounded-xl bg-purple-500 hover:bg-purple-600 text-white font-black flex items-center gap-1.5 cursor-pointer shadow-sm transition">
+                            <i data-lucide="plus" class="w-4 h-4"></i> Tambah Catatan Bayar Double
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs flex flex-wrap items-center justify-between gap-3 text-xs">
+                    <div class="flex flex-wrap items-center gap-2.5 flex-1">
+                        <div class="relative flex-1 min-w-[220px] max-w-md">
+                            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                            <input type="text" id="double-search" oninput="doublePage=1; renderCatatanDoubleView()" placeholder="Cari Nama Pelanggan, ID, Alamat, Petugas, atau Catatan..." class="w-full pl-10 pr-3.5 py-2 rounded-xl border border-slate-300 outline-none focus:border-purple-600">
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-extrabold text-slate-700">Periode Laporan:</span>
+                            <select id="double-month" onchange="doublePage=1; renderCatatanDoubleView(); updateAllSidebarBadges();" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                                <option value="ALL">Semua Bulan</option>
+                                <option value="01">Januari</option><option value="02">Februari</option><option value="03">Maret</option>
+                                <option value="04">April</option><option value="05">Mei</option><option value="06">Juni</option>
+                                <option value="07">Juli</option><option value="08">Agustus</option><option value="09">September</option>
+                                <option value="10">Oktober</option><option value="11" selected>November</option><option value="12">Desember</option>
+                            </select>
+                            <select id="double-year" onchange="doublePage=1; renderCatatanDoubleView(); updateAllSidebarBadges();" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                                <option value="2025">2025</option><option value="2026" selected>2026</option><option value="2027">2027</option><option value="2028">2028</option>
+                            </select>
+                        </div>
+                        <select id="double-filter-petugas" onchange="doublePage=1; renderCatatanDoubleView()" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                            <option value="ALL">Semua Petugas</option>
+                        </select>
+                        <select id="double-filter-applied" onchange="doublePage=1; renderCatatanDoubleView()" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                            <option value="ALL">Semua Status Update</option>
+                            <option value="SUDAH_B2">Sudah Update Total Bulan ke-2</option>
+                            <option value="BELUM_B2">Belum Update Total Bulan ke-2</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
+                    <div class="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between text-xs">
+                        <span id="double-table-header-title" class="font-extrabold text-slate-700 uppercase">Daftar Catatan Bayar Double — Periode November 2026</span>
+                        <span id="double-count-label" class="font-bold text-purple-700">0 Catatan Bayar Double</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs text-left">
+                            <thead>
+                                <tr class="bg-slate-50 text-slate-500 text-[11px] uppercase border-b border-slate-200">
+                                    <th class="px-3.5 py-3 font-extrabold text-center w-10">No</th>
+                                    <th class="px-4 py-3 font-extrabold">ID & Pelanggan</th>
+                                    <th class="px-4 py-3 font-extrabold">Alamat & No. HP</th>
+                                    <th class="px-4 py-3 font-extrabold text-center">Cakupan 2 Bulan</th>
+                                    <th class="px-4 py-3 font-extrabold text-right">Rincian Tagihan</th>
+                                    <th class="px-4 py-3 font-extrabold">Keterangan Bayar Double</th>
+                                    <th class="px-4 py-3 font-extrabold text-center">Status di Tagihan</th>
+                                    <th class="px-4 py-3 font-extrabold text-center">Aksi & Update Tagihan</th>
+                                </tr>
+                            </thead>
+                            <tbody id="double-tbody" class="divide-y divide-slate-100"></tbody>
+                        </table>
+                    </div>
+                    <div id="double-pagination" class="px-5 py-3 border-t border-slate-100 bg-slate-50/70 flex flex-wrap items-center justify-between gap-2 text-xs"></div>
                 </div>
             </section>
 
@@ -2100,6 +2219,10 @@
                                     <input type="checkbox" id="set-dash-w-janji" checked onchange="applyVisualThemeFromInputs()" class="rounded text-blue-600">
                                     <span>Pengingat Catatan Janji Bayar</span>
                                 </label>
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-purple-200 bg-purple-50/70 cursor-pointer font-bold text-purple-900">
+                                    <input type="checkbox" id="set-dash-w-double" checked onchange="applyVisualThemeFromInputs()" class="rounded text-purple-600">
+                                    <span>Alert Pengingat Catatan Bayar Double</span>
+                                </label>
                             </div>
                         </div>
                     </div>
@@ -2657,6 +2780,92 @@
         </div>
     </div>
 
+    <!-- 4C. MODAL CATATAN BAYAR DOUBLE PELANGGAN -->
+    <div id="bayar-double-modal" class="fixed inset-0 bg-slate-950/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden text-xs">
+            <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+                <h3 id="double-modal-title" class="font-black text-sm text-slate-900">Tambah Catatan Bayar Double Pelanggan</h3>
+                <button type="button" onclick="closeBayarDoubleModal()" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500 cursor-pointer"><i data-lucide="x" class="w-4 h-4"></i></button>
+            </div>
+            <form id="bayar-double-form" onsubmit="saveBayarDoubleForm(event)" class="p-6 space-y-3.5">
+                <input type="hidden" id="double-edit-index" value="-1">
+                <div class="space-y-1 relative" id="double-cust-search-wrapper">
+                    <label class="font-bold text-slate-700">Pilih / Cari Pelanggan *</label>
+                    <div class="relative">
+                        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                        <input type="text" id="double-nama" required autocomplete="off" oninput="filterDoubleCustomerDropdown(this.value)" onfocus="filterDoubleCustomerDropdown(this.value)" placeholder="Ketik nama atau ID pelanggan..." class="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-300 font-bold uppercase outline-none focus:border-purple-600">
+                    </div>
+                    <div id="double-cust-dropdown" class="hidden absolute left-0 right-0 top-full mt-1 bg-white border border-slate-200 rounded-xl shadow-xl max-h-48 overflow-y-auto z-50 divide-y divide-slate-100"></div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">ID Pelanggan</label>
+                        <input type="text" id="double-id" placeholder="PLG001" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold uppercase">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Alamat / Lokasi *</label>
+                        <select id="double-alamat" required class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold"></select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">No. HP / WhatsApp</label>
+                        <input type="text" id="double-hp" placeholder="08xxxxxxxxxx" class="w-full px-3 py-2 rounded-xl border border-slate-300">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Petugas / Kolektor *</label>
+                        <select id="double-petugas" required class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold uppercase"></select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Bulan 1 (Periode Laporan) *</label>
+                        <select id="double-target-month" required onchange="syncDoubleSecondMonthAndSummary()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold">
+                            <option value="01">Januari</option><option value="02">Februari</option><option value="03">Maret</option>
+                            <option value="04">April</option><option value="05">Mei</option><option value="06">Juni</option>
+                            <option value="07">Juli</option><option value="08">Agustus</option><option value="09">September</option>
+                            <option value="10">Oktober</option><option value="11" selected>November</option><option value="12">Desember</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Tahun Bulan 1 *</label>
+                        <select id="double-target-year" required onchange="syncDoubleSecondMonthAndSummary()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold">
+                            <option value="2025">2025</option><option value="2026" selected>2026</option><option value="2027">2027</option><option value="2028">2028</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Bulan 2 (Tagihan Double) *</label>
+                        <select id="double-next-month" required onchange="onChangeDoubleSecondMonth()" class="w-full px-3 py-2 rounded-xl border border-purple-300 bg-purple-50/40 font-bold text-purple-900">
+                            <option value="01">Januari</option><option value="02">Februari</option><option value="03">Maret</option>
+                            <option value="04">April</option><option value="05">Mei</option><option value="06">Juni</option>
+                            <option value="07">Juli</option><option value="08">Agustus</option><option value="09">September</option>
+                            <option value="10">Oktober</option><option value="11">November</option><option value="12" selected>Desember</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Tahun Bulan 2 *</label>
+                        <select id="double-next-year" required onchange="onChangeDoubleSecondMonth()" class="w-full px-3 py-2 rounded-xl border border-purple-300 bg-purple-50/40 font-bold text-purple-900">
+                            <option value="2025">2025</option><option value="2026" selected>2026</option><option value="2027">2027</option><option value="2028">2028</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Tagihan per Bulan (Rp) *</label>
+                        <input type="text" id="double-nominal-paket" required oninput="formatInputRibuan(this); calcDoubleTotalInput()" placeholder="100.000" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold text-right text-slate-800">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Total Bayar Double 2 Bulan (Rp)</label>
+                        <input type="text" id="double-total-rp" readonly class="w-full px-3 py-2 rounded-xl border border-purple-300 bg-purple-50 font-black text-right text-purple-800">
+                    </div>
+                    <div class="sm:col-span-2 space-y-1">
+                        <label class="font-bold text-slate-700">Keterangan Bayar Double *</label>
+                        <input type="text" id="double-ket-teks" required placeholder="Contoh: Bayar double Desember 2026 & Januari 2027" class="w-full px-3 py-2 rounded-xl border border-purple-300 bg-purple-50/40 font-bold text-slate-900">
+                        <p class="text-[10px] text-slate-500">Bulan 1 otomatis berstatus <b>DOUBLE</b> (total tetap), dan Bulan 2 akan terisi total 2 bulan saat klik <b>Update ke Tagihan</b>.</p>
+                    </div>
+                </div>
+                <div class="flex justify-end gap-2 pt-3 border-t border-slate-100">
+                    <button type="button" onclick="closeBayarDoubleModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 cursor-pointer">Batal</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-extrabold cursor-pointer">Simpan Catatan Double</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
     <!-- 5. MODAL PAKET INTERNET -->
     <div id="paket-modal" class="fixed inset-0 bg-slate-950/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden text-xs">
@@ -3060,7 +3269,8 @@
                 kpi: false,
                 kolektor: true,
                 ops: true,
-                janji: true
+                janji: true,
+                bayarDouble: true
             },
             waTemplates: {
                 "LUNAS":
@@ -3397,6 +3607,7 @@
         let allPSB = loadValidArrayFromStorage("like_billing_psb", DEFAULT_PSB_DATA);
         let allOff = loadValidArrayFromStorage("like_billing_off", DEFAULT_OFF_DATA);
         let allJanjiBayar = loadValidArrayFromStorage("like_billing_janji_bayar", []);
+        let allBayarDouble = loadValidArrayFromStorage("like_billing_bayar_double", []);
         let allPengeluaran = loadValidArrayFromStorage("like_billing_pengeluaran", []).map(item => ({
             ...item,
             jenis: ["PENGELUARAN", "HUTANG", "BON"].includes(String(item.jenis || "").toUpperCase())
@@ -3425,6 +3636,7 @@
         let psbPage = 1, psbPageSize = 50;
         let offPage = 1, offPageSize = 50;
         let janjiPage = 1, janjiPageSize = 50;
+        let doublePage = 1, doublePageSize = 50;
         let pengeluaranPage = 1, pengeluaranPageSize = 50;
         let logPage = 1, logPageSize = 50;
         let searchDebounceTimer = null;
@@ -3525,6 +3737,8 @@
         function setOffPageSize(s) { offPageSize = parseInt(s, 10) || 50; offPage = 1; renderOffView(); }
         function setJanjiPage(p) { janjiPage = p; renderCatatanTagihanView(); }
         function setJanjiPageSize(s) { janjiPageSize = parseInt(s, 10) || 50; janjiPage = 1; renderCatatanTagihanView(); }
+        function setDoublePage(p) { doublePage = p; renderCatatanDoubleView(); }
+        function setDoublePageSize(s) { doublePageSize = parseInt(s, 10) || 50; doublePage = 1; renderCatatanDoubleView(); }
         function setPengeluaranPage(p) { pengeluaranPage = p; renderPengeluaranView(); }
         function setPengeluaranPageSize(s) { pengeluaranPageSize = parseInt(s, 10) || 50; pengeluaranPage = 1; renderPengeluaranView(); }
         function setLogPage(p) { logPage = p; renderRiwayatView(); }
@@ -3551,6 +3765,7 @@
                 localStorage.setItem("like_billing_psb", JSON.stringify(allPSB));
                 localStorage.setItem("like_billing_off", JSON.stringify(allOff));
                 localStorage.setItem("like_billing_janji_bayar", JSON.stringify(allJanjiBayar));
+                localStorage.setItem("like_billing_bayar_double", JSON.stringify(allBayarDouble));
                 localStorage.setItem("like_billing_pengeluaran", JSON.stringify(allPengeluaran));
                 localStorage.setItem("like_billing_activity_logs", JSON.stringify(allActivityLogs));
                 localStorage.setItem("like_billing_gg_isp", JSON.stringify(allGangguanISP));
@@ -5798,6 +6013,644 @@
                 </html>
             `;
             openPrintPreviewModal(html, `Laporan_Janji_Bayar_${periodTitle}`);
+        }
+
+        // ==================== 6C. CATATAN BAYAR DOUBLE PELANGGAN ====================
+        function getNextMonthYearPair(mStr, yStr) {
+            const mNum = parseInt(mStr, 10) || 1;
+            const yNum = parseInt(yStr, 10) || new Date().getFullYear();
+            const nextM = mNum === 12 ? 1 : mNum + 1;
+            const nextY = mNum === 12 ? yNum + 1 : yNum;
+            return {
+                month: String(nextM).padStart(2, "0"),
+                year: String(nextY)
+            };
+        }
+
+        function matchesDoublePeriodFilter(item, targetMonth, targetYear) {
+            if (targetMonth && targetMonth !== "ALL" && String(item.periodeBulan1 || "") !== targetMonth) return false;
+            if (targetYear && String(item.periodeTahun1 || "") !== targetYear) return false;
+            return true;
+        }
+
+        function filterDoubleCustomerDropdown(query = "") {
+            const dropdown = document.getElementById("double-cust-dropdown");
+            if (!dropdown) return;
+            const q = String(query || "").trim().toLowerCase();
+
+            const custMap = new Map();
+            masterCustomers.forEach(c => {
+                if (c.nama) {
+                    custMap.set(c.nama.toUpperCase(), {
+                        id: c.id || "",
+                        nama: c.nama.toUpperCase(),
+                        alamat: c.alamat || "",
+                        hp: c.hp || "",
+                        paket: parseNumber(c.paket || 0),
+                        petugas: (c.petugas || "arep").toLowerCase()
+                    });
+                }
+            });
+            ensureActiveBillingList().forEach(b => {
+                if (b.nama) {
+                    const up = b.nama.toUpperCase();
+                    if (!custMap.has(up)) {
+                        custMap.set(up, {
+                            id: b.id || "",
+                            nama: up,
+                            alamat: b.alamat || "",
+                            hp: b.hp || "",
+                            paket: parseNumber(b.paket || b.total || 0),
+                            petugas: (b.petugas || "arep").toLowerCase()
+                        });
+                    } else if (parseNumber(b.paket) > 0) {
+                        custMap.get(up).paket = parseNumber(b.paket);
+                    }
+                }
+            });
+
+            const allList = Array.from(custMap.values()).sort((a, b) => a.nama.localeCompare(b.nama));
+            const matched = allList.filter(c =>
+                !q || c.nama.toLowerCase().includes(q) || c.id.toLowerCase().includes(q) || c.alamat.toLowerCase().includes(q)
+            ).slice(0, 40);
+
+            if (matched.length === 0) {
+                dropdown.innerHTML = `<div class="px-3.5 py-2.5 text-slate-500 text-[11px]">Pelanggan tidak ditemukan di daftar. Nama <b>"${escapeHTML(query.toUpperCase())}"</b> tetap bisa disimpan.</div>`;
+            } else {
+                dropdown.innerHTML = matched.map(c => `
+                    <div onclick="selectDoubleCustomer('${escapeHTML(c.id.replace(/'/g, "\\'"))}', '${escapeHTML(c.nama.replace(/'/g, "\\'"))}', '${escapeHTML(c.alamat.replace(/'/g, "\\'"))}', '${escapeHTML(c.hp.replace(/'/g, "\\'"))}', '${escapeHTML(c.petugas.replace(/'/g, "\\'"))}', ${parseNumber(c.paket)})" class="px-3.5 py-2 hover:bg-purple-50 cursor-pointer flex items-center justify-between transition">
+                        <div>
+                            <div class="font-extrabold text-slate-900 text-xs">${escapeHTML(c.nama)}</div>
+                            <div class="text-[10px] text-slate-500 font-semibold">${escapeHTML(c.id || "-")} &bull; ${escapeHTML(c.alamat || "-")} &bull; Paket: Rp ${formatRibuan(c.paket)} &bull; Petugas: ${escapeHTML(c.petugas.toUpperCase())}</div>
+                        </div>
+                        <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800 font-bold text-[10px]">Pilih</span>
+                    </div>
+                `).join("");
+            }
+            dropdown.classList.remove("hidden");
+        }
+
+        function selectDoubleCustomer(id, nama, alamat, hp, petugas, paket) {
+            document.getElementById("double-id").value = id || "";
+            document.getElementById("double-nama").value = nama || "";
+            if (alamat) setSelectValueSafely("double-alamat", alamat);
+            document.getElementById("double-hp").value = hp || "";
+            if (petugas) setSelectValueSafely("double-petugas", petugas.toLowerCase(), petugas.toUpperCase());
+            const nom = parseNumber(paket) > 0 ? parseNumber(paket) : 100000;
+            document.getElementById("double-nominal-paket").value = formatRibuan(nom);
+            calcDoubleTotalInput();
+            const dd = document.getElementById("double-cust-dropdown");
+            if (dd) dd.classList.add("hidden");
+        }
+
+        function calcDoubleTotalInput() {
+            const nom = parseNumber(document.getElementById("double-nominal-paket")?.value || 0);
+            const totEl = document.getElementById("double-total-rp");
+            if (totEl) totEl.value = formatRibuan(nom * 2);
+        }
+
+        function syncDoubleSecondMonthAndSummary() {
+            const m1 = document.getElementById("double-target-month")?.value || getCurrentPeriodMonth();
+            const y1 = document.getElementById("double-target-year")?.value || getCurrentPeriodYear();
+            const nextPair = getNextMonthYearPair(m1, y1);
+            const m2El = document.getElementById("double-next-month");
+            const y2El = document.getElementById("double-next-year");
+            if (m2El) m2El.value = nextPair.month;
+            if (y2El) setSelectValueSafely("double-next-year", nextPair.year);
+            onChangeDoubleSecondMonth();
+        }
+
+        function onChangeDoubleSecondMonth() {
+            const m1 = document.getElementById("double-target-month")?.value || getCurrentPeriodMonth();
+            const y1 = document.getElementById("double-target-year")?.value || getCurrentPeriodYear();
+            const m2 = document.getElementById("double-next-month")?.value || getNextMonthYearPair(m1, y1).month;
+            const y2 = document.getElementById("double-next-year")?.value || getNextMonthYearPair(m1, y1).year;
+            const ketEl = document.getElementById("double-ket-teks");
+            if (ketEl) {
+                const label1 = `${MONTH_NAMES_ID[m1] || m1} ${y1}`;
+                const label2 = `${MONTH_NAMES_ID[m2] || m2} ${y2}`;
+                ketEl.value = `Bayar double ${label1} & ${label2}`;
+            }
+            calcDoubleTotalInput();
+        }
+
+        function ensureBillingListForPeriod(mStr, yStr) {
+            const periodKey = `${mStr}-${yStr}`;
+            const periodLabel = `${MONTH_NAMES_ID[mStr] || mStr} ${yStr}`;
+            if (!Array.isArray(monthlyBillsStore[periodKey]) || monthlyBillsStore[periodKey].length === 0) {
+                if (periodKey === "11-2026") {
+                    monthlyBillsStore[periodKey] = JSON.parse(JSON.stringify(DEFAULT_BILLS_11_2026));
+                } else {
+                    monthlyBillsStore[periodKey] = masterCustomers.map(mc => ({
+                        id: mc.id,
+                        nama: mc.nama,
+                        alamat: mc.alamat,
+                        hp: mc.hp || "",
+                        paket: parseNumber(mc.paket),
+                        diskon: 0,
+                        telat: 0,
+                        total: parseNumber(mc.paket),
+                        status: "BELUM LUNAS",
+                        pppoe: mc.pppoe || "",
+                        ket: `Tagihan ${periodLabel}`,
+                        petugas: mc.petugas || "arep"
+                    }));
+                }
+            }
+            return monthlyBillsStore[periodKey];
+        }
+
+        function renderCatatanDoubleView() {
+            const q = (document.getElementById("double-search")?.value || "").toLowerCase();
+            const dMonth = document.getElementById("double-month")?.value || getCurrentPeriodMonth();
+            const dYear = document.getElementById("double-year")?.value || getCurrentPeriodYear();
+            const fPtg = (document.getElementById("double-filter-petugas")?.value || "ALL").toLowerCase();
+            const fApp = document.getElementById("double-filter-applied")?.value || "ALL";
+
+            const periodTitle = dMonth === "ALL" ? `Semua Bulan ${dYear}` : `${MONTH_NAMES_ID[dMonth] || dMonth} ${dYear}`;
+            const badgeEl = document.getElementById("double-period-badge");
+            if (badgeEl) badgeEl.textContent = `Periode Laporan: ${periodTitle}`;
+            const headerEl = document.getElementById("double-table-header-title");
+            if (headerEl) headerEl.textContent = `Daftar Catatan Bayar Double — Periode ${periodTitle}`;
+
+            const filtered = allBayarDouble.map((item, idx) => ({ ...item, _idx: idx }))
+                .filter(item => matchesDoublePeriodFilter(item, dMonth, dYear))
+                .filter(item => fPtg === "all" || !fPtg || (item.petugas || "").toLowerCase() === fPtg)
+                .filter(item => {
+                    if (fApp === "SUDAH_B2") return !!item.diterapkanBulan2;
+                    if (fApp === "BELUM_B2") return !item.diterapkanBulan2;
+                    return true;
+                })
+                .filter(item => !q || [item.custId, item.nama, item.alamat, item.hp, item.petugas, item.keteranganTambahan]
+                    .some(v => String(v || "").toLowerCase().includes(q)));
+
+            const countEl = document.getElementById("double-count-label");
+            if (countEl) countEl.textContent = `${filtered.length} Catatan Bayar Double (${periodTitle})`;
+
+            const tbody = document.getElementById("double-tbody");
+            if (!tbody) return;
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="8" class="px-4 py-8 text-center text-slate-400 font-semibold">Belum ada catatan bayar double pada periode ${escapeHTML(periodTitle)}. Klik <b>+ Tambah Catatan Bayar Double</b>.</td></tr>`;
+                renderPaginationBar("double-pagination", 1, doublePageSize, 0, "setDoublePage", "setDoublePageSize");
+                return;
+            }
+
+            const totalPages = Math.max(1, Math.ceil(filtered.length / doublePageSize));
+            if (doublePage > totalPages) doublePage = totalPages;
+            const startOffset = (doublePage - 1) * doublePageSize;
+            const pageItems = filtered.slice(startOffset, startOffset + doublePageSize);
+
+            tbody.innerHTML = pageItems.map((item, i) => {
+                const perKey1 = `${item.periodeBulan1}-${item.periodeTahun1}`;
+                const perKey2 = `${item.periodeBulan2}-${item.periodeTahun2}`;
+                const perLabel1 = `${MONTH_NAMES_ID[item.periodeBulan1] || item.periodeBulan1} ${item.periodeTahun1}`;
+                const perLabel2 = `${MONTH_NAMES_ID[item.periodeBulan2] || item.periodeBulan2} ${item.periodeTahun2}`;
+
+                const bills1 = monthlyBillsStore[perKey1] || [];
+                const matchedBill1 = bills1.find(b =>
+                    (item.custId && String(b.id || "").toUpperCase() === String(item.custId || "").toUpperCase()) ||
+                    String(b.nama || "").toUpperCase() === String(item.nama || "").toUpperCase()
+                );
+                const bills2 = monthlyBillsStore[perKey2] || [];
+                const matchedBill2 = bills2.find(b =>
+                    (item.custId && String(b.id || "").toUpperCase() === String(item.custId || "").toUpperCase()) ||
+                    String(b.nama || "").toUpperCase() === String(item.nama || "").toUpperCase()
+                );
+
+                const statusB1Badge = matchedBill1
+                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black ${matchedBill1.status === "DOUBLE" ? "bg-purple-100 text-purple-800" : "bg-slate-100 text-slate-700"}">${escapeHTML(perLabel1)}: ${escapeHTML(matchedBill1.status)}</span>`
+                    : `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-500">${escapeHTML(perLabel1)}: Belum ada</span>`;
+
+                const statusB2Badge = matchedBill2
+                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black ${matchedBill2.status === "LUNAS" ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"}">${escapeHTML(perLabel2)}: ${escapeHTML(matchedBill2.status)} (Rp ${formatRibuan(matchedBill2.total)})</span>`
+                    : `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-500">${escapeHTML(perLabel2)}: Belum di Tagihan</span>`;
+
+                const nomPaket = parseNumber(item.nominalPaket || 0);
+                const totDouble = parseNumber(item.totalDouble || nomPaket * 2);
+
+                return `
+                    <tr class="hover:bg-purple-50/30 transition">
+                        <td class="px-3.5 py-3 text-center font-bold text-slate-500">${startOffset + i + 1}</td>
+                        <td class="px-4 py-3">
+                            <span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 font-mono text-[10px] font-bold">${escapeHTML(item.custId || "-")}</span>
+                            <div class="font-extrabold text-slate-900 mt-0.5">${escapeHTML(item.nama)}</div>
+                        </td>
+                        <td class="px-4 py-3">
+                            <div class="font-bold text-slate-700">${escapeHTML(item.alamat || "-")}</div>
+                            <div class="text-[11px] font-mono text-slate-500">${escapeHTML(item.hp || "-")} &bull; <b class="uppercase text-indigo-700">${escapeHTML(item.petugas || "-")}</b></div>
+                        </td>
+                        <td class="px-4 py-3 text-center">
+                            <div class="inline-flex flex-col items-center gap-1">
+                                <span class="px-2.5 py-0.5 rounded-lg bg-purple-100 text-purple-900 font-extrabold text-[10px]">1. ${escapeHTML(perLabel1)}</span>
+                                <span class="px-2.5 py-0.5 rounded-lg bg-blue-100 text-blue-900 font-extrabold text-[10px]">2. ${escapeHTML(perLabel2)}</span>
+                            </div>
+                        </td>
+                        <td class="px-4 py-3 text-right">
+                            <div class="text-[10px] text-slate-500">Per Bulan: Rp ${formatRibuan(nomPaket)}</div>
+                            <div class="font-black text-purple-800 text-xs mt-0.5">Total Double: Rp ${formatRibuan(totDouble)}</div>
+                        </td>
+                        <td class="px-4 py-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-purple-100/80 text-purple-900 font-extrabold text-[11px]">${escapeHTML(item.keteranganTambahan || "-")}</span>
+                        </td>
+                        <td class="px-4 py-3 text-center space-y-1">
+                            <div>${statusB1Badge}</div>
+                            <div>${statusB2Badge}</div>
+                            <div>
+                                ${item.diterapkanBulan2
+                                    ? `<span class="text-[10px] font-extrabold text-emerald-700">&#10003; Total double sudah diupdate ke ${escapeHTML(perLabel2)}</span>`
+                                    : `<span class="text-[10px] font-bold text-amber-700">Menunggu update ke ${escapeHTML(perLabel2)}</span>`
+                                }
+                            </div>
+                        </td>
+                        <td class="px-4 py-3 text-center">
+                            <div class="inline-flex flex-wrap items-center justify-center gap-1.5">
+                                <button type="button" onclick="applySingleDoubleToBilling(${item._idx})" title="Update Total Double ke Tagihan Pelanggan (${escapeHTML(perLabel2)})" class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-[10px] cursor-pointer shadow-xs transition">
+                                    Update ke Tagihan
+                                </button>
+                                <button type="button" onclick="cancelSingleDoubleFromBilling(${item._idx})" title="Batal Update Tagihan Double" class="px-2.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-[10px] cursor-pointer shadow-xs transition">
+                                    Batal Update
+                                </button>
+                                <button type="button" onclick="openBayarDoubleModal(${item._idx})" title="Edit" class="p-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-700 cursor-pointer"><i data-lucide="pencil" class="w-3.5 h-3.5"></i></button>
+                                <button type="button" onclick="deleteBayarDouble(${item._idx})" title="Hapus" class="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 cursor-pointer"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+            }).join("");
+
+            renderPaginationBar("double-pagination", doublePage, doublePageSize, filtered.length, "setDoublePage", "setDoublePageSize");
+            scheduleLucideIcons(tbody);
+        }
+
+        function openBayarDoubleModal(idx = -1) {
+            populateDropdownOptions();
+            document.getElementById("double-edit-index").value = idx;
+            document.getElementById("double-modal-title").textContent = idx >= 0 ? "Edit Catatan Bayar Double" : "Tambah Catatan Bayar Double Pelanggan";
+
+            const activeM = document.getElementById("double-month")?.value;
+            const activeY = document.getElementById("double-year")?.value || getCurrentPeriodYear();
+            const defaultM1 = (activeM && activeM !== "ALL") ? activeM : getCurrentPeriodMonth();
+
+            if (idx >= 0 && allBayarDouble[idx]) {
+                const d = allBayarDouble[idx];
+                document.getElementById("double-id").value = d.custId || "";
+                document.getElementById("double-nama").value = d.nama || "";
+                setSelectValueSafely("double-alamat", d.alamat);
+                document.getElementById("double-hp").value = d.hp || "";
+                setSelectValueSafely("double-petugas", (d.petugas || "arep").toLowerCase(), (d.petugas || "AREP").toUpperCase());
+                document.getElementById("double-target-month").value = d.periodeBulan1 || defaultM1;
+                setSelectValueSafely("double-target-year", d.periodeTahun1 || activeY);
+                const nextP = getNextMonthYearPair(d.periodeBulan1 || defaultM1, d.periodeTahun1 || activeY);
+                document.getElementById("double-next-month").value = d.periodeBulan2 || nextP.month;
+                setSelectValueSafely("double-next-year", d.periodeTahun2 || nextP.year);
+                document.getElementById("double-nominal-paket").value = formatRibuan(d.nominalPaket || 100000);
+                document.getElementById("double-total-rp").value = formatRibuan(d.totalDouble || parseNumber(d.nominalPaket || 100000) * 2);
+                document.getElementById("double-ket-teks").value = d.keteranganTambahan || "";
+            } else {
+                document.getElementById("bayar-double-form").reset();
+                document.getElementById("double-target-month").value = defaultM1;
+                setSelectValueSafely("double-target-year", activeY);
+                const defaultPkt = allPaket.find(p => parseNumber(p.harga) === 100000) || allPaket[0];
+                const defaultNom = defaultPkt ? parseNumber(defaultPkt.harga) : 100000;
+                document.getElementById("double-nominal-paket").value = formatRibuan(defaultNom);
+                syncDoubleSecondMonthAndSummary();
+            }
+
+            const dd = document.getElementById("double-cust-dropdown");
+            if (dd) dd.classList.add("hidden");
+            const m = document.getElementById("bayar-double-modal");
+            m.classList.remove("hidden"); m.classList.add("flex");
+            scheduleLucideIcons(m);
+        }
+
+        function closeBayarDoubleModal() {
+            const m = document.getElementById("bayar-double-modal");
+            if (m) {
+                m.classList.add("hidden");
+                m.classList.remove("flex");
+            }
+        }
+
+        function applyDoubleStatusToMonth1(item) {
+            const m1 = item.periodeBulan1;
+            const y1 = item.periodeTahun1;
+            const billList1 = ensureBillingListForPeriod(m1, y1);
+            const bill1 = billList1.find(b =>
+                (item.custId && String(b.id || "").toUpperCase() === String(item.custId || "").toUpperCase()) ||
+                String(b.nama || "").toUpperCase() === String(item.nama || "").toUpperCase()
+            );
+            if (!bill1) return false;
+
+            if (item.prevStatusBulan1 === undefined) {
+                item.prevStatusBulan1 = bill1.status || "BELUM LUNAS";
+            }
+            bill1.status = "DOUBLE";
+            const appendText = String(item.keteranganTambahan || "").trim();
+            const currentKet = String(bill1.ket || "").trim();
+            if (appendText && !currentKet.toLowerCase().includes(appendText.toLowerCase())) {
+                bill1.ket = currentKet ? `${currentKet} | ${appendText}` : appendText;
+            }
+            monthlyBillsStore[`${m1}-${y1}`] = billList1;
+            item.diterapkanBulan1 = true;
+            return true;
+        }
+
+        function saveBayarDoubleForm(e) {
+            e.preventDefault();
+            const idx = parseInt(document.getElementById("double-edit-index").value, 10);
+            const nomPaket = parseNumber(document.getElementById("double-nominal-paket").value);
+            const obj = {
+                custId: document.getElementById("double-id").value.trim().toUpperCase(),
+                nama: document.getElementById("double-nama").value.trim().toUpperCase(),
+                alamat: document.getElementById("double-alamat").value,
+                hp: document.getElementById("double-hp").value.trim(),
+                petugas: document.getElementById("double-petugas").value.toLowerCase(),
+                periodeBulan1: document.getElementById("double-target-month").value,
+                periodeTahun1: document.getElementById("double-target-year").value,
+                periodeBulan2: document.getElementById("double-next-month").value,
+                periodeTahun2: document.getElementById("double-next-year").value,
+                nominalPaket: nomPaket,
+                totalDouble: nomPaket * 2,
+                keteranganTambahan: document.getElementById("double-ket-teks").value.trim(),
+                diterapkanBulan1: idx >= 0 && allBayarDouble[idx] ? !!allBayarDouble[idx].diterapkanBulan1 : false,
+                diterapkanBulan2: idx >= 0 && allBayarDouble[idx] ? !!allBayarDouble[idx].diterapkanBulan2 : false,
+                prevStatusBulan1: idx >= 0 && allBayarDouble[idx] ? allBayarDouble[idx].prevStatusBulan1 : undefined
+            };
+
+            const appliedM1 = applyDoubleStatusToMonth1(obj);
+
+            if (idx >= 0) {
+                allBayarDouble[idx] = obj;
+                recordUserActivity("EDIT", "Catatan Bayar Double", obj.nama, `Edit catatan bayar double ${obj.nama} (${obj.keteranganTambahan})`);
+            } else {
+                allBayarDouble.push(obj);
+                recordUserActivity("TAMBAH", "Catatan Bayar Double", obj.nama, `Tambah catatan bayar double ${obj.nama} (${obj.keteranganTambahan})`);
+            }
+
+            closeBayarDoubleModal();
+            updateAllSidebarBadges();
+            refreshActiveTabOnly();
+            triggerAutoSave(appliedM1 ? ["database_catatan_bayar_double.csv", "database_pelanggan.csv"] : "database_catatan_bayar_double.csv", true);
+            const label1 = `${MONTH_NAMES_ID[obj.periodeBulan1] || obj.periodeBulan1} ${obj.periodeTahun1}`;
+            showToast(`Catatan bayar double "${obj.nama}" disimpan & status ${label1} ditandai DOUBLE`, "success");
+        }
+
+        function deleteBayarDouble(idx) {
+            if (!allBayarDouble[idx]) return;
+            const deletedItem = { ...allBayarDouble[idx] };
+            openActionConfirmModal(
+                "Hapus Catatan Bayar Double",
+                `Apakah Anda yakin ingin menghapus catatan bayar double <b>"${escapeHTML(deletedItem.nama)}"</b>?`,
+                () => {
+                    cancelSingleDoubleFromBilling(idx, true);
+                    allBayarDouble.splice(idx, 1);
+                    recordUserActivity("HAPUS", "Catatan Bayar Double", deletedItem.nama, `Menghapus catatan bayar double ${deletedItem.nama} (${deletedItem.keteranganTambahan})`);
+                    updateAllSidebarBadges();
+                    refreshActiveTabOnly();
+                    triggerAutoSave(["database_catatan_bayar_double.csv", "database_pelanggan.csv"], true);
+                    showToast("Catatan bayar double dihapus", "info");
+                },
+                "Iya, Hapus",
+                "Tidak, Batalkan"
+            );
+        }
+
+        function applySingleDoubleToBilling(idx, silent = false) {
+            const item = allBayarDouble[idx];
+            if (!item) return false;
+
+            applyDoubleStatusToMonth1(item);
+
+            const m2 = item.periodeBulan2;
+            const y2 = item.periodeTahun2;
+            const periodKey2 = `${m2}-${y2}`;
+            const periodLabel2 = `${MONTH_NAMES_ID[m2] || m2} ${y2}`;
+
+            const billList2 = ensureBillingListForPeriod(m2, y2);
+            const bill2 = billList2.find(b =>
+                (item.custId && String(b.id || "").toUpperCase() === String(item.custId || "").toUpperCase()) ||
+                String(b.nama || "").toUpperCase() === String(item.nama || "").toUpperCase()
+            );
+
+            if (!bill2) {
+                if (!silent) showToast(`Pelanggan "${item.nama}" tidak ditemukan di Tagihan Pelanggan periode ${periodLabel2}`, "warning");
+                return false;
+            }
+
+            const basePaket = parseNumber(item.nominalPaket || bill2.paket || 0);
+            const totalDouble = parseNumber(item.totalDouble || basePaket * 2);
+            bill2.paket = totalDouble;
+            bill2.total = Math.max(0, totalDouble - parseNumber(bill2.diskon || 0) + parseNumber(bill2.telat || 0));
+
+            const appendText = String(item.keteranganTambahan || "").trim();
+            const currentKet = String(bill2.ket || "").trim();
+            if (appendText && !currentKet.toLowerCase().includes(appendText.toLowerCase())) {
+                bill2.ket = currentKet ? `${currentKet} | ${appendText}` : appendText;
+            }
+
+            item.diterapkanBulan2 = true;
+            monthlyBillsStore[periodKey2] = billList2;
+
+            if (!silent) {
+                recordUserActivity("EDIT", "Catatan Bayar Double", item.nama, `Update total double Rp ${formatRibuan(bill2.total)} ke Tagihan Pelanggan periode ${periodLabel2}`);
+                refreshActiveTabOnly();
+                triggerAutoSave(["database_catatan_bayar_double.csv", "database_pelanggan.csv"], true);
+                showToast(`Tagihan ${item.nama} periode ${periodLabel2} berhasil diupdate menjadi Rp ${formatRibuan(bill2.total)}`, "success");
+            }
+            return true;
+        }
+
+        function cancelSingleDoubleFromBilling(idx, silent = false) {
+            const item = allBayarDouble[idx];
+            if (!item) return false;
+
+            const appendText = String(item.keteranganTambahan || "").trim();
+            const escaped = appendText.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+            // Pulihkan Bulan 1
+            const perKey1 = `${item.periodeBulan1}-${item.periodeTahun1}`;
+            const billList1 = monthlyBillsStore[perKey1] || [];
+            const bill1 = billList1.find(b =>
+                (item.custId && String(b.id || "").toUpperCase() === String(item.custId || "").toUpperCase()) ||
+                String(b.nama || "").toUpperCase() === String(item.nama || "").toUpperCase()
+            );
+            if (bill1) {
+                if (bill1.status === "DOUBLE") {
+                    bill1.status = item.prevStatusBulan1 || "BELUM LUNAS";
+                }
+                if (appendText) {
+                    bill1.ket = String(bill1.ket || "")
+                        .replace(new RegExp(`\\s*\\|\\s*${escaped}`, "gi"), "")
+                        .replace(new RegExp(`${escaped}\\s*\\|\\s*`, "gi"), "")
+                        .replace(new RegExp(`^${escaped}$`, "gi"), "")
+                        .trim();
+                }
+                monthlyBillsStore[perKey1] = billList1;
+            }
+            item.diterapkanBulan1 = false;
+
+            // Pulihkan Bulan 2
+            const perKey2 = `${item.periodeBulan2}-${item.periodeTahun2}`;
+            const billList2 = monthlyBillsStore[perKey2] || [];
+            const bill2 = billList2.find(b =>
+                (item.custId && String(b.id || "").toUpperCase() === String(item.custId || "").toUpperCase()) ||
+                String(b.nama || "").toUpperCase() === String(item.nama || "").toUpperCase()
+            );
+            if (bill2) {
+                const normalPaket = parseNumber(item.nominalPaket || 0);
+                if (normalPaket > 0) {
+                    bill2.paket = normalPaket;
+                    bill2.total = Math.max(0, normalPaket - parseNumber(bill2.diskon || 0) + parseNumber(bill2.telat || 0));
+                }
+                if (appendText) {
+                    bill2.ket = String(bill2.ket || "")
+                        .replace(new RegExp(`\\s*\\|\\s*${escaped}`, "gi"), "")
+                        .replace(new RegExp(`${escaped}\\s*\\|\\s*`, "gi"), "")
+                        .replace(new RegExp(`^${escaped}$`, "gi"), "")
+                        .trim();
+                }
+                monthlyBillsStore[perKey2] = billList2;
+            }
+            item.diterapkanBulan2 = false;
+
+            if (!silent) {
+                recordUserActivity("EDIT", "Catatan Bayar Double", item.nama, `Membatalkan update tagihan double ${item.nama}`);
+                refreshActiveTabOnly();
+                triggerAutoSave(["database_catatan_bayar_double.csv", "database_pelanggan.csv"], true);
+                showToast(`Update tagihan double "${item.nama}" berhasil dibatalkan`, "info");
+            }
+            return true;
+        }
+
+        function applyAllFilteredDoubleToBilling() {
+            const dMonth = document.getElementById("double-month")?.value || getCurrentPeriodMonth();
+            const dYear = document.getElementById("double-year")?.value || getCurrentPeriodYear();
+            const fPtg = (document.getElementById("double-filter-petugas")?.value || "ALL").toLowerCase();
+
+            const targetIndices = allBayarDouble.map((item, idx) => ({ item, idx }))
+                .filter(({ item }) => matchesDoublePeriodFilter(item, dMonth, dYear))
+                .filter(({ item }) => fPtg === "all" || !fPtg || (item.petugas || "").toLowerCase() === fPtg)
+                .map(({ idx }) => idx);
+
+            if (targetIndices.length === 0) {
+                showToast("Tidak ada catatan bayar double yang sesuai filter untuk diupdate.", "warning");
+                return;
+            }
+
+            let successCount = 0;
+            targetIndices.forEach(idx => {
+                if (applySingleDoubleToBilling(idx, true)) successCount++;
+            });
+
+            const periodTitle = dMonth === "ALL" ? `Semua Bulan ${dYear}` : `${MONTH_NAMES_ID[dMonth] || dMonth} ${dYear}`;
+            recordUserActivity("EDIT", "Catatan Bayar Double", `Massal (${successCount} Pelanggan)`, `Update massal ${successCount} catatan bayar double ke Tagihan Pelanggan (${periodTitle})`);
+            refreshActiveTabOnly();
+            triggerAutoSave(["database_catatan_bayar_double.csv", "database_pelanggan.csv"], true);
+            showToast(`${successCount} catatan bayar double berhasil diupdate ke Tagihan Pelanggan`, "success");
+        }
+
+        function cancelAllFilteredDoubleFromBilling() {
+            const dMonth = document.getElementById("double-month")?.value || getCurrentPeriodMonth();
+            const dYear = document.getElementById("double-year")?.value || getCurrentPeriodYear();
+            const fPtg = (document.getElementById("double-filter-petugas")?.value || "ALL").toLowerCase();
+
+            const targetIndices = allBayarDouble.map((item, idx) => ({ item, idx }))
+                .filter(({ item }) => matchesDoublePeriodFilter(item, dMonth, dYear))
+                .filter(({ item }) => fPtg === "all" || !fPtg || (item.petugas || "").toLowerCase() === fPtg)
+                .map(({ idx }) => idx);
+
+            if (targetIndices.length === 0) {
+                showToast("Tidak ada catatan bayar double pada filter ini.", "warning");
+                return;
+            }
+
+            let canceledCount = 0;
+            targetIndices.forEach(idx => {
+                if (cancelSingleDoubleFromBilling(idx, true)) canceledCount++;
+            });
+
+            const periodTitle = dMonth === "ALL" ? `Semua Bulan ${dYear}` : `${MONTH_NAMES_ID[dMonth] || dMonth} ${dYear}`;
+            recordUserActivity("EDIT", "Catatan Bayar Double", `Massal (${canceledCount} Pelanggan)`, `Membatalkan update ${canceledCount} catatan bayar double (${periodTitle})`);
+            refreshActiveTabOnly();
+            triggerAutoSave(["database_catatan_bayar_double.csv", "database_pelanggan.csv"], true);
+            showToast(`${canceledCount} catatan bayar double dibatalkan dari Tagihan Pelanggan`, "info");
+        }
+
+        function printCatatanDoubleReport() {
+            const q = (document.getElementById("double-search")?.value || "").toLowerCase();
+            const dMonth = document.getElementById("double-month")?.value || getCurrentPeriodMonth();
+            const dYear = document.getElementById("double-year")?.value || getCurrentPeriodYear();
+            const fPtg = (document.getElementById("double-filter-petugas")?.value || "ALL").toLowerCase();
+            const periodTitle = dMonth === "ALL" ? `SEMUA BULAN ${dYear}` : `${(MONTH_NAMES_ID[dMonth] || dMonth).toUpperCase()} ${dYear}`;
+
+            const rows = allBayarDouble
+                .filter(item => matchesDoublePeriodFilter(item, dMonth, dYear))
+                .filter(item => fPtg === "all" || !fPtg || (item.petugas || "").toLowerCase() === fPtg)
+                .filter(item => !q || [item.custId, item.nama, item.alamat, item.hp, item.petugas, item.keteranganTambahan]
+                    .some(v => String(v || "").toLowerCase().includes(q)));
+
+            const html = `
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <meta charset="UTF-8">
+                    <title>LAPORAN_CATATAN_BAYAR_DOUBLE_${periodTitle.replace(/\s+/g, "_")}</title>
+                    <style>
+                        body { font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #000; margin: 18px; }
+                        .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000; padding-bottom: 8px; margin-bottom: 12px; }
+                        table { width: 100%; border-collapse: collapse; }
+                        th, td { border: 1px solid #000; padding: 6px 8px; }
+                        th { background: #f1f5f9; font-weight: 800; text-align: center; white-space: nowrap; }
+                    </style>
+                </head>
+                <body>
+                    <div class="header">
+                        <div>
+                            <div style="font-size:14px; font-weight:900;">LAPORAN CATATAN BAYAR DOUBLE PELANGGAN</div>
+                            <div style="font-size:11px;">${escapeHTML(appConfig.companyName || "PT. JAVA DIGITAL NUSANTARA")}</div>
+                        </div>
+                        <div style="text-align:right; font-weight:800;">
+                            <div>PERIODE LAPORAN: ${escapeHTML(periodTitle)}</div>
+                            <div>TOTAL CATATAN: ${rows.length} PELANGGAN</div>
+                        </div>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width:1%;">No</th>
+                                <th>ID</th>
+                                <th>Nama Pelanggan</th>
+                                <th>Alamat / Lokasi</th>
+                                <th>Petugas</th>
+                                <th>Cakupan 2 Bulan</th>
+                                <th>Per Bulan</th>
+                                <th>Total Double</th>
+                                <th>Keterangan</th>
+                                <th>Status Update</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${rows.map((r, i) => `
+                                <tr>
+                                    <td style="text-align:center;">${i + 1}</td>
+                                    <td style="text-align:center; white-space:nowrap;">${escapeHTML(r.custId || "-")}</td>
+                                    <td style="font-weight:700; white-space:nowrap;">${escapeHTML(r.nama)}</td>
+                                    <td>${escapeHTML(r.alamat || "-")}</td>
+                                    <td style="text-align:center; text-transform:uppercase;">${escapeHTML(r.petugas || "-")}</td>
+                                    <td style="text-align:center; white-space:nowrap;">${escapeHTML((MONTH_NAMES_ID[r.periodeBulan1] || r.periodeBulan1) + " " + r.periodeTahun1 + " & " + (MONTH_NAMES_ID[r.periodeBulan2] || r.periodeBulan2) + " " + r.periodeTahun2)}</td>
+                                    <td style="text-align:right; white-space:nowrap;">Rp ${formatRibuan(r.nominalPaket || 0)}</td>
+                                    <td style="text-align:right; font-weight:700; white-space:nowrap;">Rp ${formatRibuan(r.totalDouble || 0)}</td>
+                                    <td style="font-weight:700;">${escapeHTML(r.keteranganTambahan || "-")}</td>
+                                    <td style="text-align:center; font-weight:700;">${r.diterapkanBulan2 ? "SUDAH UPDATE" : "BELUM UPDATE"}</td>
+                                </tr>
+                            `).join("")}
+                        </tbody>
+                    </table>
+                </body>
+                </html>
+            `;
+            openPrintPreviewModal(html, `Laporan_Bayar_Double_${periodTitle}`);
         }
 
         // ==================== 7, 8, 9. MASTER PAKET, LOKASI & PETUGAS ====================
@@ -8159,6 +9012,7 @@
             const wKol = document.getElementById("dash-widget-kolektor-card");
             const wOps = document.getElementById("dash-widget-ops-card");
             const wJanji = document.getElementById("dash-widget-janji-card");
+            const wDouble = document.getElementById("dash-widget-double-card");
 
             if (wStatus) wStatus.classList.toggle("hidden", dw.status === false);
             if (wKpi) {
@@ -8169,6 +9023,7 @@
             if (wOps) wOps.classList.toggle("hidden", dw.ops === false);
             if (wMiddle) wMiddle.classList.toggle("hidden", dw.kolektor === false && dw.ops === false);
             if (wJanji) wJanji.classList.toggle("hidden", dw.janji === false);
+            if (wDouble) wDouble.classList.toggle("hidden", dw.bayarDouble === false);
 
             document.getElementById("sidebar-brand-name").textContent = cfg.brandName || "LIKE Billing";
             document.getElementById("sidebar-company-name").textContent = cfg.companyName || "PT. JAVA DIGITAL NUSANTARA";
@@ -8257,7 +9112,8 @@
                 kpi: !!document.getElementById("set-dash-w-kpi")?.checked,
                 kolektor: !!document.getElementById("set-dash-w-kolektor")?.checked,
                 ops: !!document.getElementById("set-dash-w-ops")?.checked,
-                janji: !!document.getElementById("set-dash-w-janji")?.checked
+                janji: !!document.getElementById("set-dash-w-janji")?.checked,
+                bayarDouble: !!document.getElementById("set-dash-w-double")?.checked
             };
 
             applyVisualThemeToDocument();
@@ -8295,7 +9151,7 @@
             appConfig.respDensity = "normal";
             appConfig.respTablet = "auto";
             appConfig.respMobile = "standard";
-            appConfig.dashWidgets = { status: true, kpi: false, kolektor: true, ops: true, janji: true };
+            appConfig.dashWidgets = { status: true, kpi: false, kolektor: true, ops: true, janji: true, bayarDouble: true };
 
             renderSettingsView();
             applyVisualThemeToDocument();
@@ -8335,6 +9191,7 @@
             if (document.getElementById("set-dash-w-kolektor")) document.getElementById("set-dash-w-kolektor").checked = dw.kolektor !== false;
             if (document.getElementById("set-dash-w-ops")) document.getElementById("set-dash-w-ops").checked = dw.ops !== false;
             if (document.getElementById("set-dash-w-janji")) document.getElementById("set-dash-w-janji").checked = dw.janji !== false;
+            if (document.getElementById("set-dash-w-double")) document.getElementById("set-dash-w-double").checked = dw.bayarDouble !== false;
 
             document.getElementById("cfg-brand-name").value = cfg.brandName || "LIKE Billing";
             document.getElementById("cfg-company-name").value = cfg.companyName || "PT. JAVA DIGITAL NUSANTARA";
@@ -9338,6 +10195,19 @@
                 ].map(csvEscape).join(","));
                 return [header, ...rows].join("\n");
             }
+            if (fileName === "database_catatan_bayar_double.csv") {
+                const header = "ID_PELANGGAN,NAMA_PELANGGAN,ALAMAT,NO_HP,PETUGAS,PERIODE_BULAN_1,PERIODE_TAHUN_1,PERIODE_BULAN_2,PERIODE_TAHUN_2,NOMINAL_PAKET,TOTAL_DOUBLE,KETERANGAN_TAMBAHAN,DITERAPKAN_BULAN_1,DITERAPKAN_BULAN_2,PREV_STATUS_BULAN_1";
+                const rows = allBayarDouble.map(d => [
+                    d.custId, d.nama, d.alamat, d.hp, d.petugas,
+                    d.periodeBulan1, d.periodeTahun1, d.periodeBulan2, d.periodeTahun2,
+                    parseNumber(d.nominalPaket || 0), parseNumber(d.totalDouble || 0),
+                    d.keteranganTambahan,
+                    d.diterapkanBulan1 ? "YA" : "BELUM",
+                    d.diterapkanBulan2 ? "YA" : "BELUM",
+                    d.prevStatusBulan1 || ""
+                ].map(csvEscape).join(","));
+                return [header, ...rows].join("\n");
+            }
             if (fileName === "database_pengeluaran.csv") {
                 const header = "ID_PENGELUARAN,TANGGAL,BULAN,TAHUN,NOMINAL,KETERANGAN,JENIS";
                 const rows = allPengeluaran.map(p => [
@@ -9643,6 +10513,34 @@
                     });
                 });
                 allJanjiBayar = list;
+                return true;
+            }
+
+            if (fileName === "database_catatan_bayar_double.csv") {
+                const list = [];
+                rows.forEach(r => {
+                    const [custId, nama, alamat, hp, petugas, periodeBulan1, periodeTahun1, periodeBulan2, periodeTahun2, nominalPaket, totalDouble, keteranganTambahan, diterapkanBulan1, diterapkanBulan2, prevStatusBulan1] = r;
+                    if (!nama) return;
+                    const nom = parseNumber(nominalPaket || 0);
+                    list.push({
+                        custId: custId || "",
+                        nama,
+                        alamat: alamat || "",
+                        hp: hp || "",
+                        petugas: (petugas || "arep").toLowerCase(),
+                        periodeBulan1: String(periodeBulan1 || "11").padStart(2, "0"),
+                        periodeTahun1: String(periodeTahun1 || "2026"),
+                        periodeBulan2: String(periodeBulan2 || "12").padStart(2, "0"),
+                        periodeTahun2: String(periodeTahun2 || "2026"),
+                        nominalPaket: nom,
+                        totalDouble: parseNumber(totalDouble || nom * 2),
+                        keteranganTambahan: keteranganTambahan || "",
+                        diterapkanBulan1: String(diterapkanBulan1 || "").toUpperCase() === "YA",
+                        diterapkanBulan2: String(diterapkanBulan2 || "").toUpperCase() === "YA",
+                        prevStatusBulan1: prevStatusBulan1 || undefined
+                    });
+                });
+                allBayarDouble = list;
                 return true;
             }
 
@@ -10013,6 +10911,7 @@
                     "database_psb.csv",
                     "database_pelanggan_off.csv",
                     "database_catatan_janji_bayar.csv",
+                    "database_catatan_bayar_double.csv",
                     "database_pengeluaran.csv",
                     "database_operasional.csv",
                     "database_absensi_dan_lembur.csv",
@@ -10071,6 +10970,7 @@
                     "database_psb.csv",
                     "database_pelanggan_off.csv",
                     "database_catatan_janji_bayar.csv",
+                    "database_catatan_bayar_double.csv",
                     "database_pengeluaran.csv",
                     "database_master_konfigurasi.csv",
                     "database_operasional.csv",
@@ -10119,6 +11019,7 @@
                 "database_psb.csv",
                 "database_pelanggan_off.csv",
                 "database_catatan_janji_bayar.csv",
+                "database_catatan_bayar_double.csv",
                 "database_pengeluaran.csv",
                 "database_operasional.csv",
                 "database_absensi_dan_lembur.csv",
@@ -10422,6 +11323,7 @@
             "bonus-referal": ["Bonus Referal Pelanggan", "Akumulasi bonus User Get User dan kirim informasi otomatis ke WhatsApp"],
             "pelanggan-off": ["Daftar Pelanggan Off", "Catatan pelanggan berhenti berlangganan dan pergantian username PPPoE"],
             "catatan-tagihan": ["Catatan Janji Bayar", "Pencatatan kesepakatan jadwal janji bayar pelanggan dan integrasi keterangan tagihan"],
+            "catatan-double": ["Catatan Bayar Double", "Pencatatan pelanggan bayar double 2 bulan dan pembaruan otomatis total tagihan bulan berikutnya"],
             "terima-tagihan": ["Terima Data Tagihan", "Import, filter, dan perbarui data tagihan pelanggan dari file Excel"],
             "paket": ["Daftar Paket Internet", "Master pilihan paket kecepatan dan tarif langganan bulanan"],
             "lokasi": ["Input Lokasi / Area", "Master daftar wilayah cakupan jaringan"],
@@ -10482,6 +11384,7 @@
             else if (tabId === "bonus-referal") renderBonusReferalView();
             else if (tabId === "pelanggan-off") renderOffView();
             else if (tabId === "catatan-tagihan") { populateDropdownOptions(); renderCatatanTagihanView(); }
+            else if (tabId === "catatan-double") { populateDropdownOptions(); renderCatatanDoubleView(); }
             else if (tabId === "terima-tagihan") renderReceivedBillingView();
             else if (tabId === "paket") renderPaketView();
             else if (tabId === "lokasi") renderLokasiView();
@@ -10505,7 +11408,7 @@
 
         // ==================== POPULATE DROPDOWNS & SORTING ====================
         function populateDropdownOptions() {
-            const alamatSelects = ["mc-alamat", "inp-alamat", "psb-lokasi", "off-alamat", "janji-alamat"];
+            const alamatSelects = ["mc-alamat", "inp-alamat", "psb-lokasi", "off-alamat", "janji-alamat", "double-alamat"];
             alamatSelects.forEach(id => {
                 const el = document.getElementById(id);
                 if (!el) return;
@@ -10514,7 +11417,7 @@
                 if (prev) setSelectValueSafely(id, prev);
             });
 
-            const petugasSelects = ["mc-petugas", "inp-petugas", "psb-petugas", "janji-petugas"];
+            const petugasSelects = ["mc-petugas", "inp-petugas", "psb-petugas", "janji-petugas", "double-petugas"];
             petugasSelects.forEach(id => {
                 const el = document.getElementById(id);
                 if (!el) return;
@@ -10584,7 +11487,7 @@
                 el.value = hasOpt ? prev : "ALL";
             });
 
-            ["mc-filter-petugas", "bill-filter-petugas", "janji-filter-petugas"].forEach(id => {
+            ["mc-filter-petugas", "bill-filter-petugas", "janji-filter-petugas", "double-filter-petugas"].forEach(id => {
                 const el = document.getElementById(id);
                 if (!el) return;
                 const prev = el.value || "ALL";
@@ -10630,6 +11533,11 @@
             if (janjiWrapper && janjiDropdown && !janjiWrapper.contains(e.target)) {
                 janjiDropdown.classList.add("hidden");
             }
+            const doubleWrapper = document.getElementById("double-cust-search-wrapper");
+            const doubleDropdown = document.getElementById("double-cust-dropdown");
+            if (doubleWrapper && doubleDropdown && !doubleWrapper.contains(e.target)) {
+                doubleDropdown.classList.add("hidden");
+            }
         });
 
         function sortByPetugasAlamatNama(a, b) {
@@ -10674,6 +11582,16 @@
                     String(j.periodeBulan || "") === pcM && String(j.periodeTahun || "") === pcY
                 );
                 badgeJanji.textContent = janjiActiveList.length;
+            }
+
+            const badgeDouble = document.getElementById("badge-bayar-double");
+            if (badgeDouble) {
+                const pcM = getCurrentPeriodMonth();
+                const pcY = getCurrentPeriodYear();
+                const doubleActiveList = allBayarDouble.filter(d =>
+                    String(d.periodeBulan1 || "") === pcM && String(d.periodeTahun1 || "") === pcY
+                );
+                badgeDouble.textContent = doubleActiveList.length;
             }
 
             document.getElementById("badge-paket").textContent = allPaket.length;
@@ -10888,6 +11806,83 @@
                 `).join("") : `<p class="text-slate-400">Belum ada aktivitas operasional terbaru.</p>`;
             }
 
+            // Render Alert Pengingat Catatan Bayar Double di Dashboard Analitik
+            const doubleCardEl = document.getElementById("dash-widget-double-card");
+            const doublePeriodBadgeEl = document.getElementById("dash-double-period-badge");
+            const doubleBadgeEl = document.getElementById("dash-double-count-badge");
+            const doubleBoxEl = document.getElementById("dash-bayar-double-list");
+            const dwConfig = Object.assign({}, DEFAULT_APP_CONFIG.dashWidgets, (appConfig && appConfig.dashWidgets) || {});
+
+            // Cari catatan bayar double yang bulan ke-2-nya jatuh di bulan PC sekarang (janji dari bulan sebelumnya)
+            // ATAU yang bulan ke-1-nya dibuat di bulan PC sekarang
+            const activePeriodDouble = allBayarDouble.map((d, idx) => ({ ...d, _idx: idx })).filter(d =>
+                (String(d.periodeBulan2 || "") === pcMonth && String(d.periodeTahun2 || "") === pcYear) ||
+                (String(d.periodeBulan1 || "") === pcMonth && String(d.periodeTahun1 || "") === pcYear)
+            );
+
+            if (doublePeriodBadgeEl) doublePeriodBadgeEl.textContent = `Periode: ${pcPeriodLabel}`;
+            if (doubleBadgeEl) doubleBadgeEl.textContent = `${activePeriodDouble.length} Pelanggan Double`;
+
+            if (doubleCardEl) {
+                if (dwConfig.bayarDouble === false) {
+                    doubleCardEl.classList.add("hidden");
+                } else {
+                    doubleCardEl.classList.remove("hidden");
+                }
+            }
+
+            if (doubleBoxEl) {
+                if (activePeriodDouble.length === 0) {
+                    doubleCardEl?.classList.remove("double-alert-card-active");
+                    doubleBoxEl.innerHTML = `<div class="col-span-full text-purple-200/80 font-medium py-1.5 flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Tidak ada tunggakan/jadwal catatan bayar double dari bulan sebelumnya untuk periode ${escapeHTML(pcPeriodLabel)}.</div>`;
+                } else {
+                    if (dwConfig.bayarDouble !== false) {
+                        doubleCardEl?.classList.add("double-alert-card-active");
+                    }
+                    doubleBoxEl.innerHTML = activePeriodDouble.map(d => {
+                        const isDueThisMonth = String(d.periodeBulan2 || "") === pcMonth && String(d.periodeTahun2 || "") === pcYear;
+                        const label1 = `${MONTH_NAMES_ID[d.periodeBulan1] || d.periodeBulan1} ${d.periodeTahun1}`;
+                        const label2 = `${MONTH_NAMES_ID[d.periodeBulan2] || d.periodeBulan2} ${d.periodeTahun2}`;
+                        const bills2 = monthlyBillsStore[`${d.periodeBulan2}-${d.periodeTahun2}`] || [];
+                        const matchedBill2 = bills2.find(b =>
+                            (d.custId && String(b.id || "").toUpperCase() === String(d.custId || "").toUpperCase()) ||
+                            String(b.nama || "").toUpperCase() === String(d.nama || "").toUpperCase()
+                        );
+                        const isPaid2 = matchedBill2 && matchedBill2.status === "LUNAS";
+                        const isUpdated2 = !!d.diterapkanBulan2;
+                        const totDouble = parseNumber(d.totalDouble || parseNumber(d.nominalPaket || 0) * 2);
+
+                        return `
+                            <div class="p-4 rounded-xl border ${isPaid2 ? "bg-emerald-950/60 border-emerald-400/50" : (isDueThisMonth ? "bg-rose-950/70 border-rose-400/70" : "bg-white/10 border-purple-400/40")} backdrop-blur-xs flex flex-col justify-between gap-2.5">
+                                <div class="space-y-1.5">
+                                    <div class="flex items-start justify-between gap-2">
+                                        <div>
+                                            <span class="px-1.5 py-0.5 rounded bg-white/15 text-purple-200 font-mono text-[10px] font-bold">${escapeHTML(d.custId || "-")}</span>
+                                            <span class="font-black text-white text-xs ml-1">${escapeHTML(d.nama)}</span>
+                                        </div>
+                                        <span class="px-2 py-0.5 rounded-full text-[9px] font-black shrink-0 ${isPaid2 ? "bg-emerald-500 text-white" : (isDueThisMonth ? "bg-rose-600 text-white animate-pulse" : "bg-amber-400 text-slate-950")}">
+                                            ${isPaid2 ? "LUNAS" : (isDueThisMonth ? "TAGIHAN DOUBLE BULAN INI!" : "TERDAFTAR DOUBLE")}
+                                        </span>
+                                    </div>
+                                    <p class="text-[11px] font-extrabold text-amber-300">${escapeHTML(d.keteranganTambahan || `Bayar double ${label1} & ${label2}`)}</p>
+                                    <div class="text-[10px] text-purple-100/90 space-y-0.5">
+                                        <div>Cakupan: <b>${escapeHTML(label1)}</b> &rarr; <b>${escapeHTML(label2)}</b></div>
+                                        <div>Total Tagihan Double: <b class="text-amber-300 text-xs">Rp ${formatRibuan(totDouble)}</b> (${isUpdated2 ? '<span class="text-emerald-300">Sudah masuk tagihan</span>' : '<span class="text-rose-300 font-black">Belum diupdate ke tagihan!</span>'})</div>
+                                        <div>Alamat: ${escapeHTML(d.alamat || "-")} &bull; Petugas: <b class="uppercase">${escapeHTML(d.petugas || "-")}</b></div>
+                                    </div>
+                                </div>
+                                ${!isUpdated2 ? `
+                                <div class="pt-2 border-t border-white/15 flex items-center justify-end gap-2">
+                                    <button type="button" onclick="applySingleDoubleToBilling(${d._idx}); updateDashboardStats();" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-[10px] cursor-pointer transition shadow-sm">
+                                        Update Total Double ke Tagihan ${escapeHTML(label2)}
+                                    </button>
+                                </div>` : ""}
+                            </div>
+                        `;
+                    }).join("");
+                }
+            }
+
             // Render Pengingat Catatan Janji Bayar di Dashboard Analitik (Sesuai Bulan & Tahun Kalender PC)
             const janjiPeriodBadgeEl = document.getElementById("dash-janji-period-badge");
             const janjiBadgeEl = document.getElementById("dash-janji-count-badge");
@@ -10952,6 +11947,7 @@
             "bonus-referal": ["ref-month", "ref-year"],
             "pelanggan-off": ["off-month", "off-year"],
             "catatan-tagihan": ["janji-month", "janji-year"],
+            "catatan-double": ["double-month", "double-year"],
             "gangguan": ["gg-month", "gg-year"],
             "agenda": ["ag-month", "ag-year"],
             "alat": ["alat-month", "alat-year"],
@@ -10984,7 +11980,7 @@
             const currentYear = Number(getCurrentPeriodYear());
 
             document.querySelectorAll('select[id$="-month"]').forEach(select => {
-                if (select.id === "janji-target-month" || select.id === "pengeluaran-inp-month") return;
+                if (select.id === "janji-target-month" || select.id === "pengeluaran-inp-month" || select.id === "double-target-month" || select.id === "double-next-month") return;
                 const hasCurrentMonth = Array.from(select.options).some(option => option.value === currentMonth);
                 if (hasCurrentMonth) select.value = currentMonth;
             });
@@ -11226,6 +12222,7 @@
         document.addEventListener("click", (e) => {
             if (e.target && e.target.id === "pengeluaran-modal") closePengeluaranModal();
             if (e.target && e.target.id === "janji-bayar-modal") closeJanjiBayarModal();
+            if (e.target && e.target.id === "bayar-double-modal") closeBayarDoubleModal();
             if (e.target && e.target.id === "master-cust-modal") closeMasterCustomerModal();
             if (e.target && e.target.id === "customer-modal") closeCustomerModal();
             if (e.target && e.target.id === "psb-modal") closePSBModal();
