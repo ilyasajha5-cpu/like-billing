@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796553066355-954","06/12/2026","17:31:06","RENDI","RENDI","Admin","TAMBAH","Data Laporan Gangguan","JALUR STASIUN (06/12/2026)","Tambah gangguan pelanggan JALUR STASIUN: ODP DIAMBIL PCU"
 "LOG-1796553015869-701","06/12/2026","17:30:15","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PERBAIKAN FIFA AJUNG TENGAH (06/12/2026)","Tambah agenda teknisi: PERBAIKAN FIFA AJUNG TENGAH - AJUNG TENGAH"
 "LOG-1796552997068-458","06/12/2026","17:29:57","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PERBAIKAN PAK IQBAL AJUNG TENGAH (06/12/2026)","Tambah agenda teknisi: PERBAIKAN PAK IQBAL AJUNG TENGAH - AJUNG TENGAH"
 "LOG-1796552967876-98","06/12/2026","17:29:27","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PERBAIKAN JALUR ARAH STASIUN (06/12/2026)","Tambah agenda teknisi: PERBAIKAN JALUR ARAH STASIUN - STASIUN"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795187300934-895","20/11/2026","22:08:20","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: slide)"
 "LOG-1795187293065-586","20/11/2026","22:08:13","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1795187055451-632","20/11/2026","22:04:15","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
-"LOG-1795186987712-439","20/11/2026","22:03:07","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Tema Visual","Mengubah tema visual (Aksen: blue, Sidebar: slate, Background: clean)"
