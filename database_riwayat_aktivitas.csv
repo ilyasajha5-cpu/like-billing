@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796579941107-684","07/12/2026","00:59:01","RENDI","RENDI","Admin","EDIT","Catatan Bayar Double","FIRMAN SUMBERANGET","Update total double Rp 200.000 ke Tagihan Pelanggan periode Januari 2027"
 "LOG-1796579935459-253","07/12/2026","00:58:55","RENDI","RENDI","Admin","EDIT","Catatan Bayar Double","FIRMAN SUMBERANGET","Edit catatan bayar double FIRMAN SUMBERANGET (Bayar double Desember 2026 & Januari 2027)"
 "LOG-1796579774772-297","07/12/2026","00:56:14","RENDI","RENDI","Admin","EDIT","Catatan Bayar Double","FIRMAN SUMBERANGET","Membatalkan update tagihan double FIRMAN SUMBERANGET"
 "LOG-1796579744644-136","07/12/2026","00:55:44","RENDI","RENDI","Admin","EDIT","Catatan Bayar Double","FIRMAN SUMBERANGET","Update total double Rp 200.000 ke Tagihan Pelanggan periode Januari 2027"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795187858061-649","20/11/2026","22:17:38","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: zoom)"
 "LOG-1795187856247-950","20/11/2026","22:17:36","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: zoom)"
 "LOG-1795187854007-944","20/11/2026","22:17:34","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: zoom)"
-"LOG-1795187849775-235","20/11/2026","22:17:29","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: zoom)"
