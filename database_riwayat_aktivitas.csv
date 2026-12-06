@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796577676997-51","07/12/2026","00:21:16","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Bayar Double","FIRMAN SUM","Menghapus catatan bayar double FIRMAN SUM (Bayar double Desember 2026 & Januari 2027)"
 "LOG-1796577673165-528","07/12/2026","00:21:13","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Bayar Double","FIRMAN SUM","Tambah catatan bayar double FIRMAN SUM (Bayar double Desember 2026 & Januari 2027)"
 "LOG-1796577598054-712","07/12/2026","00:19:58","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG462 - FIRMAN SUMBERANGET","Ubah status tagihan FIRMAN SUMBERANGET (Desember 2026) dari DOUBLE menjadi BELUM LUNAS"
 "LOG-1796577569233-374","07/12/2026","00:19:29","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795187610711-793","20/11/2026","22:13:30","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: gradient, Animasi: zoom)"
 "LOG-1795187608063-763","20/11/2026","22:13:28","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: gradient, Animasi: zoom)"
 "LOG-1795187606851-710","20/11/2026","22:13:26","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: zoom)"
-"LOG-1795187604343-615","20/11/2026","22:13:24","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: zoom)"
