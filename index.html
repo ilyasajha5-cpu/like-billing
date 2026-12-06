@@ -6396,6 +6396,32 @@
             showToast(`Catatan bayar double "${obj.nama}" disimpan & status ${label1} ditandai DOUBLE`, "success");
         }
 
+        function revertDoubleMonth1Status(item) {
+            if (!item) return;
+            const appendText = String(item.keteranganTambahan || "").trim();
+            const escaped = appendText.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            const perKey1 = `${item.periodeBulan1}-${item.periodeTahun1}`;
+            const billList1 = monthlyBillsStore[perKey1] || [];
+            const bill1 = billList1.find(b =>
+                (item.custId && String(b.id || "").toUpperCase() === String(item.custId || "").toUpperCase()) ||
+                String(b.nama || "").toUpperCase() === String(item.nama || "").toUpperCase()
+            );
+            if (bill1) {
+                if (bill1.status === "DOUBLE") {
+                    bill1.status = item.prevStatusBulan1 || "BELUM LUNAS";
+                }
+                if (appendText) {
+                    bill1.ket = String(bill1.ket || "")
+                        .replace(new RegExp(`\\s*\\|\\s*${escaped}`, "gi"), "")
+                        .replace(new RegExp(`${escaped}\\s*\\|\\s*`, "gi"), "")
+                        .replace(new RegExp(`^${escaped}$`, "gi"), "")
+                        .trim();
+                }
+                monthlyBillsStore[perKey1] = billList1;
+            }
+            item.diterapkanBulan1 = false;
+        }
+
         function deleteBayarDouble(idx) {
             if (!allBayarDouble[idx]) return;
             const deletedItem = { ...allBayarDouble[idx] };
@@ -6404,6 +6430,7 @@
                 `Apakah Anda yakin ingin menghapus catatan bayar double <b>"${escapeHTML(deletedItem.nama)}"</b>?`,
                 () => {
                     cancelSingleDoubleFromBilling(idx, true);
+                    revertDoubleMonth1Status(allBayarDouble[idx]);
                     allBayarDouble.splice(idx, 1);
                     recordUserActivity("HAPUS", "Catatan Bayar Double", deletedItem.nama, `Menghapus catatan bayar double ${deletedItem.nama} (${deletedItem.keteranganTambahan})`);
                     updateAllSidebarBadges();
@@ -6468,29 +6495,10 @@
             const appendText = String(item.keteranganTambahan || "").trim();
             const escaped = appendText.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-            // Pulihkan Bulan 1
-            const perKey1 = `${item.periodeBulan1}-${item.periodeTahun1}`;
-            const billList1 = monthlyBillsStore[perKey1] || [];
-            const bill1 = billList1.find(b =>
-                (item.custId && String(b.id || "").toUpperCase() === String(item.custId || "").toUpperCase()) ||
-                String(b.nama || "").toUpperCase() === String(item.nama || "").toUpperCase()
-            );
-            if (bill1) {
-                if (bill1.status === "DOUBLE") {
-                    bill1.status = item.prevStatusBulan1 || "BELUM LUNAS";
-                }
-                if (appendText) {
-                    bill1.ket = String(bill1.ket || "")
-                        .replace(new RegExp(`\\s*\\|\\s*${escaped}`, "gi"), "")
-                        .replace(new RegExp(`${escaped}\\s*\\|\\s*`, "gi"), "")
-                        .replace(new RegExp(`^${escaped}$`, "gi"), "")
-                        .trim();
-                }
-                monthlyBillsStore[perKey1] = billList1;
-            }
-            item.diterapkanBulan1 = false;
+            // Pastikan Bulan 1 tetap berstatus DOUBLE & keterangan bayar double tetap terjaga
+            applyDoubleStatusToMonth1(item);
 
-            // Pulihkan Bulan 2
+            // Pulihkan hanya Bulan 2 ke nominal paket normal 1 bulan
             const perKey2 = `${item.periodeBulan2}-${item.periodeTahun2}`;
             const billList2 = monthlyBillsStore[perKey2] || [];
             const bill2 = billList2.find(b =>
@@ -6515,10 +6523,10 @@
             item.diterapkanBulan2 = false;
 
             if (!silent) {
-                recordUserActivity("EDIT", "Catatan Bayar Double", item.nama, `Membatalkan update tagihan double ${item.nama}`);
+                recordUserActivity("EDIT", "Catatan Bayar Double", item.nama, `Membatalkan update total double bulan ke-2 untuk ${item.nama} (status bulan ke-1 tetap DOUBLE)`);
                 refreshActiveTabOnly();
                 triggerAutoSave(["database_catatan_bayar_double.csv", "database_pelanggan.csv"], true);
-                showToast(`Update tagihan double "${item.nama}" berhasil dibatalkan`, "info");
+                showToast(`Update total double bulan berikutnya "${item.nama}" dibatalkan (status bulan ini tetap DOUBLE)`, "info");
             }
             return true;
         }
