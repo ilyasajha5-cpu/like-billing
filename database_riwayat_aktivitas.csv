@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796522616394-579","06/12/2026","09:03:36","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG021 - BUNDA ARIN AJUNG","Ubah status tagihan BUNDA ARIN AJUNG (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796522606514-348","06/12/2026","09:03:26","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG321 - PAK ADIN K.U","Ubah status tagihan PAK ADIN K.U (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796522548737-331","06/12/2026","09:02:28","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796495220684-442","06/12/2026","01:27:00","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","06-12-2026 (Desember 2026)","Tambah pengeluaran Rp 100.000 — bayar tagihan wifi orang tua situbondo"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795186757390-933","20/11/2026","21:59:17","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Tema Visual","Mengubah tema visual (Aksen: blue, Sidebar: slate, Background: clean)"
 "LOG-1795186749239-243","20/11/2026","21:59:09","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Tema Visual","Mengubah tema visual (Aksen: blue, Sidebar: slate, Background: clean)"
 "LOG-1795186746830-530","20/11/2026","21:59:06","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Tema Visual","Mengubah tema visual (Aksen: blue, Sidebar: slate, Background: clean)"
-"LOG-1795186741721-94","20/11/2026","21:59:01","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Tema Visual","Mengubah tema visual (Aksen: blue, Sidebar: slate, Background: clean)"
