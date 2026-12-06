@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796559112081-568","06/12/2026","19:11:52","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796559104978-361","06/12/2026","19:11:44","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","06-12-2026 (Desember 2026)","Tambah pengeluaran Rp 150.000 — Belanja basmalah"
 "LOG-1796559077672-244","06/12/2026","19:11:17","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796553261948-507","06/12/2026","17:34:21","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795187401287-573","20/11/2026","22:10:01","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: slide)"
 "LOG-1795187390211-408","20/11/2026","22:09:50","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: slide)"
 "LOG-1795187379874-338","20/11/2026","22:09:39","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: slide)"
-"LOG-1795187377375-6","20/11/2026","22:09:37","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: solid, Animasi: slide)"
