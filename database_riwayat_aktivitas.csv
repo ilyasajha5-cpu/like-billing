@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796535198388-639","06/12/2026","12:33:18","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1796535189197-793","06/12/2026","12:33:09","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796535127535-995","06/12/2026","12:32:07","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG031 - LEK HER AJUNG","Ubah status tagihan LEK HER AJUNG (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796535121663-771","06/12/2026","12:32:01","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG494 - ANAB SUMBERMALANG","Ubah status tagihan ANAB SUMBERMALANG (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795186970401-114","20/11/2026","22:02:50","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Tema Visual","Mengubah tema visual (Aksen: blue, Sidebar: slate, Background: clean)"
 "LOG-1795186969016-35","20/11/2026","22:02:49","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Tema Visual","Mengubah tema visual (Aksen: emerald, Sidebar: slate, Background: clean)"
 "LOG-1795186931972-204","20/11/2026","22:02:11","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
-"LOG-1795186907978-678","20/11/2026","22:01:47","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
