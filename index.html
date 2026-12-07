@@ -13347,6 +13347,210 @@
             );
         }
 
-</script>
+
+        // ==================== DETEKSI INSTALASI OTOMATIS PC, ANDROID & iOS ====================
+        let deferredBrowserInstallPrompt = null;
+        let detectedPlatformType = "PC";
+
+        function detectClientPlatform() {
+            const ua = navigator.userAgent || "";
+            const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+            if (isIOS) return "IOS";
+            if (/Android/i.test(ua)) return "ANDROID";
+            return "PC";
+        }
+
+        function isAppAlreadyInstalledMode() {
+            const isStandaloneDisplay = window.matchMedia && window.matchMedia("(display-mode: standalone)").matches;
+            const isIosStandalone = window.navigator.standalone === true;
+            return Boolean(isStandaloneDisplay || isIosStandalone);
+        }
+
+        function getWindowsShortcutPowerShellScript() {
+            return [
+                '$appDir = "C:\\LIKEBilling"',
+                'New-Item -ItemType Directory -Force -Path $appDir | Out-Null',
+                '$src = Get-ChildItem "$env:USERPROFILE\\Downloads\\index*.html" -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1',
+                'if ($src) { Copy-Item $src.FullName "$appDir\\index.html" -Force }',
+                '$exe = @("$env:ProgramFiles\\Google\\Chrome\\Application\\chrome.exe","${env:ProgramFiles(x86)}\\Google\\Chrome\\Application\\chrome.exe","$env:LOCALAPPDATA\\Google\\Chrome\\Application\\chrome.exe","$env:ProgramFiles\\Microsoft\\Edge\\Application\\msedge.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1',
+                '$ws = New-Object -ComObject WScript.Shell; $sc = $ws.CreateShortcut("$env:USERPROFILE\\Desktop\\LIKE Billing PRO.lnk"); $sc.TargetPath = $exe; $sc.Arguments = '--app="file:///C:/LIKEBilling/index.html" --window-size=1366,768'; $sc.WorkingDirectory = $appDir; $sc.IconLocation = "$env:SystemRoot\\System32\\SHELL32.dll,13"; $sc.Save()'
+            ].join("; ");
+        }
+
+        function showAutoInstallPromptModal(platform) {
+            const modal = document.getElementById("auto-install-prompt-modal");
+            if (!modal) return;
+
+            const badge = document.getElementById("auto-install-platform-badge");
+            const title = document.getElementById("auto-install-modal-title");
+            const desc = document.getElementById("auto-install-desc");
+            const steps = document.getElementById("auto-install-steps");
+            const psBox = document.getElementById("auto-install-ps-box");
+            const psCode = document.getElementById("auto-install-ps-code");
+            const actionBtn = document.getElementById("auto-install-action-btn");
+
+            psBox.classList.add("hidden");
+
+            if (platform === "IOS") {
+                badge.textContent = "IPHONE / iOS TERDETEKSI";
+                title.textContent = "Tambahkan LIKE Billing PRO ke Layar Utama iPhone";
+                desc.textContent = "Aplikasi terdeteksi dibuka di browser iPhone/iOS dan belum ditambahkan ke Layar Utama.";
+                steps.innerHTML = `
+                    <div>1. Ketuk tombol <b>Bagikan (Share)</b> (ikon kotak dengan panah ke atas) di Safari/browser.</div>
+                    <div>2. Gulir ke bawah lalu pilih <b>Tambah ke Layar Utama (Add to Home Screen)</b>.</div>
+                    <div>3. Ketuk <b>Tambah</b> agar ikon <b>LIKE Billing PRO</b> muncul di layar iPhone.</div>
+                `;
+                actionBtn.textContent = "Saya Mengerti";
+            } else if (platform === "ANDROID") {
+                badge.textContent = "HP ANDROID TERDETEKSI";
+                title.textContent = "Install LIKE Billing PRO di HP Android";
+                desc.textContent = "Aplikasi terdeteksi dibuka di browser Android dan belum terpasang di layar depan.";
+                if (deferredBrowserInstallPrompt) {
+                    steps.innerHTML = `<div>Klik <b>Install Sekarang</b> untuk memasang <b>LIKE Billing PRO</b> langsung ke HP Android Anda.</div>`;
+                    actionBtn.textContent = "Install Sekarang";
+                } else {
+                    steps.innerHTML = `
+                        <div>1. Ketuk ikon <b>titik tiga (⋮)</b> di pojok kanan atas browser.</div>
+                        <div>2. Pilih <b>Install app</b> atau <b>Add to Home screen</b>.</div>
+                        <div>3. Konfirmasi <b>Install / Tambah</b> agar muncul di layar depan Android.</div>
+                    `;
+                    actionBtn.textContent = "Saya Mengerti";
+                }
+            } else {
+                badge.textContent = "PC WINDOWS TERDETEKSI";
+                title.textContent = "Install & Buat Shortcut Desktop LIKE Billing PRO";
+                desc.textContent = "Aplikasi terdeteksi belum berjalan dalam mode aplikasi terinstal di PC Windows.";
+                if (deferredBrowserInstallPrompt) {
+                    steps.innerHTML = `<div>Klik <b>Install Aplikasi</b> untuk memasang <b>LIKE Billing PRO</b> ke PC &amp; Desktop Anda.</div>`;
+                    actionBtn.textContent = "Install Aplikasi";
+                } else {
+                    const isFileProtocol = window.location.protocol === "file:";
+                    if (isFileProtocol) {
+                        steps.innerHTML = `
+                            <div>Karena dibuka langsung dari file lokal (<code>file://</code>), gunakan skrip PowerShell di bawah untuk membuat shortcut <b>LIKE Billing PRO</b> di Desktop secara otomatis.</div>
+                        `;
+                        psCode.value = getWindowsShortcutPowerShellScript();
+                        psBox.classList.remove("hidden");
+                        actionBtn.textContent = "Salin Skrip & Tutup";
+                    } else {
+                        steps.innerHTML = `
+                            <div>1. Klik menu <b>titik tiga (...)</b> di pojok kanan atas Chrome/Edge.</div>
+                            <div>2. Pilih <b>Cast, save, and share &rarr; Install page as app</b> (atau <b>Apps &rarr; Install this site as an app</b>).</div>
+                            <div>3. Centang pembuatan shortcut Desktop bila diminta.</div>
+                        `;
+                        actionBtn.textContent = "Saya Mengerti";
+                    }
+                }
+            }
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            scheduleLucideIcons(modal);
+        }
+
+        function closeAutoInstallPromptModal() {
+            const modal = document.getElementById("auto-install-prompt-modal");
+            if (modal) {
+                modal.classList.add("hidden");
+                modal.classList.remove("flex");
+            }
+        }
+
+        function dismissAutoInstallPromptForSession() {
+            sessionStorage.setItem("like_billing_hide_install_prompt", "1");
+            closeAutoInstallPromptModal();
+        }
+
+        function copyAutoDesktopShortcutScript() {
+            const ta = document.getElementById("auto-install-ps-code");
+            if (!ta) return;
+            ta.select();
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(ta.value).catch(() => document.execCommand("copy"));
+            } else {
+                document.execCommand("copy");
+            }
+            if (typeof showToast === "function") {
+                showToast("Skrip shortcut Desktop disalin. Paste ke PowerShell lalu tekan Enter.", "success");
+            }
+        }
+
+        function handleAutoInstallPrimaryAction() {
+            if (deferredBrowserInstallPrompt && (detectedPlatformType === "PC" || detectedPlatformType === "ANDROID")) {
+                const promptEvent = deferredBrowserInstallPrompt;
+                deferredBrowserInstallPrompt = null;
+                promptEvent.prompt();
+                promptEvent.userChoice.finally(() => closeAutoInstallPromptModal());
+                return;
+            }
+            if (detectedPlatformType === "PC" && window.location.protocol === "file:") {
+                copyAutoDesktopShortcutScript();
+            }
+            closeAutoInstallPromptModal();
+        }
+
+        function initAutoPlatformInstallPrompt() {
+            detectedPlatformType = detectClientPlatform();
+            if (isAppAlreadyInstalledMode()) return;
+            if (sessionStorage.getItem("like_billing_hide_install_prompt") === "1") return;
+
+            window.addEventListener("beforeinstallprompt", (e) => {
+                e.preventDefault();
+                deferredBrowserInstallPrompt = e;
+            });
+
+            window.addEventListener("appinstalled", () => {
+                deferredBrowserInstallPrompt = null;
+                closeAutoInstallPromptModal();
+            });
+
+            window.addEventListener("DOMContentLoaded", () => {
+                setTimeout(() => {
+                    if (!isAppAlreadyInstalledMode() && sessionStorage.getItem("like_billing_hide_install_prompt") !== "1") {
+                        showAutoInstallPromptModal(detectedPlatformType);
+                    }
+                }, 700);
+            });
+        }
+
+        initAutoPlatformInstallPrompt();
+
+    </script>
+
+    <!-- MODAL PEMBERITAHUAN INSTALASI OTOMATIS (PC WINDOWS, ANDROID & iOS) -->
+    <div id="auto-install-prompt-modal" class="fixed inset-0 bg-slate-950/75 backdrop-blur-xs z-[110] hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden text-xs">
+            <div class="px-6 py-4 bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-2xl bg-blue-600 text-white flex items-center justify-center shadow-lg shrink-0">
+                        <i data-lucide="smartphone" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <span id="auto-install-platform-badge" class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[10px] font-black uppercase">PERANGKAT TERDETEKSI</span>
+                        <h3 id="auto-install-modal-title" class="font-black text-sm text-white mt-0.5">Install LIKE Billing PRO ke Perangkat</h3>
+                    </div>
+                </div>
+                <button type="button" onclick="closeAutoInstallPromptModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white cursor-pointer">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <div class="p-6 space-y-4">
+                <p id="auto-install-desc" class="text-slate-600 font-semibold leading-relaxed"></p>
+                <div id="auto-install-steps" class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 text-slate-700 font-medium"></div>
+                <div id="auto-install-ps-box" class="hidden space-y-1.5">
+                    <div class="flex items-center justify-between">
+                        <span class="font-extrabold text-slate-700">Skrip PowerShell Shortcut Desktop:</span>
+                        <button type="button" onclick="copyAutoDesktopShortcutScript()" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-900 text-white font-bold cursor-pointer">Salin Skrip</button>
+                    </div>
+                    <textarea id="auto-install-ps-code" rows="4" readonly class="w-full p-2.5 rounded-xl border border-slate-300 bg-slate-900 text-emerald-300 font-mono text-[10px]"></textarea>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100">
+                    <button type="button" onclick="dismissAutoInstallPromptForSession()" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold cursor-pointer">Sembunyikan Sesi Ini</button>
+                    <button type="button" id="auto-install-action-btn" onclick="handleAutoInstallPrimaryAction()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold cursor-pointer">Mengerti</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
 </body>
 </html>
