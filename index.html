@@ -714,7 +714,7 @@
                             </button>
                         </div>
                     </div>
-                    <div id="dash-bayar-double-list" class="p-5 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5 text-xs"></div>
+
                 </div>
                 <!-- Ringkasan Status Tagihan Pelanggan (Mengikuti Bulan & Tahun Update PC) -->
                 <div id="dash-widget-status-card" class="bg-white rounded-2xl p-5 lg:p-6 border border-slate-200 shadow-xs space-y-5">
@@ -12631,80 +12631,28 @@
                 `).join("") : `<p class="text-slate-400">Belum ada aktivitas operasional terbaru.</p>`;
             }
 
-            // Render Alert Pengingat Catatan Bayar Double di Dashboard Analitik
+            // Render Alert Pengingat Catatan Bayar Double di Dashboard Analitik (Hanya yang jatuh tempo di bulan ini dari janji bulan sebelumnya)
             const doubleCardEl = document.getElementById("dash-widget-double-card");
             const doublePeriodBadgeEl = document.getElementById("dash-double-period-badge");
             const doubleBadgeEl = document.getElementById("dash-double-count-badge");
-            const doubleBoxEl = document.getElementById("dash-bayar-double-list");
             const dwConfig = Object.assign({}, DEFAULT_APP_CONFIG.dashWidgets, (appConfig && appConfig.dashWidgets) || {});
 
-            // Cari catatan bayar double yang bulan ke-2-nya jatuh di bulan PC sekarang (janji dari bulan sebelumnya)
-            // ATAU yang bulan ke-1-nya dibuat di bulan PC sekarang
-            const activePeriodDouble = allBayarDouble.map((d, idx) => ({ ...d, _idx: idx })).filter(d =>
-                (String(d.periodeBulan2 || "") === pcMonth && String(d.periodeTahun2 || "") === pcYear) ||
-                (String(d.periodeBulan1 || "") === pcMonth && String(d.periodeTahun1 || "") === pcYear)
-            );
+            const dueThisMonthDouble = allBayarDouble.filter(d => {
+                const isDueMonth2 = String(d.periodeBulan2 || "") === pcMonth && String(d.periodeTahun2 || "") === pcYear;
+                const isFromPrevMonth = !(String(d.periodeBulan1 || "") === pcMonth && String(d.periodeTahun1 || "") === pcYear);
+                return isDueMonth2 && isFromPrevMonth;
+            });
 
             if (doublePeriodBadgeEl) doublePeriodBadgeEl.textContent = `Periode: ${pcPeriodLabel}`;
-            if (doubleBadgeEl) doubleBadgeEl.textContent = `${activePeriodDouble.length} Pelanggan Double`;
+            if (doubleBadgeEl) doubleBadgeEl.textContent = `${dueThisMonthDouble.length} Pelanggan Double`;
 
             if (doubleCardEl) {
-                if (dwConfig.bayarDouble === false) {
+                if (dwConfig.bayarDouble === false || dueThisMonthDouble.length === 0) {
                     doubleCardEl.classList.add("hidden");
+                    doubleCardEl.classList.remove("double-alert-card-active");
                 } else {
                     doubleCardEl.classList.remove("hidden");
-                }
-            }
-
-            if (doubleBoxEl) {
-                if (activePeriodDouble.length === 0) {
-                    doubleCardEl?.classList.remove("double-alert-card-active");
-                    doubleBoxEl.innerHTML = `<div class="col-span-full text-purple-200/80 font-medium py-1.5 flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Tidak ada tunggakan/jadwal catatan bayar double dari bulan sebelumnya untuk periode ${escapeHTML(pcPeriodLabel)}.</div>`;
-                } else {
-                    if (dwConfig.bayarDouble !== false) {
-                        doubleCardEl?.classList.add("double-alert-card-active");
-                    }
-                    doubleBoxEl.innerHTML = activePeriodDouble.map(d => {
-                        const isDueThisMonth = String(d.periodeBulan2 || "") === pcMonth && String(d.periodeTahun2 || "") === pcYear;
-                        const label1 = `${MONTH_NAMES_ID[d.periodeBulan1] || d.periodeBulan1} ${d.periodeTahun1}`;
-                        const label2 = `${MONTH_NAMES_ID[d.periodeBulan2] || d.periodeBulan2} ${d.periodeTahun2}`;
-                        const bills2 = monthlyBillsStore[`${d.periodeBulan2}-${d.periodeTahun2}`] || [];
-                        const matchedBill2 = bills2.find(b =>
-                            (d.custId && String(b.id || "").toUpperCase() === String(d.custId || "").toUpperCase()) ||
-                            String(b.nama || "").toUpperCase() === String(d.nama || "").toUpperCase()
-                        );
-                        const isPaid2 = matchedBill2 && matchedBill2.status === "LUNAS";
-                        const isUpdated2 = !!d.diterapkanBulan2;
-                        const totDouble = parseNumber(d.totalDouble || parseNumber(d.nominalPaket || 0) * 2);
-
-                        return `
-                            <div class="p-4 rounded-xl border ${isPaid2 ? "bg-emerald-950/60 border-emerald-400/50" : (isDueThisMonth ? "bg-rose-950/70 border-rose-400/70" : "bg-white/10 border-purple-400/40")} backdrop-blur-xs flex flex-col justify-between gap-2.5">
-                                <div class="space-y-1.5">
-                                    <div class="flex items-start justify-between gap-2">
-                                        <div>
-                                            <span class="px-1.5 py-0.5 rounded bg-white/15 text-purple-200 font-mono text-[10px] font-bold">${escapeHTML(d.custId || "-")}</span>
-                                            <span class="font-black text-white text-xs ml-1">${escapeHTML(d.nama)}</span>
-                                        </div>
-                                        <span class="px-2 py-0.5 rounded-full text-[9px] font-black shrink-0 ${isPaid2 ? "bg-emerald-500 text-white" : (isDueThisMonth ? "bg-rose-600 text-white animate-pulse" : "bg-amber-400 text-slate-950")}">
-                                            ${isPaid2 ? "LUNAS" : (isDueThisMonth ? "TAGIHAN DOUBLE BULAN INI!" : "TERDAFTAR DOUBLE")}
-                                        </span>
-                                    </div>
-                                    <p class="text-[11px] font-extrabold text-amber-300">${escapeHTML(d.keteranganTambahan || `Bayar double ${label1} & ${label2}`)}</p>
-                                    <div class="text-[10px] text-purple-100/90 space-y-0.5">
-                                        <div>Cakupan: <b>${escapeHTML(label1)}</b> &rarr; <b>${escapeHTML(label2)}</b></div>
-                                        <div>Total Tagihan Double: <b class="text-amber-300 text-xs">Rp ${formatRibuan(totDouble)}</b> (${isUpdated2 ? '<span class="text-emerald-300">Sudah masuk tagihan</span>' : '<span class="text-rose-300 font-black">Belum diupdate ke tagihan!</span>'})</div>
-                                        <div>Alamat: ${escapeHTML(d.alamat || "-")} &bull; Petugas: <b class="uppercase">${escapeHTML(d.petugas || "-")}</b></div>
-                                    </div>
-                                </div>
-                                ${!isUpdated2 ? `
-                                <div class="pt-2 border-t border-white/15 flex items-center justify-end gap-2">
-                                    <button type="button" onclick="applySingleDoubleToBilling(${d._idx}); updateDashboardStats();" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-[10px] cursor-pointer transition shadow-sm">
-                                        Update Total Double ke Tagihan ${escapeHTML(label2)}
-                                    </button>
-                                </div>` : ""}
-                            </div>
-                        `;
-                    }).join("");
+                    doubleCardEl.classList.add("double-alert-card-active");
                 }
             }
 
