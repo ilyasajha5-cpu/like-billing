@@ -663,6 +663,32 @@
         <!-- AREA KONTEN HALAMAN -->
         <main class="flex-1 p-5 lg:p-8 space-y-6 max-w-full">
 
+            <!-- GLOBAL ALERT PENGINGAT KEWAJIBAN & TAGIHAN RUTIN (KHUSUS SUPER ADMIN & FINANCE) -->
+            <div id="global-kewajiban-alert-box" class="hidden rounded-2xl border-2 border-rose-500 bg-gradient-to-r from-rose-950 via-amber-950 to-slate-900 text-white shadow-xl overflow-hidden">
+                <div class="px-5 py-4 border-b border-rose-400/30 bg-rose-600/20 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-rose-500 to-amber-400 text-slate-950 flex items-center justify-center shadow-lg shrink-0 animate-bounce">
+                            <i data-lucide="bell-ring" class="w-6 h-6 stroke-[2.5]"></i>
+                        </div>
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2 py-0.5 rounded bg-rose-600 text-white text-[10px] font-black uppercase tracking-wider animate-pulse">PENGINGAT KEWAJIBAN RUTIN</span>
+                                <h3 class="font-black text-sm sm:text-base text-white tracking-tight">Kewajiban &amp; Tagihan Rutin Mendekati / Jatuh Tempo</h3>
+                                <span id="global-kwj-period-badge" class="px-2.5 py-0.5 rounded-full bg-white/15 text-amber-300 text-[10px] font-extrabold">Periode: Desember 2026</span>
+                                <span id="global-kwj-count-badge" class="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black">0 Item</span>
+                            </div>
+                            <p class="text-[11px] text-amber-100/90 font-medium mt-0.5">Daftar kewajiban rutin dengan pengingat aktif yang sudah mendekati (H-3), tiba hari ini, atau terlewat dan belum diselesaikan</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" onclick="switchTab('kewajiban')" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black cursor-pointer transition shadow-md flex items-center gap-1.5">
+                            <i data-lucide="calendar-check-2" class="w-4 h-4"></i> Buka Kewajiban Rutin &rarr;
+                        </button>
+                    </div>
+                </div>
+                <div id="global-kewajiban-alert-list" class="p-5 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5 text-xs"></div>
+            </div>
+
             <!-- 1. DASHBOARD ANALITIK -->
             <section id="view-dashboard" class="space-y-6">
                 <!-- ALERT PENGINGAT CATATAN BAYAR DOUBLE (DARI BULAN SEBELUMNYA & PERIODE AKTIF) -->
@@ -3310,11 +3336,52 @@
                     <label class="font-bold text-slate-700">Keterangan / Catatan Tambahan</label>
                     <textarea id="kewajiban-ket" rows="2" placeholder="Contoh: Rekening tujuan, nomor kontrak, atau catatan lainnya..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-semibold"></textarea>
                 </div>
+                <div class="p-3 rounded-xl border border-amber-200 bg-amber-50/70">
+                    <label class="flex items-start gap-2.5 cursor-pointer">
+                        <input type="checkbox" id="kewajiban-reminder-active" checked class="mt-0.5 w-4 h-4 rounded accent-amber-600 cursor-pointer">
+                        <div>
+                            <span class="font-extrabold text-slate-900 block">Aktifkan Pengingat Jatuh Tempo (Banner &amp; Pop-up Login)</span>
+                            <span class="text-[10px] text-slate-600 font-medium block mt-0.5">Jika dicentang, pengingat otomatis muncul saat login &amp; di layar utama mulai H-3 sebelum tanggal jatuh tempo (khusus Super Admin &amp; Finance). Jika tidak dicentang, item tetap muncul di daftar bulanan tanpa alarm pengingat.</span>
+                        </div>
+                    </label>
+                </div>
                 <div class="flex justify-end gap-2 pt-3 border-t border-slate-100">
                     <button type="button" onclick="closeKewajibanModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 cursor-pointer">Batal</button>
                     <button type="submit" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black cursor-pointer">Simpan Kewajiban Rutin</button>
                 </div>
             </form>
+        </div>
+    </div>
+
+    <!-- 9D. MODAL POP-UP PENGINGAT KEWAJIBAN RUTIN SAAT LOGIN (KHUSUS SUPER ADMIN & FINANCE) -->
+    <div id="kewajiban-login-popup-modal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-xs z-[65] hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-xl w-full shadow-2xl border-2 border-rose-500 overflow-hidden text-xs">
+            <div class="px-6 py-5 bg-gradient-to-r from-rose-900 via-amber-900 to-slate-900 text-white flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center shadow-lg shrink-0">
+                        <i data-lucide="bell-ring" class="w-6 h-6 stroke-[2.5]"></i>
+                    </div>
+                    <div>
+                        <span class="px-2 py-0.5 rounded bg-rose-600 text-white text-[10px] font-black uppercase tracking-wider">PENGINGAT KEWAJIBAN BULANAN</span>
+                        <h3 class="font-black text-base text-white mt-0.5">Ada Kewajiban Rutin Jatuh Tempo!</h3>
+                    </div>
+                </div>
+                <button type="button" onclick="closeKewajibanLoginPopup()" class="p-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white cursor-pointer"><i data-lucide="x" class="w-4 h-4"></i></button>
+            </div>
+            <div class="p-6 space-y-4">
+                <p id="kwj-popup-intro" class="text-slate-600 font-semibold leading-relaxed">Berikut daftar kewajiban rutin dengan pengingat aktif yang mendekati atau sudah melewati tanggal jatuh tempo bulan ini:</p>
+                <div id="kwj-popup-list" class="max-h-64 overflow-y-auto space-y-2.5 pr-1"></div>
+                <div class="p-3.5 rounded-xl bg-rose-50 border border-rose-200 flex items-center justify-between">
+                    <span class="font-extrabold text-rose-900">Total Kewajiban Perlu Diselesaikan:</span>
+                    <span id="kwj-popup-total-rp" class="text-sm font-black text-rose-700">Rp 0</span>
+                </div>
+                <div class="flex flex-wrap items-center justify-end gap-2.5 pt-2 border-t border-slate-100">
+                    <button type="button" onclick="closeKewajibanLoginPopup()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold cursor-pointer">Nanti Saja</button>
+                    <button type="button" onclick="closeKewajibanLoginPopup(); switchTab('kewajiban');" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black cursor-pointer shadow-sm flex items-center gap-1.5">
+                        <i data-lucide="calendar-check-2" class="w-4 h-4"></i> Buka Menu Kewajiban Rutin &rarr;
+                    </button>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -8561,6 +8628,7 @@
                     ? "bg-amber-50 text-amber-800 border-amber-200"
                     : (jenisUp === "BON" ? "bg-blue-50 text-blue-800 border-blue-200" : "bg-rose-50 text-rose-800 border-rose-200");
                 const tempoLabel = item.tglJatuhTempo ? `Tgl ${String(item.tglJatuhTempo).padStart(2, "0")}` : "-";
+                const isReminderOn = item.reminderActive !== false;
 
                 return `
                     <tr class="${item.isDone ? "bg-emerald-50/40 hover:bg-emerald-50/70" : "hover:bg-amber-50/30"} transition">
@@ -8570,6 +8638,12 @@
                         <td class="px-4 py-3 text-center font-bold text-slate-500">${i + 1}</td>
                         <td class="px-4 py-3">
                             <div class="font-black ${item.isDone ? "line-through text-slate-500" : "text-slate-900"} text-xs">${escapeHTML(item.nama)}</div>
+                            <div class="mt-0.5">
+                                ${isReminderOn
+                                    ? `<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 font-bold text-[9px]"><i data-lucide="bell" class="w-2.5 h-2.5"></i> Pengingat Aktif</span>`
+                                    : `<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 font-semibold text-[9px]"><i data-lucide="bell-off" class="w-2.5 h-2.5"></i> Tanpa Pengingat</span>`
+                                }
+                            </div>
                         </td>
                         <td class="px-4 py-3 text-center">
                             <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-bold text-[10px]">${escapeHTML(tempoLabel)}</span>
@@ -8612,9 +8686,13 @@
                 document.getElementById("kewajiban-tgl-tempo").value = it.tglJatuhTempo || "";
                 document.getElementById("kewajiban-jenis").value = ["PENGELUARAN", "HUTANG", "BON"].includes(String(it.jenis || "").toUpperCase()) ? String(it.jenis).toUpperCase() : "PENGELUARAN";
                 document.getElementById("kewajiban-ket").value = it.keterangan || "";
+                const remCb = document.getElementById("kewajiban-reminder-active");
+                if (remCb) remCb.checked = it.reminderActive !== false;
             } else {
                 document.getElementById("kewajiban-form").reset();
                 document.getElementById("kewajiban-jenis").value = "PENGELUARAN";
+                const remCb = document.getElementById("kewajiban-reminder-active");
+                if (remCb) remCb.checked = true;
             }
 
             const m = document.getElementById("kewajiban-modal");
@@ -8643,6 +8721,7 @@
             const tglJatuhTempo = tglTempoRaw ? String(Math.min(31, Math.max(1, parseInt(tglTempoRaw, 10) || 1))) : "";
             const jenis = document.getElementById("kewajiban-jenis").value || "PENGELUARAN";
             const keterangan = document.getElementById("kewajiban-ket").value.trim();
+            const reminderActive = !!document.getElementById("kewajiban-reminder-active")?.checked;
 
             if (!nama || nominal <= 0) {
                 showToast("Nama kewajiban dan nominal harus diisi dengan benar!", "warning");
@@ -8655,7 +8734,8 @@
                 nominal,
                 tglJatuhTempo,
                 jenis,
-                keterangan
+                keterangan,
+                reminderActive
             };
 
             if (idx >= 0) {
@@ -8850,6 +8930,183 @@
                 </html>
             `;
             openPrintPreviewModal(html, `DAFTAR_KEWAJIBAN_RUTIN_${periodTitle.replace(/\s+/g, "_")}`);
+        }
+
+        let hasShownKewajibanLoginPopupThisSession = false;
+
+        function canCurrentUserSeeKewajibanReminder() {
+            if (!currentLoggedUser) return false;
+            return currentLoggedUser.role === "Super Admin" || currentLoggedUser.role === "Finance";
+        }
+
+        function getDueKewajibanRemindersForToday() {
+            if (!canCurrentUserSeeKewajibanReminder()) return [];
+            const now = new Date();
+            const curMonth = String(now.getMonth() + 1).padStart(2, "0");
+            const curYear = String(now.getFullYear());
+            const todayDay = now.getDate();
+            const daysInMonth = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
+
+            const dueList = [];
+            allKewajibanRutin.forEach((item, idx) => {
+                // Hanya kewajiban yang pengingatnya dicentang aktif
+                if (item.reminderActive === false) return;
+                // Hanya yang belum selesai pada bulan berjalan
+                const isDone = !!getKewajibanChecklistRecord(item.id, curMonth, curYear);
+                if (isDone) return;
+
+                const rawTempo = parseInt(item.tglJatuhTempo, 10);
+                if (isNaN(rawTempo) || rawTempo < 1) return;
+                const effectiveDueDay = Math.min(rawTempo, daysInMonth);
+                const diffDays = effectiveDueDay - todayDay; // >0 = H-diffDays, 0 = hari ini, <0 = terlewat
+
+                // Munculkan mulai H-3 sebelum jatuh tempo, saat hari H, maupun jika sudah terlewat
+                if (diffDays <= 3) {
+                    let urgencyLabel = "";
+                    let urgencyType = "upcoming";
+                    if (diffDays < 0) {
+                        urgencyLabel = `TERLEWAT ${Math.abs(diffDays)} HARI (TGL ${String(effectiveDueDay).padStart(2, "0")})`;
+                        urgencyType = "overdue";
+                    } else if (diffDays === 0) {
+                        urgencyLabel = `JATUH TEMPO HARI INI (TGL ${String(effectiveDueDay).padStart(2, "0")})`;
+                        urgencyType = "today";
+                    } else {
+                        urgencyLabel = `H-${diffDays} JATUH TEMPO (TGL ${String(effectiveDueDay).padStart(2, "0")})`;
+                        urgencyType = "upcoming";
+                    }
+                    dueList.push({
+                        ...item,
+                        _idx: idx,
+                        curMonth,
+                        curYear,
+                        effectiveDueDay,
+                        diffDays,
+                        urgencyLabel,
+                        urgencyType
+                    });
+                }
+            });
+
+            // Urutkan yang paling mendesak (terlewat -> hari ini -> H-1..H-3)
+            dueList.sort((a, b) => a.diffDays - b.diffDays);
+            return dueList;
+        }
+
+        function quickChecklistKewajibanFromAlert(idx) {
+            const item = allKewajibanRutin[idx];
+            if (!item) return;
+            const now = new Date();
+            const curMonth = String(now.getMonth() + 1).padStart(2, "0");
+            const curYear = String(now.getFullYear());
+            const mSel = document.getElementById("kewajiban-month");
+            const ySel = document.getElementById("kewajiban-year");
+            if (mSel) mSel.value = curMonth;
+            if (ySel) ySel.value = curYear;
+            toggleKewajibanChecklist(idx, true);
+            renderKewajibanGlobalAlertBanner();
+        }
+
+        function renderKewajibanGlobalAlertBanner() {
+            const box = document.getElementById("global-kewajiban-alert-box");
+            const listEl = document.getElementById("global-kewajiban-alert-list");
+            const badgePeriod = document.getElementById("global-kwj-period-badge");
+            const badgeCount = document.getElementById("global-kwj-count-badge");
+            if (!box || !listEl) return;
+
+            if (!canCurrentUserSeeKewajibanReminder()) {
+                box.classList.add("hidden");
+                listEl.innerHTML = "";
+                return;
+            }
+
+            const dueItems = getDueKewajibanRemindersForToday();
+            if (dueItems.length === 0) {
+                box.classList.add("hidden");
+                listEl.innerHTML = "";
+                return;
+            }
+
+            const now = new Date();
+            const curMonth = String(now.getMonth() + 1).padStart(2, "0");
+            const curYear = String(now.getFullYear());
+            const periodLabel = `${MONTH_NAMES_ID[curMonth] || curMonth} ${curYear}`;
+            if (badgePeriod) badgePeriod.textContent = `Periode: ${periodLabel}`;
+            if (badgeCount) badgeCount.textContent = `${dueItems.length} Kewajiban`;
+
+            listEl.innerHTML = dueItems.map(item => {
+                const badgeClass = item.urgencyType === "overdue"
+                    ? "bg-rose-600 text-white animate-pulse"
+                    : (item.urgencyType === "today" ? "bg-amber-400 text-slate-950 animate-pulse" : "bg-amber-500/30 text-amber-200 border border-amber-400/50");
+                const cardClass = item.urgencyType === "overdue"
+                    ? "bg-rose-950/75 border-rose-400/70"
+                    : (item.urgencyType === "today" ? "bg-amber-950/70 border-amber-400/70" : "bg-white/10 border-amber-300/35");
+
+                return `
+                    <div class="p-4 rounded-xl border ${cardClass} backdrop-blur-xs flex flex-col justify-between gap-2.5">
+                        <div class="space-y-1.5">
+                            <div class="flex items-start justify-between gap-2">
+                                <span class="font-black text-white text-xs">${escapeHTML(item.nama)}</span>
+                                <span class="px-2 py-0.5 rounded-full text-[9px] font-black shrink-0 ${badgeClass}">${escapeHTML(item.urgencyLabel)}</span>
+                            </div>
+                            <div class="text-[11px] text-amber-200 font-bold">Nominal: <span class="text-amber-300 font-black text-xs">Rp ${formatRibuan(item.nominal)}</span></div>
+                            ${item.keterangan ? `<p class="text-[10px] text-slate-200/90">${escapeHTML(item.keterangan)}</p>` : ""}
+                        </div>
+                        <div class="pt-2 border-t border-white/15 flex items-center justify-end">
+                            <button type="button" onclick="quickChecklistKewajibanFromAlert(${item._idx})" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-[10px] cursor-pointer transition shadow-sm flex items-center gap-1">
+                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i> Checklist Selesai &amp; Catat Pengeluaran
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+
+            box.classList.remove("hidden");
+            scheduleLucideIcons(box);
+        }
+
+        function maybeShowKewajibanLoginPopup() {
+            if (hasShownKewajibanLoginPopupThisSession) return;
+            if (!canCurrentUserSeeKewajibanReminder()) return;
+
+            const dueItems = getDueKewajibanRemindersForToday();
+            if (dueItems.length === 0) return;
+
+            const modal = document.getElementById("kewajiban-login-popup-modal");
+            const listEl = document.getElementById("kwj-popup-list");
+            const totalEl = document.getElementById("kwj-popup-total-rp");
+            if (!modal || !listEl) return;
+
+            const totalRp = dueItems.reduce((s, x) => s + parseNumber(x.nominal), 0);
+            if (totalEl) totalEl.textContent = `Rp ${formatRibuan(totalRp)}`;
+
+            listEl.innerHTML = dueItems.map(item => {
+                const pillClass = item.urgencyType === "overdue"
+                    ? "bg-rose-100 text-rose-800 border-rose-300"
+                    : (item.urgencyType === "today" ? "bg-amber-100 text-amber-900 border-amber-300" : "bg-blue-50 text-blue-800 border-blue-200");
+                return `
+                    <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50 flex items-center justify-between gap-3">
+                        <div>
+                            <div class="font-black text-slate-900">${escapeHTML(item.nama)}</div>
+                            <div class="text-[11px] font-bold text-rose-700 mt-0.5">Rp ${formatRibuan(item.nominal)}</div>
+                            ${item.keterangan ? `<div class="text-[10px] text-slate-500 mt-0.5">${escapeHTML(item.keterangan)}</div>` : ""}
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full border font-extrabold text-[10px] shrink-0 ${pillClass}">${escapeHTML(item.urgencyLabel)}</span>
+                    </div>
+                `;
+            }).join("");
+
+            hasShownKewajibanLoginPopupThisSession = true;
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            scheduleLucideIcons(modal);
+        }
+
+        function closeKewajibanLoginPopup() {
+            const modal = document.getElementById("kewajiban-login-popup-modal");
+            if (modal) {
+                modal.classList.add("hidden");
+                modal.classList.remove("flex");
+            }
         }
 
         // ==================== 15. LAPORAN KEUANGAN ====================
@@ -10743,13 +11000,13 @@
                 return [header, ...rows].join("\n");
             }
             if (fileName === "database_kewajiban_rutin.csv") {
-                const header = "TIPE_DATA,ID_KEWAJIBAN,NAMA_KEWAJIBAN,NOMINAL,TGL_JATUH_TEMPO,JENIS,KETERANGAN,PERIODE_BULAN,PERIODE_TAHUN,TANGGAL_SELESAI,ID_PENGELUARAN";
+                const header = "TIPE_DATA,ID_KEWAJIBAN,NAMA_KEWAJIBAN,NOMINAL,TGL_JATUH_TEMPO,JENIS,KETERANGAN,PERIODE_BULAN,PERIODE_TAHUN,TANGGAL_SELESAI,ID_PENGELUARAN,PENGINGAT_AKTIF";
                 const rows = [
                     ...allKewajibanRutin.map(k => [
-                        "MASTER", k.id || "", k.nama || "", parseNumber(k.nominal), k.tglJatuhTempo || "", k.jenis || "PENGELUARAN", k.keterangan || "", "", "", "", ""
+                        "MASTER", k.id || "", k.nama || "", parseNumber(k.nominal), k.tglJatuhTempo || "", k.jenis || "PENGELUARAN", k.keterangan || "", "", "", "", "", k.reminderActive === false ? "0" : "1"
                     ].map(csvEscape).join(",")),
                     ...allKewajibanChecklist.map(c => [
-                        "CHECKLIST", c.kewajibanId || "", "", "", "", "", "", c.bulan || "", c.tahun || "", c.tanggalSelesai || "", c.pengeluaranId || ""
+                        "CHECKLIST", c.kewajibanId || "", "", "", "", "", "", c.bulan || "", c.tahun || "", c.tanggalSelesai || "", c.pengeluaranId || "", ""
                     ].map(csvEscape).join(","))
                 ];
                 return [header, ...rows].join("\n");
@@ -11107,7 +11364,7 @@
                 const masterList = [];
                 const checkList = [];
                 rows.forEach(r => {
-                    const [tipe, id, nama, nominal, tglJatuhTempo, jenis, keterangan, bulan, tahun, tanggalSelesai, pengeluaranId] = r;
+                    const [tipe, id, nama, nominal, tglJatuhTempo, jenis, keterangan, bulan, tahun, tanggalSelesai, pengeluaranId, reminderFlag] = r;
                     if (tipe === "MASTER") {
                         if (!nama) return;
                         const jenisUp = String(jenis || "PENGELUARAN").trim().toUpperCase();
@@ -11117,7 +11374,8 @@
                             nominal: parseNumber(nominal),
                             tglJatuhTempo: tglJatuhTempo || "",
                             jenis: ["PENGELUARAN", "HUTANG", "BON"].includes(jenisUp) ? jenisUp : "PENGELUARAN",
-                            keterangan: keterangan || ""
+                            keterangan: keterangan || "",
+                            reminderActive: String(reminderFlag ?? "1").trim() !== "0"
                         });
                     } else if (tipe === "CHECKLIST") {
                         if (!id) return;
@@ -11792,6 +12050,10 @@
         }
 
         function handleLogout() {
+            hasShownKewajibanLoginPopupThisSession = false;
+            closeKewajibanLoginPopup();
+            const kwjAlertBox = document.getElementById("global-kewajiban-alert-box");
+            if (kwjAlertBox) kwjAlertBox.classList.add("hidden");
             if (currentLoggedUser) {
                 recordUserActivity("LOGIN", "Autentikasi Sistem", currentLoggedUser.username, `User ${currentLoggedUser.fullName} (@${currentLoggedUser.username}) keluar / logout dari aplikasi`);
             }
@@ -11856,6 +12118,8 @@
                 if (activeTabId !== "pengeluaran" && activeTabId !== "kewajiban") {
                     switchTab("pengeluaran");
                 }
+                renderKewajibanGlobalAlertBanner();
+                maybeShowKewajibanLoginPopup();
                 return;
             }
 
@@ -11872,11 +12136,14 @@
                 if (navRiwayat) navRiwayat.classList.remove("hidden");
                 if (userMgmtCard) userMgmtCard.classList.remove("hidden");
                 if (navSettingsLabel) navSettingsLabel.textContent = "Setting Aplikasi & User";
+                renderKewajibanGlobalAlertBanner();
+                maybeShowKewajibanLoginPopup();
             } else {
                 if (navGaji) navGaji.classList.add("hidden");
                 if (navPengeluaran) navPengeluaran.classList.add("hidden");
                 if (navKewajiban) navKewajiban.classList.add("hidden");
                 if (navKeuangan) navKeuangan.classList.add("hidden");
+                renderKewajibanGlobalAlertBanner();
                 if (navRiwayat) navRiwayat.classList.add("hidden");
                 if (userMgmtCard) userMgmtCard.classList.add("hidden");
                 if (navSettingsLabel) navSettingsLabel.textContent = "Setting Aplikasi";
@@ -12211,6 +12478,7 @@
                 const pendingKwCount = allKewajibanRutin.filter(k => !getKewajibanChecklistRecord(k.id, kwM, kwY)).length;
                 badgeKewajiban.textContent = pendingKwCount;
             }
+            renderKewajibanGlobalAlertBanner();
 
                         const badgePengeluaran = document.getElementById("badge-pengeluaran");
             if (badgePengeluaran) {
@@ -12810,6 +13078,7 @@
         document.addEventListener("click", (e) => {
             if (e.target && e.target.id === "pengeluaran-modal") closePengeluaranModal();
             if (e.target && e.target.id === "kewajiban-modal") closeKewajibanModal();
+            if (e.target && e.target.id === "kewajiban-login-popup-modal") closeKewajibanLoginPopup();
             if (e.target && e.target.id === "janji-bayar-modal") closeJanjiBayarModal();
             if (e.target && e.target.id === "bayar-double-modal") closeBayarDoubleModal();
             if (e.target && e.target.id === "master-cust-modal") closeMasterCustomerModal();
