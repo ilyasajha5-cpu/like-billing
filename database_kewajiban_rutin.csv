@@ -6,4 +6,4 @@ TIPE_DATA,ID_KEWAJIBAN,NAMA_KEWAJIBAN,NOMINAL,TGL_JATUH_TEMPO,JENIS,KETERANGAN,P
 "MASTER","KWJ-1796604533251","Sedekah Ke Ibu Kalisat","500000","5","PENGELUARAN","Sedekah Ke Ibu Kalisat","","","",""
 "MASTER","KWJ-1796604554155","Sedekah Ke Bapak Kalisat","250000","5","PENGELUARAN","Sedekah Ke Bapak Kalisat","","","",""
 "MASTER","KWJ-1796604610307","Bayar PCX","1355000","5","PENGELUARAN","Bayar PCX","","","",""
-"MASTER","KWJ-1796604679654","Bayar SPP Aira","340000","5","PENGELUARAN","Bayar SPP Aira","","","",""
+"MASTER","KWJ-1796604679654","Bayar SPP Aira","340000","7","PENGELUARAN","Bayar SPP Aira","","","",""
