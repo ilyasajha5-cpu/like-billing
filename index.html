@@ -714,7 +714,7 @@
                             </button>
                         </div>
                     </div>
-                    <div id="dash-due-double-names-box" class="hidden px-5 py-3.5 bg-slate-950/50 border-t border-purple-400/25 flex flex-wrap items-center gap-2 text-xs"></div>
+                    <div id="dash-due-double-names-box" class="hidden p-5 bg-slate-950/50 border-t border-purple-400/25 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5 text-xs"></div>
                 </div>
                 <!-- Ringkasan Status Tagihan Pelanggan (Mengikuti Bulan & Tahun Update PC) -->
                 <div id="dash-widget-status-card" class="bg-white rounded-2xl p-5 lg:p-6 border border-slate-200 shadow-xs space-y-5">
@@ -4469,12 +4469,43 @@
             const dueList = getDueDoubleCustomersForPeriod(pcM, pcY);
 
             if (dueList.length === 0) {
-                box.innerHTML = `<span class="text-purple-200 font-semibold">Tidak ada pelanggan bayar double dari bulan sebelumnya untuk bulan ini.</span>`;
+                box.innerHTML = `<div class="col-span-full text-purple-200 font-semibold">Tidak ada pelanggan bayar double dari bulan sebelumnya untuk bulan ini.</div>`;
             } else {
-                const nameBadges = dueList.map((d, idx) =>
-                    `<span class="px-3 py-1 rounded-full bg-white/15 border border-amber-300/40 text-amber-200 font-black text-xs">${idx + 1}. ${escapeHTML(d.nama || "-")}</span>`
-                ).join("");
-                box.innerHTML = `<span class="text-[11px] font-extrabold text-purple-200 mr-1">Pelanggan Bayar Double Bulan Ini:</span>${nameBadges}`;
+                const billsCur = monthlyBillsStore[`${pcM}-${pcY}`] || [];
+                const periodCurLabel = `${MONTH_NAMES_ID[pcM] || pcM} ${pcY}`;
+
+                box.innerHTML = dueList.map((d, idx) => {
+                    const label1 = `${MONTH_NAMES_ID[d.periodeBulan1] || d.periodeBulan1} ${d.periodeTahun1}`;
+                    const label2 = `${MONTH_NAMES_ID[d.periodeBulan2] || d.periodeBulan2} ${d.periodeTahun2}`;
+                    const matchedBill = billsCur.find(b =>
+                        (d.custId && String(b.id || "").toUpperCase() === String(d.custId || "").toUpperCase()) ||
+                        String(b.nama || "").toUpperCase() === String(d.nama || "").toUpperCase()
+                    );
+                    const statusTagihan = matchedBill ? String(matchedBill.status || "BELUM LUNAS").toUpperCase() : "BELUM ADA DI TAGIHAN";
+                    const isLunas = statusTagihan === "LUNAS";
+                    const totDouble = parseNumber(d.totalDouble || parseNumber(d.nominalPaket || 0) * 2);
+
+                    return `
+                        <div class="p-4 rounded-xl border ${isLunas ? "bg-emerald-950/60 border-emerald-400/50" : "bg-rose-950/70 border-rose-400/70"} flex flex-col justify-between gap-2">
+                            <div class="space-y-1">
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <span class="px-1.5 py-0.5 rounded bg-white/15 text-purple-200 font-mono text-[10px] font-bold">${escapeHTML(d.custId || "-")}</span>
+                                        <span class="font-black text-white text-xs ml-1">${idx + 1}. ${escapeHTML(d.nama || "-")}</span>
+                                    </div>
+                                    <span class="px-2 py-0.5 rounded-full text-[9px] font-black shrink-0 ${isLunas ? "bg-emerald-500 text-white" : "bg-rose-600 text-white"}">${escapeHTML(statusTagihan)}</span>
+                                </div>
+                                <div class="text-[10px] text-purple-100/90 space-y-0.5 pt-1">
+                                    <div>Janji dari: <b>${escapeHTML(label1)}</b> &rarr; Jatuh Tempo: <b>${escapeHTML(label2)}</b></div>
+                                    <div>Total Bayar Double: <b class="text-amber-300 text-xs">Rp ${formatRibuan(totDouble)}</b></div>
+                                    <div>Alamat: <b>${escapeHTML(d.alamat || "-")}</b> &bull; Petugas: <b class="uppercase">${escapeHTML(d.petugas || "-")}</b></div>
+                                    <div>Keterangan: <b>${escapeHTML(d.keteranganTambahan || "-")}</b></div>
+                                    <div>Status Tagihan (${escapeHTML(periodCurLabel)}): <b class="${isLunas ? "text-emerald-300" : "text-rose-300"}">${escapeHTML(statusTagihan)}</b></div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join("");
             }
 
             box.classList.remove("hidden");
