@@ -1,9 +1,9 @@
-TIPE_DATA,ID_KEWAJIBAN,NAMA_KEWAJIBAN,NOMINAL,TGL_JATUH_TEMPO,JENIS,KETERANGAN,PERIODE_BULAN,PERIODE_TAHUN,TANGGAL_SELESAI,ID_PENGELUARAN
-"MASTER","KWJ-1796604448325","Sedekah Nafkah Bunda","2500000","5","PENGELUARAN","Sedekah Nafkah Bunda","","","",""
-"MASTER","KWJ-1796604472293","Sedekah Ke Ibu Situbondo","500000","5","PENGELUARAN","Sedekah Ke Ibu Situbondo","","","",""
-"MASTER","KWJ-1796604490436","Sedekah Ke Mbah Ji Situbondo","200000","5","PENGELUARAN","Sedekah Ke Mbah Ji Situbondo","","","",""
-"MASTER","KWJ-1796604515475","Sedekah Ke Bapak Situbondo","250000","5","PENGELUARAN","Sedekah Ke Bapak Situbondo","","","",""
-"MASTER","KWJ-1796604533251","Sedekah Ke Ibu Kalisat","500000","5","PENGELUARAN","Sedekah Ke Ibu Kalisat","","","",""
-"MASTER","KWJ-1796604554155","Sedekah Ke Bapak Kalisat","250000","5","PENGELUARAN","Sedekah Ke Bapak Kalisat","","","",""
-"MASTER","KWJ-1796604610307","Bayar PCX","1355000","5","PENGELUARAN","Bayar PCX","","","",""
-"MASTER","KWJ-1796604679654","Bayar SPP Aira","340000","7","PENGELUARAN","Bayar SPP Aira","","","",""
+TIPE_DATA,ID_KEWAJIBAN,NAMA_KEWAJIBAN,NOMINAL,TGL_JATUH_TEMPO,JENIS,KETERANGAN,PERIODE_BULAN,PERIODE_TAHUN,TANGGAL_SELESAI,ID_PENGELUARAN,PENGINGAT_AKTIF
+"MASTER","KWJ-1796604448325","Sedekah Nafkah Bunda","2500000","5","PENGELUARAN","Sedekah Nafkah Bunda","","","","","0"
+"MASTER","KWJ-1796604472293","Sedekah Ke Ibu Situbondo","500000","5","PENGELUARAN","Sedekah Ke Ibu Situbondo","","","","","1"
+"MASTER","KWJ-1796604490436","Sedekah Ke Mbah Ji Situbondo","200000","5","PENGELUARAN","Sedekah Ke Mbah Ji Situbondo","","","","","1"
+"MASTER","KWJ-1796604515475","Sedekah Ke Bapak Situbondo","250000","5","PENGELUARAN","Sedekah Ke Bapak Situbondo","","","","","1"
+"MASTER","KWJ-1796604533251","Sedekah Ke Ibu Kalisat","500000","5","PENGELUARAN","Sedekah Ke Ibu Kalisat","","","","","1"
+"MASTER","KWJ-1796604554155","Sedekah Ke Bapak Kalisat","250000","5","PENGELUARAN","Sedekah Ke Bapak Kalisat","","","","","1"
+"MASTER","KWJ-1796604610307","Bayar PCX","1355000","5","PENGELUARAN","Bayar PCX","","","","","1"
+"MASTER","KWJ-1796604679654","Bayar SPP Aira","340000","7","PENGELUARAN","Bayar SPP Aira","","","","","1"
