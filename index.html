@@ -515,7 +515,7 @@
                     <span class="flex items-center gap-2.5"><i data-lucide="users" class="w-4 h-4"></i> Data Pelanggan</span>
                     <span id="badge-master-cust" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-blue-500/20 text-blue-300">0</span>
                 </button>
-                <button type="button" data-tab="pelanggan" onclick="billFilterDueDoubleOnly=false; switchTab('pelanggan')" class="nav-item w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl font-bold text-slate-300 hover:bg-white/10 hover:text-white transition cursor-pointer">
+                <button type="button" data-tab="pelanggan" onclick="switchTab('pelanggan')" class="nav-item w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl font-bold text-slate-300 hover:bg-white/10 hover:text-white transition cursor-pointer">
                     <span class="flex items-center gap-2.5"><i data-lucide="receipt" class="w-4 h-4"></i> Tagihan Pelanggan</span>
                     <span id="badge-tagihan" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-500/20 text-emerald-300">0</span>
                 </button>
@@ -709,12 +709,12 @@
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-2">
-                            <button type="button" onclick="openDueDoubleCustomersInBilling()" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black cursor-pointer transition shadow-md flex items-center gap-1.5">
-                                <i data-lucide="receipt" class="w-4 h-4"></i> Lihat Tagihan Bayar Double &rarr;
+                            <button type="button" onclick="toggleDashboardDueDoubleNames()" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black cursor-pointer transition shadow-md flex items-center gap-1.5">
+                                <i data-lucide="users" class="w-4 h-4"></i> Lihat Tagihan Bayar Double &rarr;
                             </button>
                         </div>
                     </div>
-
+                    <div id="dash-due-double-names-box" class="hidden px-5 py-3.5 bg-slate-950/50 border-t border-purple-400/25 flex flex-wrap items-center gap-2 text-xs"></div>
                 </div>
                 <!-- Ringkasan Status Tagihan Pelanggan (Mengikuti Bulan & Tahun Update PC) -->
                 <div id="dash-widget-status-card" class="bg-white rounded-2xl p-5 lg:p-6 border border-slate-200 shadow-xs space-y-5">
@@ -951,16 +951,6 @@
                             <i data-lucide="plus" class="w-4 h-4"></i> Tambah Tagihan
                         </button>
                     </div>
-                </div>
-
-                <div id="bill-due-double-filter-banner" class="hidden rounded-2xl border border-purple-300 bg-purple-50 px-5 py-3.5 flex flex-wrap items-center justify-between gap-3 text-xs">
-                    <div class="flex items-center gap-2.5 text-purple-950">
-                        <span class="px-2.5 py-0.5 rounded-full bg-purple-700 text-white text-[10px] font-black uppercase">FILTER KHUSUS BAYAR DOUBLE</span>
-                        <span id="bill-due-double-filter-text" class="font-bold">Menampilkan khusus pelanggan bayar double dari bulan sebelumnya yang jatuh tempo bulan ini (cek status LUNAS / BELUM LUNAS).</span>
-                    </div>
-                    <button type="button" onclick="clearDueDoubleBillingFilter()" class="px-3.5 py-1.5 rounded-xl bg-purple-700 hover:bg-purple-800 text-white font-extrabold cursor-pointer transition">
-                        Tampilkan Semua Pelanggan &times;
-                    </button>
                 </div>
 
                 <div class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
@@ -4454,7 +4444,7 @@
             showToast(`Data tagihan berhasil diekspor: ${filtered.length} pelanggan.`, "success");
         }
 
-        let billFilterDueDoubleOnly = false;
+        let showDashboardDueDoubleNames = false;
 
         function getDueDoubleCustomersForPeriod(m, y) {
             return allBayarDouble.filter(d => {
@@ -4464,50 +4454,41 @@
             });
         }
 
-        function openDueDoubleCustomersInBilling() {
+        function renderDashboardDueDoubleNamesBox() {
+            const box = document.getElementById("dash-due-double-names-box");
+            if (!box) return;
+
+            if (!showDashboardDueDoubleNames) {
+                box.classList.add("hidden");
+                box.innerHTML = "";
+                return;
+            }
+
             const pcM = getCurrentPeriodMonth();
             const pcY = getCurrentPeriodYear();
-            const mSel = document.getElementById("billing-month");
-            const ySel = document.getElementById("billing-year");
-            if (mSel) mSel.value = pcM;
-            if (ySel) ySel.value = pcY;
+            const dueList = getDueDoubleCustomersForPeriod(pcM, pcY);
 
-            const searchInp = document.getElementById("bill-search");
-            const statusSel = document.getElementById("bill-filter-status");
-            const lokasiSel = document.getElementById("bill-filter-lokasi");
-            const ptgSel = document.getElementById("bill-filter-petugas");
-            if (searchInp) searchInp.value = "";
-            if (statusSel) statusSel.value = "ALL";
-            if (lokasiSel) lokasiSel.value = "ALL";
-            if (ptgSel) ptgSel.value = "ALL";
+            if (dueList.length === 0) {
+                box.innerHTML = `<span class="text-purple-200 font-semibold">Tidak ada pelanggan bayar double dari bulan sebelumnya untuk bulan ini.</span>`;
+            } else {
+                const nameBadges = dueList.map((d, idx) =>
+                    `<span class="px-3 py-1 rounded-full bg-white/15 border border-amber-300/40 text-amber-200 font-black text-xs">${idx + 1}. ${escapeHTML(d.nama || "-")}</span>`
+                ).join("");
+                box.innerHTML = `<span class="text-[11px] font-extrabold text-purple-200 mr-1">Pelanggan Bayar Double Bulan Ini:</span>${nameBadges}`;
+            }
 
-            billFilterDueDoubleOnly = true;
-            billPage = 1;
-            switchTab("pelanggan", true);
+            box.classList.remove("hidden");
         }
 
-        function clearDueDoubleBillingFilter() {
-            billFilterDueDoubleOnly = false;
-            billPage = 1;
-            renderCustomerTable();
+        function toggleDashboardDueDoubleNames() {
+            showDashboardDueDoubleNames = !showDashboardDueDoubleNames;
+            renderDashboardDueDoubleNamesBox();
         }
 
         function renderCustomerTable() {
             const label = getActiveBillingPeriodLabel();
-            const activeM = document.getElementById("billing-month")?.value || getCurrentPeriodMonth();
-            const activeY = document.getElementById("billing-year")?.value || getCurrentPeriodYear();
             document.getElementById("billing-period-badge").textContent = `Periode: ${label}`;
-
-            const dueDoubleBanner = document.getElementById("bill-due-double-filter-banner");
-            let dueDoubleRecords = [];
-            if (billFilterDueDoubleOnly) {
-                dueDoubleRecords = getDueDoubleCustomersForPeriod(activeM, activeY);
-                if (dueDoubleBanner) dueDoubleBanner.classList.remove("hidden");
-                document.getElementById("bill-table-header-title").textContent = `Tagihan Pelanggan Bayar Double (Jatuh Tempo) — Periode ${label}`;
-            } else {
-                if (dueDoubleBanner) dueDoubleBanner.classList.add("hidden");
-                document.getElementById("bill-table-header-title").textContent = `Daftar Tagihan Pelanggan — Periode ${label}`;
-            }
+            document.getElementById("bill-table-header-title").textContent = `Daftar Tagihan Pelanggan — Periode ${label}`;
 
             const list = ensureActiveBillingList();
             const q = (document.getElementById("bill-search")?.value || "").toLowerCase();
@@ -4518,13 +4499,6 @@
 
             const filtered = list.map((c, idx) => ({ ...c, _idx: idx }))
                 .filter(c => {
-                    if (billFilterDueDoubleOnly) {
-                        const isMatchedDouble = dueDoubleRecords.some(d =>
-                            (d.custId && String(c.id || "").toUpperCase() === String(d.custId || "").toUpperCase()) ||
-                            String(c.nama || "").toUpperCase() === String(d.nama || "").toUpperCase()
-                        );
-                        if (!isMatchedDouble) return false;
-                    }
                     const mSt = fStatus === "ALL" || c.status === fStatus;
                     const mPtg = fPtg === "all" || !fPtg || (c.petugas || "").toLowerCase() === fPtg;
                     const mLokasi = fLokasi === "ALL" || String(c.alamat || "").toUpperCase() === String(fLokasi).toUpperCase();
@@ -12717,11 +12691,13 @@
                 if (dwConfig.bayarDouble === false || dueThisMonthDouble.length === 0) {
                     doubleCardEl.classList.add("hidden");
                     doubleCardEl.classList.remove("double-alert-card-active");
+                    showDashboardDueDoubleNames = false;
                 } else {
                     doubleCardEl.classList.remove("hidden");
                     doubleCardEl.classList.add("double-alert-card-active");
                 }
             }
+            renderDashboardDueDoubleNamesBox();
 
             // Render Pengingat Catatan Janji Bayar di Dashboard Analitik (Sesuai Bulan & Tahun Kalender PC)
             const janjiPeriodBadgeEl = document.getElementById("dash-janji-period-badge");
