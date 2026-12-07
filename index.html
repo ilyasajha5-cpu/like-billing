@@ -600,6 +600,10 @@
                     <span class="flex items-center gap-2.5"><i data-lucide="banknote" class="w-4 h-4"></i> Catatan Pengeluaran</span>
                     <span id="badge-pengeluaran" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-rose-500/20 text-rose-300">0</span>
                 </button>
+                <button type="button" id="nav-btn-kewajiban" data-tab="kewajiban" onclick="switchTab('kewajiban')" class="nav-item w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl font-bold text-slate-300 hover:bg-white/10 hover:text-white transition cursor-pointer">
+                    <span class="flex items-center gap-2.5"><i data-lucide="calendar-check-2" class="w-4 h-4"></i> Kewajiban &amp; Tagihan Rutin</span>
+                    <span id="badge-kewajiban" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-amber-500/20 text-amber-300">0</span>
+                </button>
                 <button type="button" id="nav-btn-keuangan" data-tab="keuangan" onclick="switchTab('keuangan')" class="nav-item w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl font-bold text-slate-300 hover:bg-white/10 hover:text-white transition cursor-pointer">
                     <span class="flex items-center gap-2.5"><i data-lucide="pie-chart" class="w-4 h-4"></i> Laporan Keuangan</span>
                 </button>
@@ -1915,6 +1919,106 @@
                 </div>
             </section>
 
+            <!-- 14C. KEWAJIBAN & TAGIHAN RUTIN BULANAN (KHUSUS SUPER ADMIN & FINANCE) -->
+            <section id="view-kewajiban" class="hidden space-y-5">
+                <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 rounded-2xl p-5 text-white flex flex-wrap items-center justify-between gap-4 shadow-md">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="px-2 py-0.5 rounded-md bg-amber-500/25 border border-amber-400/40 text-amber-300 text-[10px] font-extrabold uppercase">Pengingat Kewajiban Rutin Tiap Bulan</span>
+                            <span id="kewajiban-period-badge" class="px-2 py-0.5 rounded-md bg-blue-500/25 text-blue-200 text-[10px] font-extrabold uppercase">Periode: Desember 2026</span>
+                        </div>
+                        <h3 class="text-base font-black">Checklist Kewajiban &amp; Tagihan Rutin Bulanan</h3>
+                        <p class="text-xs text-slate-300 mt-0.5">Daftar kewajiban rutin muncul otomatis setiap bulan. Centang (Checklist) saat sudah dibayar agar otomatis tercatat di <b>Catatan Pengeluaran</b> sesuai tanggal checklist.</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2 text-xs">
+                        <button type="button" onclick="printKewajibanReport()" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-extrabold flex items-center gap-1.5 cursor-pointer transition">
+                            <i data-lucide="printer" class="w-4 h-4"></i> Cetak Daftar Kewajiban
+                        </button>
+                        <button type="button" onclick="openKewajibanModal(-1)" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black flex items-center gap-1.5 cursor-pointer shadow-lg shadow-amber-500/25 transition">
+                            <i data-lucide="plus" class="w-4 h-4"></i> Tambah Kewajiban Rutin
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ringkasan Status Kewajiban Bulan Ini -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+                    <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs flex items-center justify-between">
+                        <div>
+                            <p class="text-[11px] font-bold text-slate-500">Total Kewajiban Rutin</p>
+                            <p id="kewajiban-stat-total" class="text-lg font-black text-slate-900 mt-0.5">0 Item (Rp 0)</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center"><i data-lucide="list-checks" class="w-5 h-5"></i></div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 border border-emerald-200 shadow-xs flex items-center justify-between">
+                        <div>
+                            <p class="text-[11px] font-bold text-emerald-700">Sudah Selesai (Terchecklist)</p>
+                            <p id="kewajiban-stat-done" class="text-lg font-black text-emerald-600 mt-0.5">0 Item (Rp 0)</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center"><i data-lucide="check-circle-2" class="w-5 h-5"></i></div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 border border-rose-200 shadow-xs flex items-center justify-between">
+                        <div>
+                            <p class="text-[11px] font-bold text-rose-700">Belum Selesai (Pengingat)</p>
+                            <p id="kewajiban-stat-pending" class="text-lg font-black text-rose-600 mt-0.5">0 Item (Rp 0)</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center"><i data-lucide="clock-alert" class="w-5 h-5"></i></div>
+                    </div>
+                </div>
+
+                <!-- Filter & Pencarian -->
+                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs flex flex-wrap items-center justify-between gap-3 text-xs">
+                    <div class="flex flex-wrap items-center gap-2.5 flex-1">
+                        <div class="relative flex-1 min-w-[220px] max-w-md">
+                            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                            <input type="text" id="kewajiban-search" oninput="renderKewajibanView()" placeholder="Cari nama kewajiban, keterangan, atau nominal..." class="w-full pl-10 pr-3.5 py-2 rounded-xl border border-slate-300 outline-none focus:border-indigo-600">
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-extrabold text-slate-700">Periode Checklist:</span>
+                            <select id="kewajiban-month" onchange="renderKewajibanView(); updateAllSidebarBadges();" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                                <option value="01">Januari</option><option value="02">Februari</option><option value="03">Maret</option>
+                                <option value="04">April</option><option value="05">Mei</option><option value="06">Juni</option>
+                                <option value="07">Juli</option><option value="08">Agustus</option><option value="09">September</option>
+                                <option value="10">Oktober</option><option value="11">November</option><option value="12" selected>Desember</option>
+                            </select>
+                            <select id="kewajiban-year" onchange="renderKewajibanView(); updateAllSidebarBadges();" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                                <option value="2025">2025</option><option value="2026" selected>2026</option><option value="2027">2027</option><option value="2028">2028</option>
+                            </select>
+                        </div>
+                        <select id="kewajiban-status-filter" onchange="renderKewajibanView()" class="px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-700 outline-none">
+                            <option value="ALL">Semua Status</option>
+                            <option value="BELUM">Belum Selesai</option>
+                            <option value="SELESAI">Sudah Selesai</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Tabel Daftar Kewajiban Rutin -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
+                    <div class="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between text-xs">
+                        <span id="kewajiban-table-header-title" class="font-extrabold text-slate-700 uppercase">Daftar Kewajiban Rutin — Periode Desember 2026</span>
+                        <span id="kewajiban-count-label" class="font-bold text-indigo-700">0 Kewajiban</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs text-left">
+                            <thead>
+                                <tr class="bg-slate-50 text-slate-500 text-[11px] uppercase border-b border-slate-200">
+                                    <th class="px-4 py-3 font-extrabold text-center w-16">Checklist</th>
+                                    <th class="px-4 py-3 font-extrabold text-center w-12">No</th>
+                                    <th class="px-4 py-3 font-extrabold">Nama Kewajiban / Tagihan Rutin</th>
+                                    <th class="px-4 py-3 font-extrabold text-center">Jatuh Tempo</th>
+                                    <th class="px-4 py-3 font-extrabold text-center">Jenis Pengeluaran</th>
+                                    <th class="px-4 py-3 font-extrabold">Keterangan</th>
+                                    <th class="px-4 py-3 font-extrabold text-right">Nominal (Rp)</th>
+                                    <th class="px-4 py-3 font-extrabold text-center">Status &amp; Tgl Selesai</th>
+                                    <th class="px-4 py-3 font-extrabold text-center w-24">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="kewajiban-tbody" class="divide-y divide-slate-100"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
             <!-- 15. LAPORAN KEUANGAN -->
             <section id="view-keuangan" class="hidden space-y-6">
                 <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 rounded-2xl p-5 text-white flex flex-wrap items-center justify-between gap-4 shadow-md">
@@ -2401,7 +2505,7 @@
                     <div class="px-6 py-4 border-b border-slate-100 flex flex-wrap items-center justify-between gap-3">
                         <div>
                             <h3 class="font-black text-sm text-slate-800 flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i> Manajemen User Login & Hak Akses</h3>
-                            <p class="text-[11px] text-slate-500 mt-0.5"><b>Super Admin:</b> Full Kontrol Semua Menu | <b>Admin:</b> Semua Menu Kecuali Gaji Tim & Laporan Keuangan | <b>Finance:</b> Khusus Menu Catatan Pengeluaran</p>
+                            <p class="text-[11px] text-slate-500 mt-0.5"><b>Super Admin:</b> Full Kontrol Semua Menu | <b>Admin:</b> Semua Menu Kecuali Gaji Tim & Laporan Keuangan | <b>Finance:</b> Khusus Menu Catatan Pengeluaran &amp; Kewajiban Rutin</p>
                         </div>
                         <button type="button" onclick="openUserModal(-1)" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs cursor-pointer flex items-center gap-1.5">
                             <i data-lucide="user-plus" class="w-4 h-4"></i> Tambah User Login
@@ -3096,7 +3200,7 @@
                     <select id="usr-role" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold">
                         <option value="Super Admin">Super Admin (Full Kontrol Semua Menu)</option>
                         <option value="Admin">Admin (Tanpa Gaji Tim & Laporan Keuangan)</option>
-                        <option value="Finance">Finance (Khusus Menu Catatan Pengeluaran)</option>
+                        <option value="Finance">Finance (Catatan Pengeluaran &amp; Kewajiban Rutin)</option>
                     </select>
                 </div>
                 <div class="space-y-1">
@@ -3166,6 +3270,49 @@
                 <div class="flex justify-end gap-2 pt-3 border-t border-slate-100">
                     <button type="button" onclick="closePengeluaranModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 cursor-pointer">Batal</button>
                     <button type="submit" class="px-5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold cursor-pointer">Simpan Pengeluaran</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 9C. MODAL KEWAJIBAN & TAGIHAN RUTIN -->
+    <div id="kewajiban-modal" class="fixed inset-0 bg-slate-950/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden text-xs">
+            <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+                <h3 id="kewajiban-modal-title" class="font-black text-sm text-slate-900">Tambah Kewajiban Rutin Bulanan</h3>
+                <button type="button" onclick="closeKewajibanModal()" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500 cursor-pointer"><i data-lucide="x" class="w-4 h-4"></i></button>
+            </div>
+            <form id="kewajiban-form" onsubmit="saveKewajibanForm(event)" class="p-6 space-y-3.5">
+                <input type="hidden" id="kewajiban-edit-index" value="-1">
+                <div class="space-y-1">
+                    <label class="font-bold text-slate-700">Nama Kewajiban / Tagihan Rutin *</label>
+                    <input type="text" id="kewajiban-nama" required placeholder="Contoh: Bayar SPP Sekolah Anak, Cicilan Motor, Bandwidth ISP..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-bold text-slate-900">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Nominal Rutin (Rp) *</label>
+                        <input type="text" id="kewajiban-nominal" required oninput="formatInputRibuan(this)" placeholder="Contoh: 500.000" class="w-full px-3.5 py-2 rounded-xl border border-indigo-300 font-black text-right text-indigo-700">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-bold text-slate-700">Tgl Jatuh Tempo Tiap Bulan</label>
+                        <input type="number" id="kewajiban-tgl-tempo" min="1" max="31" placeholder="Contoh: 10" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-bold text-center">
+                    </div>
+                </div>
+                <div class="space-y-1">
+                    <label class="font-bold text-slate-700">Kategori Saat Masuk ke Catatan Pengeluaran *</label>
+                    <select id="kewajiban-jenis" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-bold text-slate-800">
+                        <option value="PENGELUARAN" selected>Pengeluaran</option>
+                        <option value="HUTANG">Hutang</option>
+                        <option value="BON">Bon</option>
+                    </select>
+                </div>
+                <div class="space-y-1">
+                    <label class="font-bold text-slate-700">Keterangan / Catatan Tambahan</label>
+                    <textarea id="kewajiban-ket" rows="2" placeholder="Contoh: Rekening tujuan, nomor kontrak, atau catatan lainnya..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-semibold"></textarea>
+                </div>
+                <div class="flex justify-end gap-2 pt-3 border-t border-slate-100">
+                    <button type="button" onclick="closeKewajibanModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 cursor-pointer">Batal</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black cursor-pointer">Simpan Kewajiban Rutin</button>
                 </div>
             </form>
         </div>
@@ -3613,6 +3760,8 @@
             jenis: ["PENGELUARAN", "HUTANG", "BON"].includes(String(item.jenis || "").toUpperCase())
                 ? String(item.jenis).toUpperCase() : "PENGELUARAN"
         }));
+        let allKewajibanRutin = loadValidArrayFromStorage("like_billing_kewajiban_rutin", []);
+        let allKewajibanChecklist = loadValidArrayFromStorage("like_billing_kewajiban_checklist", []);
         let allActivityLogs = loadValidArrayFromStorage("like_billing_activity_logs", []);
         let allGangguanISP = JSON.parse(localStorage.getItem("like_billing_gg_isp") || "[]");
         if (!Array.isArray(allGangguanISP)) allGangguanISP = [];
@@ -3767,6 +3916,8 @@
                 localStorage.setItem("like_billing_janji_bayar", JSON.stringify(allJanjiBayar));
                 localStorage.setItem("like_billing_bayar_double", JSON.stringify(allBayarDouble));
                 localStorage.setItem("like_billing_pengeluaran", JSON.stringify(allPengeluaran));
+                localStorage.setItem("like_billing_kewajiban_rutin", JSON.stringify(allKewajibanRutin));
+                localStorage.setItem("like_billing_kewajiban_checklist", JSON.stringify(allKewajibanChecklist));
                 localStorage.setItem("like_billing_activity_logs", JSON.stringify(allActivityLogs));
                 localStorage.setItem("like_billing_gg_isp", JSON.stringify(allGangguanISP));
                 localStorage.setItem("like_billing_gg_cust", JSON.stringify(allGangguanCust));
@@ -8333,6 +8484,374 @@
             openPrintPreviewModal(html, `Laporan_Pengeluaran_${periodTitle}`);
         }
 
+        // ==================== 14C. KEWAJIBAN & TAGIHAN RUTIN BULANAN ====================
+        function getKewajibanChecklistRecord(kewajibanId, bulan, tahun) {
+            return allKewajibanChecklist.find(c =>
+                String(c.kewajibanId || "") === String(kewajibanId || "") &&
+                String(c.bulan || "") === String(bulan || "") &&
+                String(c.tahun || "") === String(tahun || "")
+            ) || null;
+        }
+
+        function renderKewajibanView() {
+            const q = (document.getElementById("kewajiban-search")?.value || "").toLowerCase();
+            const kMonth = document.getElementById("kewajiban-month")?.value || getCurrentPeriodMonth();
+            const kYear = document.getElementById("kewajiban-year")?.value || getCurrentPeriodYear();
+            const fStatus = document.getElementById("kewajiban-status-filter")?.value || "ALL";
+
+            const periodTitle = `${MONTH_NAMES_ID[kMonth] || kMonth} ${kYear}`;
+            const badgeEl = document.getElementById("kewajiban-period-badge");
+            if (badgeEl) badgeEl.textContent = `Periode: ${periodTitle}`;
+            const headerEl = document.getElementById("kewajiban-table-header-title");
+            if (headerEl) headerEl.textContent = `Daftar Kewajiban Rutin — Periode ${periodTitle}`;
+
+            let totalItemCount = allKewajibanRutin.length;
+            let totalNominalAll = 0;
+            let doneCount = 0;
+            let doneNominal = 0;
+            let pendingCount = 0;
+            let pendingNominal = 0;
+
+            const enriched = allKewajibanRutin.map((item, idx) => {
+                const nom = parseNumber(item.nominal);
+                totalNominalAll += nom;
+                const checkRec = getKewajibanChecklistRecord(item.id, kMonth, kYear);
+                const isDone = !!checkRec;
+                if (isDone) {
+                    doneCount++;
+                    doneNominal += nom;
+                } else {
+                    pendingCount++;
+                    pendingNominal += nom;
+                }
+                return { ...item, _idx: idx, isDone, checkRec };
+            });
+
+            const statTotalEl = document.getElementById("kewajiban-stat-total");
+            const statDoneEl = document.getElementById("kewajiban-stat-done");
+            const statPendingEl = document.getElementById("kewajiban-stat-pending");
+            if (statTotalEl) statTotalEl.textContent = `${totalItemCount} Item (Rp ${formatRibuan(totalNominalAll)})`;
+            if (statDoneEl) statDoneEl.textContent = `${doneCount} Item (Rp ${formatRibuan(doneNominal)})`;
+            if (statPendingEl) statPendingEl.textContent = `${pendingCount} Item (Rp ${formatRibuan(pendingNominal)})`;
+
+            const filtered = enriched.filter(item => {
+                if (fStatus === "SELESAI" && !item.isDone) return false;
+                if (fStatus === "BELUM" && item.isDone) return false;
+                if (q) {
+                    const hay = `${item.nama || ""} ${item.keterangan || ""} ${item.nominal || ""} ${item.jenis || ""}`.toLowerCase();
+                    if (!hay.includes(q)) return false;
+                }
+                return true;
+            });
+
+            const countEl = document.getElementById("kewajiban-count-label");
+            if (countEl) countEl.textContent = `${filtered.length} Kewajiban (${pendingCount} Belum Selesai)`;
+
+            const tbody = document.getElementById("kewajiban-tbody");
+            if (!tbody) return;
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="9" class="px-4 py-8 text-center text-slate-400 font-semibold">Belum ada daftar kewajiban rutin pada filter ini. Klik <b>+ Tambah Kewajiban Rutin</b> untuk menambahkan pengingat bulanan Anda.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map((item, i) => {
+                const jenisUp = String(item.jenis || "PENGELUARAN").toUpperCase();
+                const jenisBadgeClass = jenisUp === "HUTANG"
+                    ? "bg-amber-50 text-amber-800 border-amber-200"
+                    : (jenisUp === "BON" ? "bg-blue-50 text-blue-800 border-blue-200" : "bg-rose-50 text-rose-800 border-rose-200");
+                const tempoLabel = item.tglJatuhTempo ? `Tgl ${String(item.tglJatuhTempo).padStart(2, "0")}` : "-";
+
+                return `
+                    <tr class="${item.isDone ? "bg-emerald-50/40 hover:bg-emerald-50/70" : "hover:bg-amber-50/30"} transition">
+                        <td class="px-4 py-3 text-center">
+                            <input type="checkbox" ${item.isDone ? "checked" : ""} onchange="toggleKewajibanChecklist(${item._idx}, this.checked)" title="${item.isDone ? "Batalkan checklist & hapus dari Catatan Pengeluaran" : "Checklist selesai & otomatis catat ke Pengeluaran"}" class="w-4 h-4 rounded accent-emerald-600 cursor-pointer">
+                        </td>
+                        <td class="px-4 py-3 text-center font-bold text-slate-500">${i + 1}</td>
+                        <td class="px-4 py-3">
+                            <div class="font-black ${item.isDone ? "line-through text-slate-500" : "text-slate-900"} text-xs">${escapeHTML(item.nama)}</div>
+                        </td>
+                        <td class="px-4 py-3 text-center">
+                            <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-bold text-[10px]">${escapeHTML(tempoLabel)}</span>
+                        </td>
+                        <td class="px-4 py-3 text-center">
+                            <span class="px-2.5 py-0.5 rounded-full border font-extrabold text-[10px] ${jenisBadgeClass}">${escapeHTML(getPengeluaranJenisLabel(jenisUp))}</span>
+                        </td>
+                        <td class="px-4 py-3 text-slate-600 font-medium">${escapeHTML(item.keterangan || "-")}</td>
+                        <td class="px-4 py-3 text-right font-black ${item.isDone ? "text-emerald-700" : "text-rose-700"} whitespace-nowrap">Rp ${formatRibuan(item.nominal)}</td>
+                        <td class="px-4 py-3 text-center">
+                            ${item.isDone
+                                ? `<div class="inline-flex flex-col items-center">
+                                        <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-extrabold text-[10px]">&#10003; Sudah Selesai</span>
+                                        <span class="text-[10px] text-slate-500 font-mono mt-0.5">${escapeHTML(item.checkRec?.tanggalSelesai || "-")}</span>
+                                   </div>`
+                                : `<span class="px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 font-extrabold text-[10px]">Belum Selesai</span>`
+                            }
+                        </td>
+                        <td class="px-4 py-3 text-center">
+                            <div class="inline-flex items-center gap-1">
+                                <button type="button" onclick="openKewajibanModal(${item._idx})" title="Edit Kewajiban" class="p-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-700 cursor-pointer"><i data-lucide="pencil" class="w-3.5 h-3.5"></i></button>
+                                <button type="button" onclick="deleteKewajibanRutin(${item._idx})" title="Hapus Kewajiban" class="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 cursor-pointer"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+            }).join("");
+
+            scheduleLucideIcons(tbody);
+        }
+
+        function openKewajibanModal(idx = -1) {
+            document.getElementById("kewajiban-edit-index").value = idx;
+            document.getElementById("kewajiban-modal-title").textContent = idx >= 0 ? "Edit Kewajiban Rutin Bulanan" : "Tambah Kewajiban Rutin Bulanan";
+
+            if (idx >= 0 && allKewajibanRutin[idx]) {
+                const it = allKewajibanRutin[idx];
+                document.getElementById("kewajiban-nama").value = it.nama || "";
+                document.getElementById("kewajiban-nominal").value = formatRibuan(it.nominal || 0);
+                document.getElementById("kewajiban-tgl-tempo").value = it.tglJatuhTempo || "";
+                document.getElementById("kewajiban-jenis").value = ["PENGELUARAN", "HUTANG", "BON"].includes(String(it.jenis || "").toUpperCase()) ? String(it.jenis).toUpperCase() : "PENGELUARAN";
+                document.getElementById("kewajiban-ket").value = it.keterangan || "";
+            } else {
+                document.getElementById("kewajiban-form").reset();
+                document.getElementById("kewajiban-jenis").value = "PENGELUARAN";
+            }
+
+            const m = document.getElementById("kewajiban-modal");
+            m.classList.remove("hidden"); m.classList.add("flex");
+            scheduleLucideIcons(m);
+            setTimeout(() => {
+                const inp = document.getElementById("kewajiban-nama");
+                if (inp) inp.focus();
+            }, 40);
+        }
+
+        function closeKewajibanModal() {
+            const m = document.getElementById("kewajiban-modal");
+            if (m) {
+                m.classList.add("hidden");
+                m.classList.remove("flex");
+            }
+        }
+
+        function saveKewajibanForm(e) {
+            e.preventDefault();
+            const idx = parseInt(document.getElementById("kewajiban-edit-index").value, 10);
+            const nama = document.getElementById("kewajiban-nama").value.trim();
+            const nominal = parseNumber(document.getElementById("kewajiban-nominal").value);
+            const tglTempoRaw = document.getElementById("kewajiban-tgl-tempo").value.trim();
+            const tglJatuhTempo = tglTempoRaw ? String(Math.min(31, Math.max(1, parseInt(tglTempoRaw, 10) || 1))) : "";
+            const jenis = document.getElementById("kewajiban-jenis").value || "PENGELUARAN";
+            const keterangan = document.getElementById("kewajiban-ket").value.trim();
+
+            if (!nama || nominal <= 0) {
+                showToast("Nama kewajiban dan nominal harus diisi dengan benar!", "warning");
+                return;
+            }
+
+            const obj = {
+                id: idx >= 0 && allKewajibanRutin[idx]?.id ? allKewajibanRutin[idx].id : `KWJ-${Date.now()}`,
+                nama,
+                nominal,
+                tglJatuhTempo,
+                jenis,
+                keterangan
+            };
+
+            if (idx >= 0) {
+                allKewajibanRutin[idx] = obj;
+                recordUserActivity("EDIT", "Kewajiban & Tagihan Rutin", obj.nama, `Edit kewajiban rutin ${obj.nama} (Rp ${formatRibuan(obj.nominal)})`);
+            } else {
+                allKewajibanRutin.push(obj);
+                recordUserActivity("TAMBAH", "Kewajiban & Tagihan Rutin", obj.nama, `Tambah kewajiban rutin ${obj.nama} (Rp ${formatRibuan(obj.nominal)})`);
+            }
+
+            closeKewajibanModal();
+            updateAllSidebarBadges();
+            refreshActiveTabOnly();
+            triggerAutoSave("database_kewajiban_rutin.csv", true);
+            showToast(`Kewajiban rutin "${obj.nama}" berhasil disimpan`, "success");
+        }
+
+        function toggleKewajibanChecklist(idx, isChecked) {
+            const item = allKewajibanRutin[idx];
+            if (!item) return;
+
+            const kMonth = document.getElementById("kewajiban-month")?.value || getCurrentPeriodMonth();
+            const kYear = document.getElementById("kewajiban-year")?.value || getCurrentPeriodYear();
+            const periodLabel = `${MONTH_NAMES_ID[kMonth] || kMonth} ${kYear}`;
+
+            if (isChecked) {
+                // Jangan duplikasi jika sudah terchecklist pada periode ini
+                const existing = getKewajibanChecklistRecord(item.id, kMonth, kYear);
+                if (existing) return;
+
+                const now = new Date();
+                const dd = String(now.getDate()).padStart(2, "0");
+                const mm = String(now.getMonth() + 1).padStart(2, "0");
+                const yyyy = String(now.getFullYear());
+                const tanggalSelesai = `${dd}/${mm}/${yyyy}`;
+                const pengeluaranId = `EXP-KWJ-${Date.now()}`;
+                const ketPengeluaran = item.keterangan
+                    ? `Kewajiban Rutin: ${item.nama} (${item.keterangan})`
+                    : `Kewajiban Rutin: ${item.nama}`;
+
+                // 1. Tambahkan otomatis ke Catatan Pengeluaran sesuai tanggal, bulan, tahun saat checklist
+                allPengeluaran.push({
+                    id: pengeluaranId,
+                    tanggal: tanggalSelesai,
+                    bulan: mm,
+                    tahun: yyyy,
+                    nominal: parseNumber(item.nominal),
+                    keterangan: ketPengeluaran,
+                    jenis: ["PENGELUARAN", "HUTANG", "BON"].includes(String(item.jenis || "").toUpperCase())
+                        ? String(item.jenis).toUpperCase() : "PENGELUARAN"
+                });
+
+                // 2. Simpan status checklist untuk periode bulan & tahun kewajiban
+                allKewajibanChecklist.push({
+                    kewajibanId: item.id,
+                    bulan: kMonth,
+                    tahun: kYear,
+                    tanggalSelesai,
+                    pengeluaranId
+                });
+
+                recordUserActivity("TAMBAH", "Kewajiban & Tagihan Rutin", `${item.nama} (${periodLabel})`, `Checklist selesai kewajiban "${item.nama}" Rp ${formatRibuan(item.nominal)} → otomatis masuk Catatan Pengeluaran (${tanggalSelesai})`);
+                updateAllSidebarBadges();
+                refreshActiveTabOnly();
+                triggerAutoSave(["database_kewajiban_rutin.csv", "database_pengeluaran.csv"], true);
+                showToast(`"${item.nama}" ditandai selesai & otomatis masuk ke Catatan Pengeluaran (${tanggalSelesai})`, "success");
+            } else {
+                // Batalkan checklist & hapus entri pengeluaran terkait agar tidak ganda
+                const checkIdx = allKewajibanChecklist.findIndex(c =>
+                    String(c.kewajibanId || "") === String(item.id || "") &&
+                    String(c.bulan || "") === String(kMonth) &&
+                    String(c.tahun || "") === String(kYear)
+                );
+                if (checkIdx >= 0) {
+                    const removedCheck = allKewajibanChecklist[checkIdx];
+                    allKewajibanChecklist.splice(checkIdx, 1);
+                    if (removedCheck.pengeluaranId) {
+                        const expIdx = allPengeluaran.findIndex(p => String(p.id || "") === String(removedCheck.pengeluaranId));
+                        if (expIdx >= 0) {
+                            allPengeluaran.splice(expIdx, 1);
+                        }
+                    }
+                }
+
+                recordUserActivity("EDIT", "Kewajiban & Tagihan Rutin", `${item.nama} (${periodLabel})`, `Membatalkan checklist kewajiban "${item.nama}" & menghapus entri pengeluaran terkait`);
+                updateAllSidebarBadges();
+                refreshActiveTabOnly();
+                triggerAutoSave(["database_kewajiban_rutin.csv", "database_pengeluaran.csv"], true);
+                showToast(`Checklist "${item.nama}" dibatalkan & entri pengeluaran terkait dihapus`, "info");
+            }
+        }
+
+        function deleteKewajibanRutin(idx) {
+            if (!allKewajibanRutin[idx]) return;
+            const deletedItem = { ...allKewajibanRutin[idx] };
+            openActionConfirmModal(
+                "Hapus Kewajiban Rutin",
+                `Apakah Anda yakin ingin menghapus <b>"${escapeHTML(deletedItem.nama)}"</b> dari daftar kewajiban rutin bulanan?<br><br><span class="text-[11px] text-slate-500">Catatan pengeluaran yang sudah terlanjur dicatat sebelumnya tetap aman di menu Catatan Pengeluaran.</span>`,
+                () => {
+                    allKewajibanRutin.splice(idx, 1);
+                    allKewajibanChecklist = allKewajibanChecklist.filter(c => String(c.kewajibanId || "") !== String(deletedItem.id || ""));
+                    recordUserActivity("HAPUS", "Kewajiban & Tagihan Rutin", deletedItem.nama, `Menghapus master kewajiban rutin "${deletedItem.nama}"`);
+                    updateAllSidebarBadges();
+                    refreshActiveTabOnly();
+                    triggerAutoSave("database_kewajiban_rutin.csv", true);
+                    showToast("Kewajiban rutin berhasil dihapus", "info");
+                },
+                "Iya, Hapus",
+                "Tidak, Batalkan"
+            );
+        }
+
+        function printKewajibanReport() {
+            const q = (document.getElementById("kewajiban-search")?.value || "").toLowerCase();
+            const kMonth = document.getElementById("kewajiban-month")?.value || getCurrentPeriodMonth();
+            const kYear = document.getElementById("kewajiban-year")?.value || getCurrentPeriodYear();
+            const fStatus = document.getElementById("kewajiban-status-filter")?.value || "ALL";
+            const periodTitle = `${(MONTH_NAMES_ID[kMonth] || kMonth).toUpperCase()} ${kYear}`;
+
+            const rows = allKewajibanRutin.map(item => {
+                const checkRec = getKewajibanChecklistRecord(item.id, kMonth, kYear);
+                return { ...item, isDone: !!checkRec, checkRec };
+            }).filter(item => {
+                if (fStatus === "SELESAI" && !item.isDone) return false;
+                if (fStatus === "BELUM" && item.isDone) return false;
+                if (q) {
+                    const hay = `${item.nama || ""} ${item.keterangan || ""} ${item.nominal || ""}`.toLowerCase();
+                    if (!hay.includes(q)) return false;
+                }
+                return true;
+            });
+
+            const totalNom = rows.reduce((s, r) => s + parseNumber(r.nominal), 0);
+            const html = `
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <meta charset="UTF-8">
+                    <title>DAFTAR_KEWAJIBAN_RUTIN_${periodTitle.replace(/\s+/g, "_")}</title>
+                    <style>
+                        body { font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #000; margin: 18px; }
+                        .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000; padding-bottom: 8px; margin-bottom: 12px; }
+                        table { width: 100%; border-collapse: collapse; }
+                        th, td { border: 1px solid #000; padding: 6px 8px; }
+                        th { background: #f1f5f9; font-weight: 800; text-align: center; }
+                        tfoot td { font-weight: 900; background: #f8fafc; }
+                    </style>
+                </head>
+                <body>
+                    <div class="header">
+                        <div>
+                            <div style="font-size:14px; font-weight:900;">DAFTAR KEWAJIBAN & TAGIHAN RUTIN BULANAN</div>
+                            <div style="font-size:11px;">${escapeHTML(appConfig.companyName || "PT. JAVA DIGITAL NUSANTARA")}</div>
+                        </div>
+                        <div style="text-align:right; font-weight:800;">
+                            <div>PERIODE: ${escapeHTML(periodTitle)}</div>
+                            <div>DICETAK: ${new Date().toLocaleDateString("id-ID")}</div>
+                        </div>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width:40px;">No</th>
+                                <th>Nama Kewajiban Rutin</th>
+                                <th style="width:90px;">Jatuh Tempo</th>
+                                <th>Keterangan</th>
+                                <th style="width:130px;">Nominal (Rp)</th>
+                                <th style="width:130px;">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${rows.map((r, i) => `
+                                <tr>
+                                    <td style="text-align:center;">${i + 1}</td>
+                                    <td style="font-weight:700;">${escapeHTML(r.nama)}</td>
+                                    <td style="text-align:center;">${r.tglJatuhTempo ? "Tgl " + r.tglJatuhTempo : "-"}</td>
+                                    <td>${escapeHTML(r.keterangan || "-")}</td>
+                                    <td style="text-align:right; font-weight:700;">Rp ${formatRibuan(r.nominal)}</td>
+                                    <td style="text-align:center; font-weight:700;">${r.isDone ? "SELESAI (" + escapeHTML(r.checkRec?.tanggalSelesai || "") + ")" : "BELUM SELESAI"}</td>
+                                </tr>
+                            `).join("")}
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4" style="text-align:right;">TOTAL NOMINAL (${rows.length} ITEM)</td>
+                                <td style="text-align:right;">Rp ${formatRibuan(totalNom)}</td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </body>
+                </html>
+            `;
+            openPrintPreviewModal(html, `DAFTAR_KEWAJIBAN_RUTIN_${periodTitle.replace(/\s+/g, "_")}`);
+        }
+
         // ==================== 15. LAPORAN KEUANGAN ====================
         function getDetailedFinancialReportData(m, y) {
             const key = `${m}-${y}`;
@@ -10223,6 +10742,18 @@
                 ].map(csvEscape).join(","));
                 return [header, ...rows].join("\n");
             }
+            if (fileName === "database_kewajiban_rutin.csv") {
+                const header = "TIPE_DATA,ID_KEWAJIBAN,NAMA_KEWAJIBAN,NOMINAL,TGL_JATUH_TEMPO,JENIS,KETERANGAN,PERIODE_BULAN,PERIODE_TAHUN,TANGGAL_SELESAI,ID_PENGELUARAN";
+                const rows = [
+                    ...allKewajibanRutin.map(k => [
+                        "MASTER", k.id || "", k.nama || "", parseNumber(k.nominal), k.tglJatuhTempo || "", k.jenis || "PENGELUARAN", k.keterangan || "", "", "", "", ""
+                    ].map(csvEscape).join(",")),
+                    ...allKewajibanChecklist.map(c => [
+                        "CHECKLIST", c.kewajibanId || "", "", "", "", "", "", c.bulan || "", c.tahun || "", c.tanggalSelesai || "", c.pengeluaranId || ""
+                    ].map(csvEscape).join(","))
+                ];
+                return [header, ...rows].join("\n");
+            }
             if (fileName === "database_master_konfigurasi.csv") {
                 const header = "KATEGORI,KODE_ATAU_NAMA,SUB_FIELD_1,SUB_FIELD_2,SUB_FIELD_3,KETERANGAN";
                 const rows = [
@@ -10569,6 +11100,38 @@
                     });
                 });
                 allPengeluaran = list;
+                return true;
+            }
+
+            if (fileName === "database_kewajiban_rutin.csv") {
+                const masterList = [];
+                const checkList = [];
+                rows.forEach(r => {
+                    const [tipe, id, nama, nominal, tglJatuhTempo, jenis, keterangan, bulan, tahun, tanggalSelesai, pengeluaranId] = r;
+                    if (tipe === "MASTER") {
+                        if (!nama) return;
+                        const jenisUp = String(jenis || "PENGELUARAN").trim().toUpperCase();
+                        masterList.push({
+                            id: id || `KWJ-${masterList.length + 1}`,
+                            nama,
+                            nominal: parseNumber(nominal),
+                            tglJatuhTempo: tglJatuhTempo || "",
+                            jenis: ["PENGELUARAN", "HUTANG", "BON"].includes(jenisUp) ? jenisUp : "PENGELUARAN",
+                            keterangan: keterangan || ""
+                        });
+                    } else if (tipe === "CHECKLIST") {
+                        if (!id) return;
+                        checkList.push({
+                            kewajibanId: id,
+                            bulan: String(bulan || "").padStart(2, "0"),
+                            tahun: String(tahun || ""),
+                            tanggalSelesai: tanggalSelesai || "",
+                            pengeluaranId: pengeluaranId || ""
+                        });
+                    }
+                });
+                allKewajibanRutin = masterList;
+                allKewajibanChecklist = checkList;
                 return true;
             }
 
@@ -10921,6 +11484,7 @@
                     "database_catatan_janji_bayar.csv",
                     "database_catatan_bayar_double.csv",
                     "database_pengeluaran.csv",
+                    "database_kewajiban_rutin.csv",
                     "database_operasional.csv",
                     "database_absensi_dan_lembur.csv",
                     "database_gaji_dan_users.csv",
@@ -10980,6 +11544,7 @@
                     "database_catatan_janji_bayar.csv",
                     "database_catatan_bayar_double.csv",
                     "database_pengeluaran.csv",
+                    "database_kewajiban_rutin.csv",
                     "database_master_konfigurasi.csv",
                     "database_operasional.csv",
                     "database_absensi_dan_lembur.csv",
@@ -11029,6 +11594,7 @@
                 "database_catatan_janji_bayar.csv",
                 "database_catatan_bayar_double.csv",
                 "database_pengeluaran.csv",
+                "database_kewajiban_rutin.csv",
                 "database_operasional.csv",
                 "database_absensi_dan_lembur.csv",
                 "database_gaji_dan_users.csv",
@@ -11268,6 +11834,7 @@
             const isFinance = currentLoggedUser.role === "Finance";
             const navGaji = document.getElementById("nav-btn-gaji");
             const navPengeluaran = document.getElementById("nav-btn-pengeluaran");
+            const navKewajiban = document.getElementById("nav-btn-kewajiban");
             const navKeuangan = document.getElementById("nav-btn-keuangan");
             const navRiwayat = document.getElementById("nav-btn-riwayat");
             const userMgmtCard = document.getElementById("user-management-card");
@@ -11277,16 +11844,16 @@
             if (isFinance) {
                 if (navContainer) {
                     navContainer.querySelectorAll(":scope > div").forEach(group => {
-                        const hasPengeluaran = !!group.querySelector('[data-tab="pengeluaran"]');
-                        group.classList.toggle("hidden", !hasPengeluaran);
+                        const hasAllowed = !!group.querySelector('[data-tab="pengeluaran"]') || !!group.querySelector('[data-tab="kewajiban"]');
+                        group.classList.toggle("hidden", !hasAllowed);
                     });
                     navContainer.querySelectorAll(".nav-item").forEach(btn => {
                         const tab = btn.getAttribute("data-tab");
-                        btn.classList.toggle("hidden", tab !== "pengeluaran");
+                        btn.classList.toggle("hidden", tab !== "pengeluaran" && tab !== "kewajiban");
                     });
                 }
                 if (userMgmtCard) userMgmtCard.classList.add("hidden");
-                if (activeTabId !== "pengeluaran") {
+                if (activeTabId !== "pengeluaran" && activeTabId !== "kewajiban") {
                     switchTab("pengeluaran");
                 }
                 return;
@@ -11300,6 +11867,7 @@
             if (isSuperAdmin) {
                 if (navGaji) navGaji.classList.remove("hidden");
                 if (navPengeluaran) navPengeluaran.classList.remove("hidden");
+                if (navKewajiban) navKewajiban.classList.remove("hidden");
                 if (navKeuangan) navKeuangan.classList.remove("hidden");
                 if (navRiwayat) navRiwayat.classList.remove("hidden");
                 if (userMgmtCard) userMgmtCard.classList.remove("hidden");
@@ -11307,6 +11875,7 @@
             } else {
                 if (navGaji) navGaji.classList.add("hidden");
                 if (navPengeluaran) navPengeluaran.classList.add("hidden");
+                if (navKewajiban) navKewajiban.classList.add("hidden");
                 if (navKeuangan) navKeuangan.classList.add("hidden");
                 if (navRiwayat) navRiwayat.classList.add("hidden");
                 if (userMgmtCard) userMgmtCard.classList.add("hidden");
@@ -11344,17 +11913,18 @@
             "petugas": ["Rekap Petugas / Kolektor", "Laporan setoran lunas, sisa piutang, dan poin PSB masing-masing petugas"],
             "gaji": ["Gaji Tim", "Perhitungan gaji pokok, bonus PSB otomatis, denda telat, dan potongan absen"],
             "pengeluaran": ["Catatan Pengeluaran", "Pencatatan pengeluaran operasional berdasarkan tanggal, bulan, dan tahun beserta keterangannya"],
+            "kewajiban": ["Kewajiban & Tagihan Rutin", "Pengingat kewajiban rutin bulanan dengan checklist otomatis masuk ke Catatan Pengeluaran"],
             "keuangan": ["Laporan Keuangan", "Rekapitulasi rinci pemasukan pelanggan, piutang, pengeluaran gaji tim, dan laba bersih"],
             "riwayat": ["Riwayat Aktivitas User", "Audit trail tindakan tambah, edit, hapus, simpan, dan login oleh pengguna"],
             "settings": ["Setting Aplikasi & User", "Kustomisasi tampilan, identitas perusahaan, user login, dan database GitHub"]
         };
 
         function switchTab(tabId, preserveFilters = false) {
-            if (currentLoggedUser && currentLoggedUser.role === "Finance" && tabId !== "pengeluaran") {
-                showToast("Akses ditolak: Role Finance hanya dapat membuka menu Catatan Pengeluaran!", "error");
+            if (currentLoggedUser && currentLoggedUser.role === "Finance" && tabId !== "pengeluaran" && tabId !== "kewajiban") {
+                showToast("Akses ditolak: Role Finance hanya dapat membuka menu Catatan Pengeluaran & Kewajiban Rutin!", "error");
                 return;
             }
-            if (currentLoggedUser && currentLoggedUser.role !== "Super Admin" && currentLoggedUser.role !== "Finance" && (tabId === "gaji" || tabId === "pengeluaran" || tabId === "keuangan" || tabId === "riwayat")) {
+            if (currentLoggedUser && currentLoggedUser.role !== "Super Admin" && currentLoggedUser.role !== "Finance" && (tabId === "gaji" || tabId === "pengeluaran" || tabId === "kewajiban" || tabId === "keuangan" || tabId === "riwayat")) {
                 showToast("Akses ditolak: Menu ini khusus Super Admin!", "error");
                 return;
             }
@@ -11409,6 +11979,7 @@
                 if (!isTypingInGaji) renderGajiView();
             }
             else if (tabId === "pengeluaran") renderPengeluaranView();
+            else if (tabId === "kewajiban") renderKewajibanView();
             else if (tabId === "keuangan") renderKeuanganView();
             else if (tabId === "riwayat") renderRiwayatView();
             else if (tabId === "settings") renderSettingsView();
@@ -11633,7 +12204,15 @@
                 badgeLembur.textContent = allLemburTeknisi.filter(l => matchesMonthYearFilter(l.tanggal, lemM, lemY)).length;
             }
 
-            const badgePengeluaran = document.getElementById("badge-pengeluaran");
+            const badgeKewajiban = document.getElementById("badge-kewajiban");
+            if (badgeKewajiban) {
+                const kwM = document.getElementById("kewajiban-month")?.value || getCurrentPeriodMonth();
+                const kwY = document.getElementById("kewajiban-year")?.value || getCurrentPeriodYear();
+                const pendingKwCount = allKewajibanRutin.filter(k => !getKewajibanChecklistRecord(k.id, kwM, kwY)).length;
+                badgeKewajiban.textContent = pendingKwCount;
+            }
+
+                        const badgePengeluaran = document.getElementById("badge-pengeluaran");
             if (badgePengeluaran) {
                 const expM = document.getElementById("pengeluaran-month")?.value || getCurrentPeriodMonth();
                 const expY = document.getElementById("pengeluaran-year")?.value || getCurrentPeriodYear();
@@ -11964,6 +12543,7 @@
             "petugas": ["ptg-month", "ptg-year"],
             "gaji": ["gaji-month", "gaji-year"],
             "pengeluaran": ["pengeluaran-month", "pengeluaran-year"],
+            "kewajiban": ["kewajiban-month", "kewajiban-year"],
             "keuangan": ["keu-month", "keu-year"]
         };
 
@@ -12229,6 +12809,7 @@
 
         document.addEventListener("click", (e) => {
             if (e.target && e.target.id === "pengeluaran-modal") closePengeluaranModal();
+            if (e.target && e.target.id === "kewajiban-modal") closeKewajibanModal();
             if (e.target && e.target.id === "janji-bayar-modal") closeJanjiBayarModal();
             if (e.target && e.target.id === "bayar-double-modal") closeBayarDoubleModal();
             if (e.target && e.target.id === "master-cust-modal") closeMasterCustomerModal();
