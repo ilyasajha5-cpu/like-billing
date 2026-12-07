@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796604575132-181","07/12/2026","07:49:35","ILYAS","ILYAS","Super Admin","TAMBAH","Kewajiban & Tagihan Rutin","Sedekah Ke Alfan, Iva, Ervan","Tambah kewajiban rutin Sedekah Ke Alfan, Iva, Ervan (Rp 200.000)"
 "LOG-1796604554155-622","07/12/2026","07:49:14","ILYAS","ILYAS","Super Admin","TAMBAH","Kewajiban & Tagihan Rutin","Sedekah Ke Bapak Kalisat","Tambah kewajiban rutin Sedekah Ke Bapak Kalisat (Rp 250.000)"
 "LOG-1796604533251-857","07/12/2026","07:48:53","ILYAS","ILYAS","Super Admin","TAMBAH","Kewajiban & Tagihan Rutin","Sedekah Ke Ibu Kalisat","Tambah kewajiban rutin Sedekah Ke Ibu Kalisat (Rp 500.000)"
 "LOG-1796604515475-342","07/12/2026","07:48:35","ILYAS","ILYAS","Super Admin","TAMBAH","Kewajiban & Tagihan Rutin","Sedekah Ke Bapak Situbondo","Tambah kewajiban rutin Sedekah Ke Bapak Situbondo (Rp 250.000)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795188455372-300","20/11/2026","22:27:35","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: flip)"
 "LOG-1795188453355-118","20/11/2026","22:27:33","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: flip)"
 "LOG-1795188451586-715","20/11/2026","22:27:31","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: flip)"
-"LOG-1795188448875-0","20/11/2026","22:27:28","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Studio Tampilan Visual","Memperbarui tampilan aplikasi (Aksen: blue, Wallpaper: pattern, Animasi: flip)"
