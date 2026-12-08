@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796703444505-654","08/12/2026","11:17:24","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796703442685-720","08/12/2026","11:17:22","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","08-12-2026 (Desember 2026)","Tambah pengeluaran Rp 130.000 — sedekah belikan parfum bunda"
 "LOG-1796703428574-473","08/12/2026","11:17:08","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","08-12-2026 (Desember 2026)","Tambah pengeluaran Rp 50.000 — token ac"
 "LOG-1796703417413-975","08/12/2026","11:16:57","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795327774725-692","22/11/2026","13:09:34","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
 "LOG-1795327765317-320","22/11/2026","13:09:25","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
 "LOG-1795327758508-224","22/11/2026","13:09:18","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
-"LOG-1795327755077-71","22/11/2026","13:09:15","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
