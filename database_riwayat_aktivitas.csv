@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796727308097-698","08/12/2026","17:55:08","RENDI","RENDI","Admin","TAMBAH","Data Laporan Gangguan","JALUR KARANG PAITON (07/12/2026)","Tambah gangguan pelanggan JALUR KARANG PAITON: KABEL PUTUS"
 "LOG-1796727236137-552","08/12/2026","17:53:56","RENDI","RENDI","Admin","TAMBAH","Aktivitas Lembur Teknisi","TIAR (08/12/2026)","Tambah aktivitas lembur TIAR: PERBAIKAN JALUR HENDRA, PAK RAYHAN, SUMBER MALANG (16:00-18:00)"
 "LOG-1796727225808-557","08/12/2026","17:53:45","RENDI","RENDI","Admin","EDIT","Aktivitas Lembur Teknisi","FERDI (08/12/2026)","Edit aktivitas lembur FERDI: PERBAIKAN JALUR HENDRA, PAK RAYHAN, SUMBER MALANG (16:00-18:00)"
 "LOG-1796727167314-427","08/12/2026","17:52:47","RENDI","RENDI","Admin","TAMBAH","Aktivitas Lembur Teknisi","FERDI (08/12/2026)","Tambah aktivitas lembur FERDI: PERBAIKAN JALUR HENDRA, PAK RAYHAN, SUMBER MALANG"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795327990338-994","22/11/2026","13:13:10","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual glass; tema default"
 "LOG-1795327988481-733","22/11/2026","13:13:08","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual glass; tema default"
 "LOG-1795327986659-981","22/11/2026","13:13:06","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual glass; tema default"
-"LOG-1795327949386-546","22/11/2026","13:12:29","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual glass; tema default"
