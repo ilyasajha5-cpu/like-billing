@@ -1,0 +1,19 @@
+{
+  "name": "LIKE Billing - Aplikasi Tagihan Pelanggan",
+  "short_name": "LIKE Billing",
+  "description": "Aplikasi tagihan pelanggan",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
