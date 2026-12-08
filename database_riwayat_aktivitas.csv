@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796692837088-441","08/12/2026","08:20:37","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG045 - PAK NOVI AJUNG","Ubah status tagihan PAK NOVI AJUNG (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796692785495-233","08/12/2026","08:19:45","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG019 - AMELIA AJUNG","Ubah status tagihan AMELIA AJUNG (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796692754920-747","08/12/2026","08:19:14","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG020 - BUK PREI AJUNG","Ubah status tagihan BUK PREI AJUNG (Desember 2026) dari LUNAS menjadi BELUM LUNAS"
 "LOG-1796692753777-401","08/12/2026","08:19:13","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG019 - AMELIA AJUNG","Ubah status tagihan AMELIA AJUNG (Desember 2026) dari LUNAS menjadi BELUM LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795327697717-194","22/11/2026","13:08:17","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
 "LOG-1795327695781-206","22/11/2026","13:08:15","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
 "LOG-1795327691293-118","22/11/2026","13:08:11","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
-"LOG-1795327687374-891","22/11/2026","13:08:07","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
