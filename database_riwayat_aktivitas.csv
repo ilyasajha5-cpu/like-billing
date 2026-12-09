@@ -1,4 +1,6 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796832441055-758","09/12/2026","23:07:21","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
+"LOG-1796826941727-954","09/12/2026","21:35:41","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796826873501-351","09/12/2026","21:34:33","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796825316791-710","09/12/2026","21:08:36","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796825312368-206","09/12/2026","21:08:32","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG515 - PAK RAYHAN SUMBERMALANG","Ubah status tagihan PAK RAYHAN SUMBERMALANG (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
@@ -997,5 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795442414031-169","23/11/2026","21:00:14","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","MONITORING PELANGGAN (22/11/2026)","Tambah agenda teknisi: MONITORING PELANGGAN -"
 "LOG-1795442355591-719","23/11/2026","20:59:15","RENDI","RENDI","Admin","TAMBAH","Data Laporan Gangguan","JALUR PLALANGAN (23/11/2026)","Tambah gangguan pelanggan JALUR PLALANGAN: REDAMAN NAIK"
 "LOG-1795442266913-552","23/11/2026","20:57:46","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
-"LOG-1795398455364-670","23/11/2026","08:47:35","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1795398450779-246","23/11/2026","08:47:30","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","23-11-2026 (November 2026)","Tambah pengeluaran Rp 15.000 — Bensin tim"
