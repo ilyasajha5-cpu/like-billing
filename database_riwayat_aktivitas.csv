@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796908643429-436","10/12/2026","20:17:23","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG347 - SAYADI K.U","Ubah status tagihan SAYADI K.U (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796908635030-504","10/12/2026","20:17:15","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG310 - HOLIP K.U","Ubah status tagihan HOLIP K.U (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796908624517-216","10/12/2026","20:17:04","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG267 - ANIS K.U","Ubah status tagihan ANIS K.U (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796908611806-938","10/12/2026","20:16:51","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG309 - HOLIP FERDI K.U","Ubah status tagihan HOLIP FERDI K.U (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795593299798-785","25/11/2026","14:54:59","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","25-11-2026 (November 2026)","Tambah pengeluaran Rp 20.000 — Belanja makan"
 "LOG-1795593284944-479","25/11/2026","14:54:44","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1795592796360-494","25/11/2026","14:46:36","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
-"LOG-1795592543154-576","25/11/2026","14:42:23","RENDI","RENDI","Admin","EDIT","Bonus Referal Pelanggan","ABDUL HAFI DAWUHAN","Menerapkan diskon bonus referal Rp 25.000 ke tagihan ABDUL HAFI DAWUHAN periode Desember 2026"
