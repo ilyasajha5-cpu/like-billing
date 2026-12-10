@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796861406546-852","10/12/2026","07:10:06","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","10-12-2026 (Desember 2026)","Tambah pengeluaran Rp 20.000 — Beli gas modal usaha bunda"
 "LOG-1796861387304-979","10/12/2026","07:09:47","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","10-12-2026 (Desember 2026)","Tambah pengeluaran Rp 10.000 — Saku aira"
 "LOG-1796861378606-109","10/12/2026","07:09:38","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796839088784-986","10/12/2026","00:58:08","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG285 - DILA BUK DINI KARANGPAITON","Ubah status tagihan DILA BUK DINI KARANGPAITON (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795491651455-815","24/11/2026","10:40:51","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","24-11-2026 (November 2026)","Tambah pengeluaran Rp 10.000 — Saku aira"
 "LOG-1795491637879-90","24/11/2026","10:40:37","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1795443460012-866","23/11/2026","21:17:40","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
-"LOG-1795443438924-66","23/11/2026","21:17:18","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
