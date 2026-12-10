@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796893481834-271","10/12/2026","16:04:41","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","10-12-2026 (Desember 2026)","Tambah pengeluaran Rp 140.000 — check in hotel pakusari sama bunda"
 "LOG-1796893464235-867","10/12/2026","16:04:24","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","10-12-2026 (Desember 2026)","Tambah pengeluaran Rp 120.000 — belanja indomart pakusari (ke hotel sama bunda)"
 "LOG-1796893423707-696","10/12/2026","16:03:43","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796892719371-740","10/12/2026","15:51:59","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795575532088-404","25/11/2026","09:58:52","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG003 - FATHOR PTP AJUNGUTARA","Ubah status tagihan FATHOR PTP AJUNGUTARA (November 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795575518940-784","25/11/2026","09:58:38","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795535668826-79","24/11/2026","22:54:28","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1795535554783-112","24/11/2026","22:52:34","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
