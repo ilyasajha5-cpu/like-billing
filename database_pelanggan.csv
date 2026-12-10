@@ -960,7 +960,7 @@ ID_Pelanggan,NAMA,ALAMAT,NO.HP,PAKET,DISKON,DISKON_REFERAL,TELAT,TOTAL,STATUS,US
 "PLG400","BUK ANI STASIUN","STASIUN","081332546562","100000","0","0","0","100000","LUNAS","493@bukanistasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG401","BUK EKO STASIUN","STASIUN","082143294161","100000","0","0","0","100000","LUNAS","482@bukekostasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG402","BUK IDA STASIUN","STASIUN","085230164636","100000","0","0","0","100000","LUNAS","479@bukidastasiun","Tagihan Desember 2026","arep","12-2026"
-"PLG403","BUK MUJI STASIUN","STASIUN","085233044784","100000","0","0","0","100000","BELUM LUNAS","492@bukmujistasiun","Tagihan Desember 2026","arep","12-2026"
+"PLG403","BUK MUJI STASIUN","STASIUN","085233044784","100000","0","0","0","100000","LUNAS","492@bukmujistasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG404","BUK NANIK STASIUN","STASIUN","089516488030","100000","0","0","0","100000","LUNAS","270@buknanikstasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG405","BUK PIK STASIUN","STASIUN","085330555996","100000","0","0","0","100000","LUNAS","448@bukpikstasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG406","BUK SUMIATI STASIUN","STASIUN","082143272861","100000","0","0","0","100000","LUNAS","501@buksumiatistasiun","Tagihan Desember 2026","arep","12-2026"
