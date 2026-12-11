@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796984280685-358","11/12/2026","17:18:00","RENDI","RENDI","Admin","HAPUS","Agenda Teknisi","perbaikan led masjid (11/12/2026)","Menghapus agenda teknisi: perbaikan led masjid"
 "LOG-1796984269938-392","11/12/2026","17:17:49","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PSB HUSNUL (11/12/2026)","Tambah agenda teknisi: PSB HUSNUL - AJUNG TIMUR"
 "LOG-1796984250980-566","11/12/2026","17:17:30","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","perbaikan led masjid (11/12/2026)","Tambah agenda teknisi: perbaikan led masjid - ajung5"
 "LOG-1796984229636-388","11/12/2026","17:17:09","RENDI","RENDI","Admin","TAMBAH","Daftar PSB & Bonus","HUSNUL AJUNGTIMUR","Menambahkan PSB baru HUSNUL AJUNGTIMUR (AJUNGTIMUR, Tgl: 11-12-2026, Teknisi: RENDI, AREP, FERDI, ERVAN, TIAR)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795761307384-858","27/11/2026","13:35:07","RENDI","RENDI","Admin","TAMBAH","Daftar PSB & Bonus","MAUFIROH","Menambahkan PSB baru MAUFIROH (KARANGPAITON, Tgl: 27-11-2026, Teknisi: AREP, FERDI, ERVAN, TIAR)"
 "LOG-1795757574332-394","27/11/2026","12:32:54","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795705290750-663","26/11/2026","22:01:30","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
-"LOG-1795705274834-158","26/11/2026","22:01:14","RENDI","RENDI","Admin","EDIT","Data Laporan Gangguan","ISP Pusat (26/11/2026)","Edit gangguan ISP: KABEL PUTUS JEMBER - KALISAT"
