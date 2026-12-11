@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796988976450-650","11/12/2026","18:36:16","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796988968932-585","11/12/2026","18:36:08","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796986268748-221","11/12/2026","17:51:08","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796986257844-148","11/12/2026","17:50:57","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","11-12-2026 (Desember 2026)","Tambah pengeluaran Rp 145.000 — Sedekah beli kostim anak pkl 2 baju"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795761456360-684","27/11/2026","13:37:36","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1795761444387-829","27/11/2026","13:37:24","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795761433949-573","27/11/2026","13:37:13","ILYAS","ILYAS","Finance","HAPUS","Catatan Pengeluaran","18-11-2026 (11-2026)","Menghapus pengeluaran Rp 500.000 — RENDI BON"
-"LOG-1795761401272-265","27/11/2026","13:36:41","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
