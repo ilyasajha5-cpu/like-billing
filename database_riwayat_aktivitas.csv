@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1796984131150-635","11/12/2026","17:15:31","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796983380428-671","11/12/2026","17:03:00","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796975265642-164","11/12/2026","14:47:45","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG470 - PAK AMEL SUMBERANGET","Edit tagihan PAK AMEL SUMBERANGET (Desember 2026 - Rp 100.000 - BELUM LUNAS)"
 "LOG-1796975227544-944","11/12/2026","14:47:07","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795705265273-198","26/11/2026","22:01:05","RENDI","RENDI","Admin","TAMBAH","Data Laporan Gangguan","ISP Pusat (26/11/2026)","Tambah gangguan ISP: KABEL PUTUS JEMBER - KALISAT"
 "LOG-1795705227994-985","26/11/2026","22:00:27","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795703042514-18","26/11/2026","21:24:02","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","26-11-2026 (November 2026)","Tambah pengeluaran Rp 150.000 — Beli kue ulang tahun adek"
-"LOG-1795703016032-499","26/11/2026","21:23:36","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
