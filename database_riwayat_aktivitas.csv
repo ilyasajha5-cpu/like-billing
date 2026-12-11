@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797001989458-300","11/12/2026","22:13:09","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796998072159-243","11/12/2026","21:07:52","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796998055753-780","11/12/2026","21:07:35","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG127 - BUK AMAR AJUNGTENGAH","Ubah status tagihan BUK AMAR AJUNGTENGAH (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796998049009-649","11/12/2026","21:07:29","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG217 - FARUK UTARA AJUNGUTARA","Ubah status tagihan FARUK UTARA AJUNGUTARA (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795764884621-707","27/11/2026","14:34:44","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795764870812-134","27/11/2026","14:34:30","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","27-11-2026 (November 2026)","Tambah pengeluaran Rp 315.000 — Beli kado ultah aira"
 "LOG-1795764848510-192","27/11/2026","14:34:08","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","27-11-2026 (November 2026)","Tambah pengeluaran Rp 35.000 — Bensin tim"
-"LOG-1795764823609-426","27/11/2026","14:33:43","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","27-11-2026 (November 2026)","Tambah pengeluaran Rp 10.000 — Saku aira"
