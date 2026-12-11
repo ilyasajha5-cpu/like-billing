@@ -990,7 +990,7 @@ ID_Pelanggan,NAMA,ALAMAT,NO.HP,PAKET,DISKON,DISKON_REFERAL,TELAT,TOTAL,STATUS,US
 "PLG430","SANTI STASIUN","STASIUN","085236730118","100000","0","0","0","100000","LUNAS","476@santistasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG431","VELA STASIUN","STASIUN","088901796904","100000","0","0","0","100000","LUNAS","507@velastasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG432","WINDA STASIUN","STASIUN","085233542983","100000","0","0","0","100000","LUNAS","489@windastasiun","Tagihan Desember 2026","arep","12-2026"
-"PLG433","YUSUF STASIUN","STASIUN","082333589329","100000","0","0","0","100000","BELUM LUNAS","483@yusufstasiun","Tagihan Desember 2026 | Bayar tgl 10 tiap Bulan","arep","12-2026"
+"PLG433","YUSUF STASIUN","STASIUN","082333589329","100000","0","0","0","100000","LUNAS","483@yusufstasiun","Tagihan Desember 2026 | Bayar tgl 10 tiap Bulan","arep","12-2026"
 "PLG434","ALI WAFA SUKOREJO","SUKOREJO","083117725769","100000","0","0","0","100000","BELUM LUNAS","353@aliwafasukorejo","Tagihan Desember 2026 | mau bayar tanggal 10","ferdi","12-2026"
 "PLG435","ARES SUKOREJO","SUKOREJO","082338280876","100000","0","0","0","100000","LUNAS","399@aressukorejo","Tagihan Desember 2026","ferdi","12-2026"
 "PLG436","BUK HILDA SUKOREJO","SUKOREJO","083194889836","100000","0","0","0","100000","BELUM LUNAS","324@bukhildasukorejo","Tagihan Desember 2026","ferdi","12-2026"
