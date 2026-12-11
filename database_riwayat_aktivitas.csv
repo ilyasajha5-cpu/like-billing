@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797002046416-556","11/12/2026","22:14:06","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","11-12-2026 (Desember 2026)","Tambah pengeluaran Rp 230.000 — beli baju di surya sama bunda"
 "LOG-1797002021729-95","11/12/2026","22:13:41","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","11-12-2026 (Desember 2026)","Tambah pengeluaran Rp 125.000 — servis sepeda jupiter & vario"
 "LOG-1797002003993-82","11/12/2026","22:13:23","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","11-12-2026 (Desember 2026)","Tambah pengeluaran Rp 10.000 — beli mie jebew bunda"
 "LOG-1797001989458-300","11/12/2026","22:13:09","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795766151824-578","27/11/2026","14:55:51","RENDI","RENDI","Admin","EDIT","Daftar PSB & Bonus","MAUFIROH KARANGPAITON UTARA","Mengubah data PSB MAUFIROH KARANGPAITON UTARA (KARANGPAITON, Tgl: 27-11-2026, Teknisi: AREP, FERDI, ERVAN, TIAR)"
 "LOG-1795765154228-960","27/11/2026","14:39:14","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","27-11-2026 (November 2026)","Tambah pengeluaran Rp 20.000 — Token kantor"
 "LOG-1795765144916-347","27/11/2026","14:39:04","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
-"LOG-1795764884621-707","27/11/2026","14:34:44","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
