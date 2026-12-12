@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797086816983-853","12/12/2026","21:46:56","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1797086747974-31","12/12/2026","21:45:47","RENDI","RENDI","Admin","EDIT","Data Pelanggan","PLG478 - PAK MILA SUMBERANGET","Mengubah master pelanggan PAK MILA SUMBERANGET (SUMBERANGET, Paket Rp 100.000, Petugas: FERDI)"
 "LOG-1797086722758-116","12/12/2026","21:45:22","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1797086677248-653","12/12/2026","21:44:37","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795896868514-730","29/11/2026","03:14:28","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1795873601245-914","28/11/2026","20:46:41","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795873423675-208","28/11/2026","20:43:43","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1795873405311-4","28/11/2026","20:43:25","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 460.000 — belanja bulanan adit di pondok"
