@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797085772170-999","12/12/2026","21:29:32","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG503 - FIRDA SUMBERMALANG","Ubah status tagihan FIRDA SUMBERMALANG (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
 "LOG-1797085754962-342","12/12/2026","21:29:14","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG017 - BUK KULSUM SUMBERANGET","Ubah status tagihan BUK KULSUM SUMBERANGET (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
 "LOG-1797085746914-368","12/12/2026","21:29:06","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG434 - ALI WAFA SUKOREJO","Ubah status tagihan ALI WAFA SUKOREJO (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
 "LOG-1797085685835-252","12/12/2026","21:28:05","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG423 - PAK ADI STASIUN","Ubah status tagihan PAK ADI STASIUN (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795863718333-970","28/11/2026","18:01:58","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1795854538320-759","28/11/2026","15:28:58","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795852691566-746","28/11/2026","14:58:11","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 60.000 — Beli baju adit"
-"LOG-1795852674793-905","28/11/2026","14:57:54","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 40.000 — Beli mie ayam ayah bunda"
