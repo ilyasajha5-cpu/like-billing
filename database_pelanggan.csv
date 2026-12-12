@@ -967,7 +967,7 @@ ID_Pelanggan,NAMA,ALAMAT,NO.HP,PAKET,DISKON,DISKON_REFERAL,TELAT,TOTAL,STATUS,US
 "PLG407","BUK TRIK STASIUN","STASIUN","082221010355","100000","0","0","0","100000","BELUM LUNAS","494@buktrikstasiun","Tagihan Desember 2026 | Bayar tgl 10 tiap Bulan","arep","12-2026"
 "PLG408","DANIK STASIUN","STASIUN","08970611368","100000","0","0","0","100000","LUNAS","357@danikstasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG409","DELLA STASIUN","STASIUN","082230326701","150000","0","0","0","150000","LUNAS","303@dellastasiun","Tagihan Desember 2026","arep","12-2026"
-"PLG410","DUWIK STASIUN","STASIUN","081234675500","50000","0","0","0","50000","BELUM LUNAS","499@duwikstasiun","Tagihan Desember 2026","arep","12-2026"
+"PLG410","DUWIK STASIUN","STASIUN","081234675500","50000","0","0","0","50000","ISOLIR","499@duwikstasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG411","EDI STASIUN","STASIUN","082338905322","100000","0","0","0","100000","LUNAS","488@edistasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG412","FIRMAN STASIUN","STASIUN","081283539320","100000","0","0","0","100000","LUNAS","495@firmanstasiun","Tagihan Desember 2026","arep","12-2026"
 "PLG413","GARBO STASIUN","STASIUN","082143984499","100000","0","0","0","100000","LUNAS","496@garbostasiun","Tagihan Desember 2026","arep","12-2026"
