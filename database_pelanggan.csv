@@ -572,7 +572,7 @@ ID_Pelanggan,NAMA,ALAMAT,NO.HP,PAKET,DISKON,DISKON_REFERAL,TELAT,TOTAL,STATUS,US
 "PLG010","AFIK SUMBERANGET","SUMBERANGET","085189374709","100000","0","0","100000","200000","LUNAS","285@afiksumberanget","Tagihan Desember 2026, belum bayar november - desember","rendi","12-2026"
 "PLG011","QOYYIM SUMBERANGET","SUMBERANGET","085607339929","150000","0","0","0","150000","LUNAS","085@qoyyimsumberanget","Tagihan Desember 2026 | Bayar double November 2026 & Desember 2026","ferdi","12-2026"
 "PLG012","ASARI SELATAN","AJUNGSELATAN","","100000","0","0","0","100000","ISOLIR","188@asariajungselatan","Tagihan Desember 2026","arep","12-2026"
-"PLG014","BUK DIMAS AJUNGSELATAN","AJUNGSELATAN","0895395320099","100000","0","0","0","100000","BELUM LUNAS","320@bukdimasselatan","Tagihan Desember 2026 | Bulan 11 Isolir, Bulan 12 Wajib Bayar","arep","12-2026"
+"PLG014","BUK DIMAS AJUNGSELATAN","AJUNGSELATAN","0895395320099","100000","0","0","0","100000","ISOLIR","320@bukdimasselatan","Tagihan Desember 2026 | Bulan 11 Isolir, Bulan 12 Wajib Bayar","arep","12-2026"
 "PLG015","SAHRUL DAWUHAN","DAWUHAN","085608403691","100000","0","0","0","100000","LUNAS","516@sahruldawuhan","Tagihan Desember 2026 | Bulan 10-11 Isolir, Bulan 12 Wajib Bayar","ferdi","12-2026"
 "PLG016","PROYEK K.U","KARANGPAITON","082331227352","100000","0","0","0","100000","LUNAS","438@proyekkarangpaitonutara","Tagihan Desember 2026","ferdi","12-2026"
 "PLG017","BUK KULSUM SUMBERANGET","SUMBERANGET","085792975845","100000","0","0","0","100000","BELUM LUNAS","400@bukkulsumsumberanget","Tagihan Desember 2026 | Bulan 11 Isolir, Bulan 12 Wajib Bayar","ferdi","12-2026"
