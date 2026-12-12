@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797082028422-455","12/12/2026","20:27:08","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","12-12-2026 (Desember 2026)","Tambah pengeluaran Rp 270.000 — rokok 1 press + es krim aira"
 "LOG-1797082012911-370","12/12/2026","20:26:52","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","12-12-2026 (Desember 2026)","Tambah pengeluaran Rp 60.000 — cetak benner dan standing bunda"
 "LOG-1797081996574-656","12/12/2026","20:26:36","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1797069617520-706","12/12/2026","17:00:17","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795838141834-686","28/11/2026","10:55:41","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1795783394412-838","27/11/2026","19:43:14","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795783382845-16","27/11/2026","19:43:02","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","27-11-2026 (November 2026)","Tambah pengeluaran Rp 15.000 — Pompa ban mobil di pom"
-"LOG-1795783355998-547","27/11/2026","19:42:35","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","27-11-2026 (November 2026)","Tambah pengeluaran Rp 10.000 — Beli nanas bunda"
