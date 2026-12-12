@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797085685835-252","12/12/2026","21:28:05","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG423 - PAK ADI STASIUN","Ubah status tagihan PAK ADI STASIUN (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1797085623491-293","12/12/2026","21:27:03","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG410 - DUWIK STASIUN","Ubah status tagihan DUWIK STASIUN (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
 "LOG-1797085581052-246","12/12/2026","21:26:21","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG014 - BUK DIMAS AJUNGSELATAN","Ubah status tagihan BUK DIMAS AJUNGSELATAN (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
 "LOG-1797085567838-784","12/12/2026","21:26:07","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795852674793-905","28/11/2026","14:57:54","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 40.000 — Beli mie ayam ayah bunda"
 "LOG-1795852655895-846","28/11/2026","14:57:35","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1795838265680-971","28/11/2026","10:57:45","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
-"LOG-1795838191340-939","28/11/2026","10:56:31","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 70.000 — beli rokok bapak sama pak hasan"
