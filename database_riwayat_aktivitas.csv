@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797086677248-653","12/12/2026","21:44:37","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1797086473905-401","12/12/2026","21:41:13","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1797086464954-9","12/12/2026","21:41:04","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1797086170518-375","12/12/2026","21:36:10","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG112 - SPPG CAHAYA AJUNGSELATAN","Ubah status tagihan SPPG CAHAYA AJUNGSELATAN (Desember 2026) dari ISOLIR menjadi OFF"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795873405311-4","28/11/2026","20:43:25","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 460.000 — belanja bulanan adit di pondok"
 "LOG-1795873387559-31","28/11/2026","20:43:07","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 380.000 — sedekah beras ke pondok adit"
 "LOG-1795873350607-31","28/11/2026","20:42:30","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
-"LOG-1795864835118-475","28/11/2026","18:20:35","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
