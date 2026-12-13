@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797152433418-860","13/12/2026","16:00:33","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG247 - NAPI BARATGUDANG","Ubah status tagihan NAPI BARATGUDANG (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
 "LOG-1797152402114-10","13/12/2026","16:00:02","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG307 - HOLEL K.U","Ubah status tagihan HOLEL K.U (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1797152370553-485","13/12/2026","15:59:30","RENDI","RENDI","Admin","TAMBAH","Daftar PSB & Bonus","BUK ANDIN DAWUHAN","Menambahkan PSB baru BUK ANDIN DAWUHAN (DAWUHAN, Tgl: 13-12-2026, Teknisi: ERVAN)"
 "LOG-1797152306023-20","13/12/2026","15:58:26","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795915343894-714","29/11/2026","08:22:23","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1795909148725-121","29/11/2026","06:39:08","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795909143672-58","29/11/2026","06:39:03","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","29-11-2026 (November 2026)","Tambah pengeluaran Rp 20.000 — Beli air kardus ke adit"
-"LOG-1795909119830-757","29/11/2026","06:38:39","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
