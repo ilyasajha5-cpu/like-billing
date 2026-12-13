@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797179040708-940","13/12/2026","23:24:00","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1797152858950-784","13/12/2026","16:07:38","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1797152851900-983","13/12/2026","16:07:31","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PERBAIKAN KABEL JATUH JALUR SUKOREJO (ERVA) (13/12/2026)","Tambah agenda teknisi: PERBAIKAN KABEL JATUH JALUR SUKOREJO (ERVA) - SUKOREJO"
 "LOG-1797152817557-174","13/12/2026","16:06:57","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PSB BUK ANDIN DAWUHAN (ERVA) (13/12/2026)","Tambah agenda teknisi: PSB BUK ANDIN DAWUHAN (ERVA) - DAWUHAN"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795915480896-670","29/11/2026","08:24:40","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795915446688-623","29/11/2026","08:24:06","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1795915411873-192","29/11/2026","08:23:31","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1795915403469-756","29/11/2026","08:23:23","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","29-11-2026 (November 2026)","Tambah pengeluaran Rp 200.000 — Sedekah ke mbah ji utara"
