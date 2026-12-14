@@ -1,4 +1,6 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797255260430-128","14/12/2026","20:34:20","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
+"LOG-1797255155618-430","14/12/2026","20:32:35","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1797254648947-718","14/12/2026","20:24:08","RENDI","RENDI","Admin","EDIT","Data Laporan Gangguan","ISP Pusat (04/12/2026)","Edit gangguan ISP: sering time out koneksti tidak stabil"
 "LOG-1797254613565-377","14/12/2026","20:23:33","RENDI","RENDI","Admin","EDIT","Data Laporan Gangguan","ISP Pusat (08/12/2026)","Edit gangguan ISP: SERVER DROP, salah satu perangkat server pusat rusak terbakar"
 "LOG-1797254461328-437","14/12/2026","20:21:01","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG299 - HAJI MAY KARANGPAITON","Ubah status tagihan HAJI MAY KARANGPAITON (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
@@ -997,5 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795996677054-160","30/11/2026","06:57:57","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795996657906-167","30/11/2026","06:57:37","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795996652440-529","30/11/2026","06:57:32","ILYAS","ILYAS","Super Admin","EDIT","Catatan Pengeluaran","29-11-2026 (November 2026)","Edit pengeluaran Rp 200.000 — bapak kalisat pinjam"
-"LOG-1795996646040-968","30/11/2026","06:57:26","ILYAS","ILYAS","Super Admin","EDIT","Catatan Pengeluaran","29-11-2026 (November 2026)","Edit pengeluaran Rp 30.000 — beli nasi goreng ayah sama bapak"
-"LOG-1795996638872-763","30/11/2026","06:57:18","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","30-11-2026 (November 2026)","Tambah pengeluaran Rp 10.000 — belanja makan"
