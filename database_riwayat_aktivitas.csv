@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797251645934-186","14/12/2026","19:34:05","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1797247607519-377","14/12/2026","18:26:47","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG276 - BUK FAQIH K.U","Ubah status tagihan BUK FAQIH K.U (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1797247600239-407","14/12/2026","18:26:40","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG367 - HOTIM PLALANGAN","Ubah status tagihan HOTIM PLALANGAN (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1797245585859-863","14/12/2026","17:53:05","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795952247519-416","29/11/2026","18:37:27","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795951220378-428","29/11/2026","18:20:20","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG559 - LINA AJUNGUTARAPTP","Ubah status tagihan LINA AJUNGUTARAPTP (Desember 2026) dari LUNAS menjadi BELUM LUNAS"
 "LOG-1795951212141-125","29/11/2026","18:20:12","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
-"LOG-1795951207024-414","29/11/2026","18:20:07","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
