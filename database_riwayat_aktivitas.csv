@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797310596729-154","15/12/2026","11:56:36","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1797309844761-851","15/12/2026","11:44:04","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1797309026003-174","15/12/2026","11:30:26","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1797308863616-566","15/12/2026","11:27:43","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG358 - ZENAL RABEH K.U","Edit tagihan ZENAL RABEH K.U (Desember 2026 - Rp 100.000 - BELUM LUNAS)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796018522104-839","30/11/2026","13:02:02","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","30-11-2026 (November 2026)","Tambah pengeluaran Rp 10.000 — Saku aira"
 "LOG-1796018504334-73","30/11/2026","13:01:44","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796010580579-190","30/11/2026","10:49:40","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1796010471830-569","30/11/2026","10:47:51","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
