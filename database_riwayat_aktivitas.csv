@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797377963467-17","16/12/2026","06:39:23","RENDI","RENDI","Admin","SIMPAN","Setting Aplikasi & User","Format Teks WhatsApp","Menyimpan template format pesan WA (Lunas, Belum Lunas, Isolir, Baru, Double, Off & Bonus Referal)"
 "LOG-1797377740542-90","16/12/2026","06:35:40","RENDI","RENDI","Admin","SIMPAN","Setting Aplikasi & User","Format Teks WhatsApp","Menyimpan template format pesan WA (Lunas, Belum Lunas, Isolir, Baru, Double, Off & Bonus Referal)"
 "LOG-1797377131022-407","16/12/2026","06:25:31","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG470 - PAK AMEL SUMBERANGET","Ubah status tagihan PAK AMEL SUMBERANGET (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
 "LOG-1797377119766-645","16/12/2026","06:25:19","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG358 - ZENAL RABEH K.U","Ubah status tagihan ZENAL RABEH K.U (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796020240853-734","30/11/2026","13:30:40","RENDI","RENDI","Admin","EDIT","Daftar PSB & Bonus","AREP PLALANGAN","Mengubah data PSB AREP PLALANGAN (PLALANGAN, Tgl: 30-11-2026, Teknisi: -)"
 "LOG-1796020162453-178","30/11/2026","13:29:22","RENDI","RENDI","Admin","TAMBAH","Daftar PSB & Bonus","AREP PLALANGAN","Menambahkan PSB baru AREP PLALANGAN (PLALANGAN, Tgl: 30-11-2026, Teknisi: -)"
 "LOG-1796020106795-382","30/11/2026","13:28:26","RENDI","RENDI","Admin","HAPUS","Data Pelanggan","PLG560 - FERDI AJUNG","Menghapus pelanggan FERDI AJUNG (AJUNG)"
-"LOG-1796020070996-782","30/11/2026","13:27:50","RENDI","RENDI","Admin","HAPUS","Data Pelanggan","PLG559 - AREP AJUNG","Menghapus pelanggan AREP AJUNG (AJUNG)"
