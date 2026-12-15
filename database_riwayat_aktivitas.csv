@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797309026003-174","15/12/2026","11:30:26","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1797308863616-566","15/12/2026","11:27:43","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG358 - ZENAL RABEH K.U","Edit tagihan ZENAL RABEH K.U (Desember 2026 - Rp 100.000 - BELUM LUNAS)"
 "LOG-1797308743263-576","15/12/2026","11:25:43","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG407 - BUK TRIK STASIUN","Ubah status tagihan BUK TRIK STASIUN (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1797308728473-761","15/12/2026","11:25:28","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796010580579-190","30/11/2026","10:49:40","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796010471830-569","30/11/2026","10:47:51","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796010456692-86","30/11/2026","10:47:36","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1796010419956-317","30/11/2026","10:46:59","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Pengeluaran","09-11-2026 (11-2026)","Menghapus pengeluaran Rp 500.000 — CAK NONO PINJAM ( janji 15hari ) dari tgl 9"
