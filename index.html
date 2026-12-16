@@ -420,7 +420,83 @@
         body.menu-theme-light #sidebar-nav-container .nav-item:hover { background:#e2e8f0 !important; color:#0f172a !important; }
         body.menu-theme-light #sidebar-nav-container > div > p { color:#64748b !important; }
 
+            /* ==================== CETAK & TABEL PRIORITAS TEKNISI / PERINGATAN REDAMAN ==================== */
+        .like-redaman-table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            background: rgba(15, 23, 42, 0.72);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 12px;
+            margin-top: 10px;
+        }
+        table.like-redaman-print-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+            color: #f8fafc;
+        }
+        table.like-redaman-print-table th,
+        table.like-redaman-print-table td {
+            padding: 8px 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            text-align: left;
+            vertical-align: middle;
+        }
+        table.like-redaman-print-table th {
+            background: rgba(255, 255, 255, 0.08);
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .like-redaman-action-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 11px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.12);
+            color: #fff;
+        }
+        .like-redaman-action-btn:hover {
+            background: rgba(255, 255, 255, 0.22);
+        }
+        @media print {
+            body.like-printing-redaman * {
+                visibility: hidden !important;
+            }
+            body.like-printing-redaman #__like_redaman_print_zone,
+            body.like-printing-redaman #__like_redaman_print_zone * {
+                visibility: visible !important;
+            }
+            body.like-printing-redaman #__like_redaman_print_zone {
+                position: fixed !important;
+                left: 0 !important;
+                top: 0 !important;
+                width: 100% !important;
+                background: #ffffff !important;
+                color: #111827 !important;
+                padding: 16px !important;
+            }
+            body.like-printing-redaman table.like-redaman-print-table th,
+            body.like-printing-redaman table.like-redaman-print-table td {
+                color: #111827 !important;
+                border: 1px solid #cbd5e1 !important;
+                background: #ffffff !important;
+            }
+        }
     </style>
+<style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
 </head>
 <body class="min-h-screen lg:h-screen lg:overflow-hidden flex flex-col lg:flex-row">
 
@@ -692,6 +768,89 @@
             <!-- 1. DASHBOARD ANALITIK -->
             <section id="view-dashboard" class="space-y-6">
                 <!-- ALERT PENGINGAT CATATAN BAYAR DOUBLE (DARI BULAN SEBELUMNYA & PERIODE AKTIF) -->
+                <!-- ALERT KHUSUS REDAMAN -27 S/D -35 dBm (SEGERA DIPERBAIKI TEKNISI) -->
+                <div id="dash-widget-redaman-kritik-card" class="hidden rounded-2xl border-2 border-amber-400 bg-gradient-to-r from-red-950 via-rose-950 to-amber-950 text-white shadow-2xl overflow-hidden">
+                    <div class="px-5 py-4 border-b border-amber-400/40 bg-red-600/30 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center shadow-lg shrink-0 animate-bounce">
+                                <i data-lucide="wrench" class="w-6 h-6 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[10px] font-black uppercase tracking-wider">PRIORITAS TEKNISI (-27 S/D -35 dBm)</span>
+                                    <h3 class="font-black text-sm sm:text-base text-white tracking-tight">Alert Kritis -27 s/d -35 dBm — Harus Segera Diperbaiki Teknisi</h3>
+                                    <span id="dash-redaman-kritik-badge" class="px-2.5 py-0.5 rounded-full bg-rose-600 text-white text-[10px] font-black">0 Pelanggan Kritis</span>
+                                </div>
+                                <p class="text-[11px] text-amber-100 font-medium mt-0.5">Redaman berada pada zona kritis -27 hingga -35 dBm; segera jadwalkan pengecekan fisik / sambungan teknisi</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="button" onclick="toggleDashboardRedamanKritikList()" class="px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-extrabold cursor-pointer transition">
+                                Sembunyikan / Tampilkan
+                            </button>
+                            <button type="button" onclick="switchTab('agenda-teknisi')" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black cursor-pointer transition shadow-md">
+                                Buka Agenda Teknisi &rarr;
+                            </button>
+                        </div>
+                    </div>
+                    <div id="dash-redaman-kritik-list" class="p-5 bg-slate-950/60 border-t border-amber-400/30 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5 text-xs"></div>
+                </div>
+
+                                <!-- ALERT REDAMAN MERAH DI DASHBOARD ANALITIK -->
+                
+                <!-- ALERT KHUSUS REDAMAN -27 S/D -35 dBm (SEGERA DIPERBAIKI TEKNISI) -->
+                <div id="dash-widget-redaman-kritik-card" class="hidden rounded-2xl border-2 border-amber-400 bg-gradient-to-r from-red-950 via-rose-950 to-amber-950 text-white shadow-2xl overflow-hidden">
+                    <div class="px-5 py-4 border-b border-amber-400/40 bg-red-600/30 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center shadow-lg shrink-0 animate-bounce">
+                                <i data-lucide="wrench" class="w-6 h-6 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[10px] font-black uppercase tracking-wider">PRIORITAS TEKNISI (-27 S/D -35 dBm)</span>
+                                    <h3 class="font-black text-sm sm:text-base text-white tracking-tight">Alert Kritis -27 s/d -35 dBm — Harus Segera Diperbaiki Teknisi</h3>
+                                    <span id="dash-redaman-kritik-badge" class="px-2.5 py-0.5 rounded-full bg-rose-600 text-white text-[10px] font-black">0 Pelanggan Kritis</span>
+                                </div>
+                                <p class="text-[11px] text-amber-100 font-medium mt-0.5">Redaman berada pada zona kritis -27 hingga -35 dBm; segera jadwalkan pengecekan fisik / sambungan teknisi</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="button" onclick="toggleDashboardRedamanKritikList()" class="px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-extrabold cursor-pointer transition">
+                                Sembunyikan / Tampilkan
+                            </button>
+                            <button type="button" onclick="switchTab('agenda-teknisi')" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black cursor-pointer transition shadow-md">
+                                Buka Agenda Teknisi &rarr;
+                            </button>
+                        </div>
+                    </div>
+                    <div id="dash-redaman-kritik-list" class="p-5 bg-slate-950/60 border-t border-amber-400/30 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5 text-xs"></div>
+                </div>
+<div id="dash-widget-redaman-card" class="hidden rounded-2xl border-2 border-rose-500 bg-gradient-to-r from-rose-950 via-red-950 to-slate-900 text-white shadow-xl overflow-hidden">
+                    <div class="px-5 py-4 border-b border-rose-400/30 bg-rose-600/20 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-rose-500 text-white flex items-center justify-center shadow-lg shrink-0 animate-pulse">
+                                <i data-lucide="wifi-off" class="w-6 h-6 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="px-2 py-0.5 rounded bg-rose-600 text-white text-[10px] font-black uppercase tracking-wider">PERINGATAN REDAMAN TINGGI</span>
+                                    <h3 class="font-black text-sm sm:text-base text-white tracking-tight">Alert Redaman Pelanggan Status Merah (Segera Tangani)</h3>
+                                    <span id="dash-redaman-count-badge" class="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black">0 Pelanggan Merah</span>
+                                </div>
+                                <p class="text-[11px] text-rose-200 font-medium mt-0.5">Daftar pelanggan dengan redaman tinggi yang memerlukan pengecekan jalur / perbaikan teknisi segera</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="button" onclick="toggleDashboardRedamanAlertList()" class="px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-extrabold cursor-pointer transition">
+                                Sembunyikan / Tampilkan
+                            </button>
+                            <button type="button" onclick="switchTab('data-pelanggan')" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black cursor-pointer transition shadow-md">
+                                Buka Data Pelanggan &rarr;
+                            </button>
+                        </div>
+                    </div>
+                    <div id="dash-redaman-red-list" class="p-5 bg-slate-950/50 border-t border-rose-400/25 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5 text-xs"></div>
+                </div>
                 <div id="dash-widget-double-card" class="rounded-2xl border-2 border-purple-500 bg-gradient-to-r from-purple-950 via-indigo-950 to-slate-900 text-white shadow-xl overflow-hidden double-alert-card-active">
                     <div class="px-5 py-4 border-b border-purple-400/30 bg-purple-600/20 flex flex-wrap items-center justify-between gap-3">
                         <div class="flex items-center gap-3">
@@ -878,7 +1037,7 @@
                                     <th class="px-4 py-3 font-extrabold">ID & Nama Pelanggan</th>
                                     <th class="px-4 py-3 font-extrabold">Alamat / Lokasi</th>
                                     <th class="px-4 py-3 font-extrabold">No. HP / WA</th>
-                                    <th class="px-4 py-3 font-extrabold">Username PPPoE</th>
+                                    <th class="px-4 py-3 font-extrabold">Username PPPoE</th><th class="px-4 py-3 font-extrabold text-center">Redaman</th>
                                     <th class="px-4 py-3 font-extrabold text-right">Paket Bulanan</th>
                                     <th class="px-4 py-3 font-extrabold text-center">Petugas</th>
                                     <th class="px-4 py-3 font-extrabold text-center">Aksi</th>
@@ -965,7 +1124,7 @@
                                     <th class="px-3 py-3 font-extrabold text-center w-12">No</th>
                                     <th class="px-4 py-3 font-extrabold">ID & Pelanggan</th>
                                     <th class="px-4 py-3 font-extrabold">Alamat & No. HP</th>
-                                    <th class="px-4 py-3 font-extrabold">PPPoE & Petugas</th>
+                                    <th class="px-4 py-3 font-extrabold">PPPoE & Petugas</th><th class="px-4 py-3 font-extrabold text-center">Redaman</th>
                                     <th class="px-4 py-3 font-extrabold text-right">Rincian Tagihan</th>
                                     <th class="px-4 py-3 font-extrabold text-center">Status</th>
                                     <th class="px-4 py-3 font-extrabold">Keterangan</th>
@@ -1083,7 +1242,7 @@
                                 <tr class="bg-slate-50 text-slate-500 text-[11px] uppercase border-b border-slate-200">
                                     <th class="px-3.5 py-3 font-extrabold w-10 text-center">No</th>
                                     <th class="px-3.5 py-3 font-extrabold">Pelanggan & No. HP</th>
-                                    <th class="px-3.5 py-3 font-extrabold">User PPPoE & Lokasi</th>
+                                    <th class="px-3.5 py-3 font-extrabold">User PPPoE & Lokasi</th><th class="px-3.5 py-3 font-extrabold text-center">Redaman</th>
                                     <th class="px-3.5 py-3 font-extrabold">Tgl PSB & Mulai Tagihan</th>
                                     <th class="px-3.5 py-3 font-extrabold text-right">Paket (Rp)</th>
                                     <th class="px-3.5 py-3 font-extrabold">Bonus Referal & Ket</th>
@@ -2631,10 +2790,7 @@
                         <label class="font-bold text-slate-700">Pilih Paket Internet *</label>
                         <select id="mc-paket" required class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold text-slate-800"></select>
                     </div>
-                    <div class="sm:col-span-2 space-y-1">
-                        <label class="font-bold text-slate-700">Petugas / Kolektor *</label>
-                        <select id="mc-petugas" required class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold uppercase"></select>
-                    </div>
+                    <div class="space-y-1"><label class="font-bold text-slate-700">Petugas / Kolektor *</label><select id="mc-petugas" required class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold uppercase"></select></div><div class="space-y-1"><label class="font-bold text-slate-700">Redaman (dBm)</label><input type="text" id="mc-redaman" placeholder="Contoh: -19.5" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold"></div>
                 </div>
                 <div class="flex justify-end gap-2 pt-3 border-t border-slate-100">
                     <button type="button" onclick="closeMasterCustomerModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 cursor-pointer">Batal</button>
@@ -2706,10 +2862,7 @@
                         <label class="font-bold text-slate-700">Username PPPoE</label>
                         <input type="text" id="inp-pppoe" class="w-full px-3 py-2 rounded-xl border border-slate-300">
                     </div>
-                    <div class="space-y-1">
-                        <label class="font-bold text-slate-700">Keterangan</label>
-                        <input type="text" id="inp-ket" class="w-full px-3 py-2 rounded-xl border border-slate-300">
-                    </div>
+                    <div class="space-y-1"><label class="font-bold text-slate-700">Redaman (dBm)</label><input type="text" id="inp-redaman" placeholder="Contoh: -19.5" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold"></div><div class="space-y-1"><label class="font-bold text-slate-700">Keterangan</label><input type="text" id="inp-ket" class="w-full px-3 py-2 rounded-xl border border-slate-300"></div>
                 </div>
                 <div class="flex justify-end gap-2 pt-3 border-t border-slate-100">
                     <button type="button" onclick="closeCustomerModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 cursor-pointer">Batal</button>
@@ -2776,10 +2929,7 @@
                         <label class="font-bold text-slate-700">Pilih Teknisi Pemasang (Dapat Poin PSB)</label>
                         <div id="psb-teknisi-checkboxes" class="flex flex-wrap gap-2 p-2.5 rounded-xl bg-slate-50 border border-slate-200"></div>
                     </div>
-                    <div class="sm:col-span-2 space-y-1">
-                        <label class="font-bold text-slate-700">Keterangan</label>
-                        <input type="text" id="psb-ket" class="w-full px-3 py-2 rounded-xl border border-slate-300">
-                    </div>
+                    <div class="space-y-1"><label class="font-bold text-slate-700">Redaman (dBm)</label><input type="text" id="psb-redaman" placeholder="Contoh: -19.5" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold"></div><div class="space-y-1"><label class="font-bold text-slate-700">Keterangan</label><input type="text" id="psb-ket" class="w-full px-3 py-2 rounded-xl border border-slate-300"></div>
                 </div>
                 <div class="flex justify-end gap-2 pt-3 border-t border-slate-100">
                     <button type="button" onclick="closePSBModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 cursor-pointer">Batal</button>
@@ -3778,7 +3928,7 @@
         }
 
         // ==================== STATE UTAMA APLIKASI ====================
-        const CURRENT_DB_SCHEMA_VERSION = "v3.2-2026-realtime";
+        const CURRENT_DB_SCHEMA_VERSION = "v3.3-2026-redaman";
         if (localStorage.getItem("like_billing_schema_version") !== CURRENT_DB_SCHEMA_VERSION) {
             [
                 "like_billing_paket",
@@ -3911,6 +4061,591 @@
             triggerAutoSave("database_riwayat_aktivitas.csv");
         }
 
+                // ==================== HELPER REDAMAN (dBm) ====================
+        function normalizeRedamanValue(raw) {
+            if (raw === null || raw === undefined) return "";
+            let s = String(raw).trim().replace(/dbm/gi, "").replace(",", ".").trim();
+            if (!s) return "";
+            const num = parseFloat(s);
+            if (isNaN(num)) return "";
+            return String(num);
+        }
+
+        function getRedamanLevel(raw) {
+            const norm = normalizeRedamanValue(raw);
+            if (!norm) return null;
+            const val = parseFloat(norm);
+            if (isNaN(val)) return null;
+            if (val <= -1 && val >= -22) {
+                return { level: "GREEN", val, label: `${norm} dBm`, badgeClass: "bg-emerald-600 text-white border-emerald-700", dotClass: "bg-emerald-400" };
+            }
+            if (val < -22 && val >= -25) {
+                return { level: "ORANGE", val, label: `${norm} dBm`, badgeClass: "bg-orange-500 text-white border-orange-600", dotClass: "bg-orange-300" };
+            }
+            if (val < -25 && val >= -35) {
+                return { level: "RED", val, label: `${norm} dBm`, badgeClass: "bg-rose-600 text-white border-rose-700", dotClass: "bg-rose-300" };
+            }
+            return { level: "OTHER", val, label: `${norm} dBm`, badgeClass: "bg-slate-200 text-slate-700 border-slate-300", dotClass: "bg-slate-400" };
+        }
+
+        function renderRedamanBadgeHTML(raw) {
+            const info = getRedamanLevel(raw);
+            if (!info) return `<span class="text-slate-400 text-[10px]">-</span>`;
+            return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full border font-mono font-extrabold text-[10px] ${info.badgeClass}"><span class="w-1.5 h-1.5 rounded-full ${info.dotClass}"></span>${escapeHTML(info.label)}</span>`;
+        }
+
+        function syncCustomerRedamanAcrossMenus(custId, custName, pppoe, redamanVal) {
+            const norm = normalizeRedamanValue(redamanVal);
+            if (!norm) return;
+            const idUp = String(custId || "").trim().toUpperCase();
+            const nameUp = String(custName || "").trim().toUpperCase();
+            const pppoeLow = String(pppoe || "").trim().toLowerCase();
+
+            masterCustomers.forEach(mc => {
+                const match = (idUp && String(mc.id || "").toUpperCase() === idUp) ||
+                              (nameUp && String(mc.nama || "").toUpperCase() === nameUp) ||
+                              (pppoeLow && String(mc.pppoe || "").toLowerCase() === pppoeLow);
+                if (match) mc.redaman = norm;
+            });
+
+            const activeList = ensureActiveBillingList();
+            activeList.forEach(b => {
+                const match = (idUp && String(b.id || "").toUpperCase() === idUp) ||
+                              (nameUp && String(b.nama || "").toUpperCase() === nameUp) ||
+                              (pppoeLow && String(b.pppoe || "").toLowerCase() === pppoeLow);
+                if (match) b.redaman = norm;
+            });
+            monthlyBillsStore[getActiveBillingPeriodKey()] = activeList;
+
+            allPSB.forEach(p => {
+                const match = (nameUp && String(p.nama || "").toUpperCase() === nameUp) ||
+                              (pppoeLow && String(p.pppoe || "").toLowerCase() === pppoeLow);
+                if (match) p.redaman = norm;
+            });
+        }
+
+        let showDashboardRedamanAlertList = false;
+        function toggleDashboardRedamanAlertList() {
+            showDashboardRedamanAlertList = !showDashboardRedamanAlertList;
+            renderDashboardRedamanAlertBox();
+        }
+
+        function getRedAlertRedamanCustomers() {
+            const map = new Map();
+            const activeBills = ensureActiveBillingList();
+            activeBills.forEach(b => {
+                const lvl = getRedamanLevel(b.redaman);
+                if (lvl && lvl.level === "RED") {
+                    const key = String(b.id || b.nama || "").toUpperCase();
+                    map.set(key, {
+                        id: b.id || "-",
+                        nama: b.nama || "-",
+                        alamat: b.alamat || "-",
+                        pppoe: b.pppoe || "-",
+                        petugas: b.petugas || "-",
+                        hp: b.hp || "-",
+                        redaman: normalizeRedamanValue(b.redaman)
+                    });
+                }
+            });
+            masterCustomers.forEach(mc => {
+                const lvl = getRedamanLevel(mc.redaman);
+                if (lvl && lvl.level === "RED") {
+                    const key = String(mc.id || mc.nama || "").toUpperCase();
+                    if (!map.has(key)) {
+                        map.set(key, {
+                            id: mc.id || "-",
+                            nama: mc.nama || "-",
+                            alamat: mc.alamat || "-",
+                            pppoe: mc.pppoe || "-",
+                            petugas: mc.petugas || "-",
+                            hp: mc.hp || "-",
+                            redaman: normalizeRedamanValue(mc.redaman)
+                        });
+                    }
+                }
+            });
+            return Array.from(map.values());
+        }
+
+        function renderDashboardRedamanAlertBox() {
+            const card = document.getElementById("dash-widget-redaman-card");
+            const badge = document.getElementById("dash-redaman-count-badge");
+            const listBox = document.getElementById("dash-redaman-red-list");
+            if (!card || !badge || !listBox) return;
+
+            const redList = getRedAlertRedamanCustomers();
+            badge.textContent = `${redList.length} Pelanggan Merah`;
+
+            if (redList.length === 0) {
+                card.classList.add("hidden");
+                listBox.innerHTML = "";
+                return;
+            }
+
+            card.classList.remove("hidden");
+            if (!showDashboardRedamanAlertList) {
+                listBox.classList.add("hidden");
+                return;
+            }
+            listBox.classList.remove("hidden");
+            listBox.innerHTML = redList.map((item, idx) => `
+                <div class="p-4 rounded-xl border border-rose-400/70 bg-rose-950/75 flex flex-col justify-between gap-2">
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <span class="px-1.5 py-0.5 rounded bg-white/15 text-rose-200 font-mono text-[10px] font-bold">${escapeHTML(item.id)}</span>
+                            <span class="font-black text-white text-xs ml-1">${idx + 1}. ${escapeHTML(item.nama)}</span>
+                        </div>
+                        <span class="px-2 py-0.5 rounded-full bg-rose-600 text-white font-mono text-[10px] font-black shrink-0">${escapeHTML(item.redaman)} dBm</span>
+                    </div>
+                    <div class="text-[10px] text-rose-100/90 space-y-0.5">
+                        <div>Alamat: <b>${escapeHTML(item.alamat)}</b> &bull; PPPoE: <b class="font-mono">${escapeHTML(item.pppoe)}</b></div>
+                        <div>Petugas: <b class="uppercase">${escapeHTML(item.petugas)}</b> &bull; HP: <b class="font-mono">${escapeHTML(item.hp)}</b></div>
+                    </div>
+                </div>
+            `).join("");
+        }
+                // ==================== AUTO-PULL REDAMAN REAL-TIME (TANPA REFRESH MANUAL) ====================
+        let lastAppliedOltPayloadHash = "";
+                // ==================== SINKRONISASI INSTAN KE DATA PELANGGAN ====================
+                        function buildFuzzyRedamanLookup(redamanMap) {
+            const exact = new Map();
+            const afterAt = new Map();
+            const beforeSlash = new Map();
+            const noPrefixTail = new Map();
+            const alnum = new Map();
+            const uniqueToken = new Map();
+            const ambiguousTokens = new Set();
+
+            const genericAreas = new Set([
+                "ajung", "stasiun", "plalangan", "sumberanget", "sumbermalang",
+                "dawuhan", "sukorejo", "karangpaiton", "selatan", "utara",
+                "barat", "timur", "tengah", "sawah", "gudang", "gang", "jalan",
+                "dusun", "desa", "kecamatan", "bunda", "pak", "buk", "mbak", "cak", "lek", "mas"
+            ]);
+
+            const toCleanDbm = (v) => {
+                if (v === undefined || v === null || v === "") return "";
+                const n = parseFloat(String(v).replace(/dbm/gi, "").trim());
+                return (!isNaN(n) && n <= -3 && n >= -45) ? String(n) : "";
+            };
+
+            const registerToken = (tok, dbm) => {
+                const t = String(tok || "").replace(/[^a-z0-9]/g, "");
+                if (t.length < 4 || genericAreas.has(t) || /^\d+$/.test(t)) return;
+                if (ambiguousTokens.has(t)) return;
+                if (uniqueToken.has(t) && uniqueToken.get(t) !== dbm) {
+                    uniqueToken.delete(t);
+                    ambiguousTokens.add(t);
+                } else if (!uniqueToken.has(t)) {
+                    uniqueToken.set(t, dbm);
+                }
+            };
+
+            if (redamanMap && typeof redamanMap.forEach === "function") {
+                redamanMap.forEach((rawVal, rawKey) => {
+                    const dbm = toCleanDbm(rawVal);
+                    const k = String(rawKey || "").trim().toLowerCase();
+                    if (!k || !dbm) return;
+
+                    exact.set(k, dbm);
+
+                    const atIdx = k.indexOf("@");
+                    const tail = atIdx >= 0 ? k.slice(atIdx + 1).trim() : k;
+                    if (tail) afterAt.set(tail, dbm);
+
+                    const noNumAt = k.replace(/^\d+@/, "").trim();
+                    if (noNumAt) noPrefixTail.set(noNumAt, dbm);
+
+                    const slashIdx = tail.indexOf("/");
+                    if (slashIdx > 0) {
+                        const headSlash = tail.slice(0, slashIdx).trim();
+                        if (headSlash) beforeSlash.set(headSlash, dbm);
+                    }
+
+                    const cleanAll = k.replace(/[^a-z0-9]/g, "");
+                    if (cleanAll) alnum.set(cleanAll, dbm);
+
+                    const cleanTail = tail.replace(/[^a-z0-9]/g, "");
+                    if (cleanTail) alnum.set(cleanTail, dbm);
+
+                    const cleanNoNum = noNumAt.replace(/[^a-z0-9]/g, "");
+                    if (cleanNoNum) alnum.set(cleanNoNum, dbm);
+
+                    tail.split(/[\/\-_\s]+/).forEach(part => registerToken(part, dbm));
+                });
+            }
+
+            return function resolveDbmForPppoe(rawPppoe) {
+                const p = String(rawPppoe || "").trim().toLowerCase();
+                if (!p) return "";
+
+                if (exact.has(p)) return exact.get(p);
+
+                const atIdx = p.indexOf("@");
+                const tail = atIdx >= 0 ? p.slice(atIdx + 1).trim() : p;
+                if (tail && afterAt.has(tail)) return afterAt.get(tail);
+
+                const noNumAt = p.replace(/^\d+@/, "").trim();
+                if (noNumAt && noPrefixTail.has(noNumAt)) return noPrefixTail.get(noNumAt);
+
+                const slashIdx = tail.indexOf("/");
+                if (slashIdx > 0) {
+                    const headSlash = tail.slice(0, slashIdx).trim();
+                    if (headSlash && beforeSlash.has(headSlash)) return beforeSlash.get(headSlash);
+                    if (headSlash && afterAt.has(headSlash)) return afterAt.get(headSlash);
+                    if (headSlash && noPrefixTail.has(headSlash)) return noPrefixTail.get(headSlash);
+                }
+
+                const cleanAll = p.replace(/[^a-z0-9]/g, "");
+                if (cleanAll && alnum.has(cleanAll)) return alnum.get(cleanAll);
+
+                const cleanTail = tail.replace(/[^a-z0-9]/g, "");
+                if (cleanTail && alnum.has(cleanTail)) return alnum.get(cleanTail);
+
+                const cleanNoNum = noNumAt.replace(/[^a-z0-9]/g, "");
+                if (cleanNoNum && alnum.has(cleanNoNum)) return alnum.get(cleanNoNum);
+
+                const parts = tail.split(/[\/\-_\s]+/);
+                for (let i = 0; i < parts.length; i++) {
+                    const t = parts[i].replace(/[^a-z0-9]/g, "");
+                    if (t.length >= 4 && !genericAreas.has(t) && uniqueToken.has(t)) {
+                        return uniqueToken.get(t);
+                    }
+                }
+                return "";
+            };
+        }
+        function forceSyncRedamanToMasterAndView(redamanMap) {
+            try {
+                if (!redamanMap || redamanMap.size === 0) return;
+                const lookup = buildFuzzyRedamanLookup(redamanMap);
+                if (Array.isArray(masterCustomers)) {
+                    masterCustomers.forEach(mc => {
+                        if (!mc || typeof mc !== "object") return;
+                        const found = lookup(mc.pppoe);
+                        if (found) mc.redaman = found;
+                    });
+                }
+                if (typeof monthlyBillsStore !== "undefined" && monthlyBillsStore && typeof monthlyBillsStore === "object") {
+                    Object.keys(monthlyBillsStore).forEach(per => {
+                        const list = monthlyBillsStore[per];
+                        if (!Array.isArray(list)) return;
+                        list.forEach(b => {
+                            if (!b || typeof b !== "object") return;
+                            const found = lookup(b.pppoe);
+                            if (found) b.redaman = found;
+                        });
+                    });
+                }
+                try {
+                    localStorage.setItem("like_billing_master_customers", JSON.stringify(masterCustomers));
+                    if (typeof monthlyBillsStore !== "undefined") {
+                        localStorage.setItem("like_billing_monthly_bills", JSON.stringify(monthlyBillsStore));
+                    }
+                } catch (_) {}
+            } catch (_) {}
+        }
+
+        function forceRenderDataPelangganNow() {
+            try {
+                const candidateFns = [
+                    "renderMasterCustomersTable",
+                    "renderMasterCustomers",
+                    "renderDataPelanggan",
+                    "renderCustomersTable",
+                    "renderPelangganTable"
+                ];
+                for (const fnName of candidateFns) {
+                    if (typeof window[fnName] === "function") {
+                        window[fnName]();
+                    }
+                }
+                if (typeof refreshActiveTabOnly === "function") refreshActiveTabOnly();
+                if (typeof scheduleLucideIcons === "function") scheduleLucideIcons();
+            } catch (_) {}
+        }
+        // ==================== SINKRONISASI AMAN KE MASTER PELANGGAN ====================
+        function syncRedamanToMasterCustomersSafe(redamanMap) {
+            if (!redamanMap || redamanMap.size === 0) return;
+            try {
+                const lookup = buildFuzzyRedamanLookup(redamanMap);
+                if (typeof masterCustomers !== "undefined" && Array.isArray(masterCustomers)) {
+                    masterCustomers.forEach(mc => {
+                        if (!mc || typeof mc !== "object") return;
+                        const dbm = lookup(mc.pppoe);
+                        if (dbm && String(mc.redaman || "") !== dbm) {
+                            mc.redaman = dbm;
+                        }
+                    });
+                }
+                if (typeof monthlyBillsStore !== "undefined" && monthlyBillsStore && typeof monthlyBillsStore === "object") {
+                    Object.keys(monthlyBillsStore).forEach(per => {
+                        const list = monthlyBillsStore[per];
+                        if (!Array.isArray(list)) return;
+                        list.forEach(b => {
+                            if (!b || typeof b !== "object") return;
+                            const dbm = lookup(b.pppoe);
+                            if (dbm && String(b.redaman || "") !== dbm) {
+                                b.redaman = dbm;
+                            }
+                        });
+                    });
+                }
+                try {
+                    if (typeof masterCustomers !== "undefined") {
+                        localStorage.setItem("like_billing_master_customers", JSON.stringify(masterCustomers));
+                    }
+                    if (typeof monthlyBillsStore !== "undefined") {
+                        localStorage.setItem("like_billing_monthly_bills", JSON.stringify(monthlyBillsStore));
+                    }
+                } catch (_) {}
+                if (typeof refreshActiveTabOnly === "function") {
+                    refreshActiveTabOnly();
+                }
+                if (typeof scheduleLucideIcons === "function") {
+                    scheduleLucideIcons();
+                }
+            } catch (_) {}
+        }
+        // ==================== ANIMASI IKON WIFI ALERT STATUS MERAH ====================
+        function animateRedamanWifiIcon() {
+            try {
+                const card = document.getElementById("dash-widget-redaman-card");
+                if (!card) return;
+                const iconTargets = card.querySelectorAll('[data-lucide*="wifi"], svg[class*="wifi"], .w-11.h-11, .w-10.h-10');
+                iconTargets.forEach(el => {
+                    if (el.closest("button")) return;
+                    el.classList.add("redaman-wifi-animated");
+                });
+            } catch (_) {}
+        }
+function refreshRedamanViewsNow() {
+            animateRedamanWifiIcon();
+            forceRenderDataPelangganNow();
+            try {
+                if (typeof updateAllSidebarBadges === "function") updateAllSidebarBadges();
+                if (typeof refreshActiveTabOnly === "function") refreshActiveTabOnly();
+                if (typeof renderDashboardRedamanAlertBox === "function") renderDashboardRedamanAlertBox();
+                if (typeof renderDataPelanggan === "function") renderDataPelanggan();
+                if (typeof renderBillsTable === "function") renderBillsTable();
+                if (typeof renderPSBTable === "function") renderPSBTable();
+                if (typeof scheduleLucideIcons === "function") scheduleLucideIcons();
+            } catch (_) {}
+        }
+
+        async function autoPullRedamanFromLocalBridge(forceRefresh = false) {
+            try {
+                const res = await fetch("http://127.0.0.1:8787/olt-redaman.json", { cache: "no-store" });
+                if (!res.ok) return;
+                const payload = await res.json();
+                const list = Array.isArray(payload?.data) ? payload.data : [];
+                if (list.length === 0) return;
+
+                const hash = JSON.stringify(list);
+                if (!forceRefresh && hash === lastAppliedOltPayloadHash) return;
+                lastAppliedOltPayloadHash = hash;
+
+                const redamanMap = new Map();
+                list.forEach(item => {
+                    const pppoe = String(item.pppoe || "").trim().toLowerCase();
+                    const dbm = typeof normalizeRedamanValue === "function"
+                        ? normalizeRedamanValue(item.redaman)
+                        : String(item.redaman || "").replace(/dbm/gi, "").trim();
+                    if (pppoe && dbm) redamanMap.set(pppoe, dbm);
+                });
+                if (redamanMap.size === 0) return;
+                syncRedamanToMasterCustomersSafe(redamanMap);
+                forceSyncRedamanToMasterAndView(redamanMap);
+
+                let updatedCount = 0;
+                redamanMap.forEach((dbm, pppoe) => {
+                    let changed = false;
+
+                    if (Array.isArray(masterCustomers)) {
+                        masterCustomers.forEach(mc => {
+                            const mcPppoe = String(mc.pppoe || "").trim().toLowerCase();
+                            if (mcPppoe && mcPppoe === pppoe && String(mc.redaman || "") !== dbm) {
+                                mc.redaman = dbm;
+                                changed = true;
+                            }
+                        });
+                    }
+
+                    if (monthlyBillsStore && typeof monthlyBillsStore === "object") {
+                        Object.keys(monthlyBillsStore).forEach(perKey => {
+                            const arr = monthlyBillsStore[perKey];
+                            if (Array.isArray(arr)) {
+                                arr.forEach(b => {
+                                    const bPppoe = String(b.pppoe || "").trim().toLowerCase();
+                                    if (bPppoe && bPppoe === pppoe && String(b.redaman || "") !== dbm) {
+                                        b.redaman = dbm;
+                                        changed = true;
+                                    }
+                                });
+                            }
+                        });
+                    }
+
+                    if (Array.isArray(allPSB)) {
+                        allPSB.forEach(p => {
+                            const pPppoe = String(p.pppoe || "").trim().toLowerCase();
+                            if (pPppoe && pPppoe === pppoe && String(p.redaman || "") !== dbm) {
+                                p.redaman = dbm;
+                                changed = true;
+                            }
+                        });
+                    }
+
+                    if (changed) updatedCount++;
+                });
+
+                if (typeof saveAllToLocalStorage === "function") saveAllToLocalStorage();
+                refreshRedamanViewsNow();
+                if (forceRefresh && updatedCount > 0 && typeof showToast === "function") {
+                    showToast(`Redaman OLT terupdate otomatis (${updatedCount} pelanggan)`, "success");
+                }
+            } catch (_) {}
+        }
+        // ==================== AUTO-START BRIDGE LOKAL SAAT APLIKASI DIBUKA ====================
+        
+        // ==================== LOOP AUTO-PULL & FOKUS TAB KE BRIDGE 8787 ====================
+        let __oltAutoPullTimerStarted = false;
+        function startOltRedamanAutoPullLoop() {
+            if (__oltAutoPullTimerStarted) return;
+            __oltAutoPullTimerStarted = true;
+            const runPull = () => {
+                if (typeof autoPullRedamanFromLocalBridge === "function") {
+                    autoPullRedamanFromLocalBridge(false);
+                }
+            };
+            setTimeout(runPull, 1200);
+            setInterval(runPull, 5000);
+            document.addEventListener("visibilitychange", () => {
+                if (!document.hidden && typeof autoPullRedamanFromLocalBridge === "function") {
+                    autoPullRedamanFromLocalBridge(true);
+                }
+            });
+            window.addEventListener("focus", () => {
+                if (typeof autoPullRedamanFromLocalBridge === "function") {
+                    autoPullRedamanFromLocalBridge(true);
+                }
+            });
+        }
+        startOltRedamanAutoPullLoop();
+        async function ensureOltBridgeRunningInBackground() {
+            try {
+                const ping = await fetch("http://127.0.0.1:8787/olt-redaman.json", { cache: "no-store" });
+                if (ping.ok) return;
+            } catch (_) {}
+
+            // Jika belum menyala dan dibuka dari file lokal Windows, panggil launcher VBS via ActiveX (khusus IE/HTA jika diizinkan)
+            try {
+                if (window.ActiveXObject) {
+                    const shell = new ActiveXObject("WScript.Shell");
+                    shell.Run('wscript.exe //B //Nologo "C:\\Users\\LIKE\\Projects\\like-billing\\start-olt-bridge-silent.vbs"', 0, false);
+                }
+            } catch (_) {}
+        }
+        // ==================== ALERT KHUSUS REDAMAN -27 S/D -35 dBm ====================
+        let showDashboardRedamanKritikList = false;
+        function toggleDashboardRedamanKritikList() {
+            showDashboardRedamanKritikList = !showDashboardRedamanKritikList;
+            renderDashboardRedamanKritikBox();
+        }
+
+        function getKritikTeknisiRedamanCustomers() {
+            const map = new Map();
+            const collectFromArr = (arr) => {
+                if (!Array.isArray(arr)) return;
+                arr.forEach(item => {
+                    const norm = typeof normalizeRedamanValue === "function"
+                        ? normalizeRedamanValue(item?.redaman)
+                        : String(item?.redaman || "").replace(/dbm/gi, "").trim();
+                    const num = parseFloat(norm);
+                    if (!isNaN(num) && num <= -27 && num >= -35) {
+                        const key = String(item.id || item.pppoe || item.nama || "").trim().toUpperCase();
+                        if (key && !map.has(key)) {
+                            map.set(key, {
+                                id: item.id || "-",
+                                nama: item.nama || "-",
+                                alamat: item.alamat || "-",
+                                pppoe: item.pppoe || "-",
+                                petugas: item.petugas || "-",
+                                hp: item.hp || "-",
+                                redaman: norm
+                            });
+                        }
+                    }
+                });
+            };
+
+            if (typeof ensureActiveBillingList === "function") collectFromArr(ensureActiveBillingList());
+            if (typeof masterCustomers !== "undefined") collectFromArr(masterCustomers);
+            return Array.from(map.values());
+        }
+
+                // ==================== KONTROL MUNCULKAN / SEMBUNYIKAN DAFTAR ALERT REDAMAN ====================
+        function syncRedamanAlertToggleLabels() {
+            try {
+                const kritikList = document.getElementById("dash-redaman-kritik-list");
+                if (kritikList) {
+                    const isHidden = kritikList.classList.contains("hidden") || !showDashboardRedamanKritikList;
+                    kritikList.classList.toggle("hidden", isHidden);
+                    const btnKritik = document.querySelector('button[onclick*="toggleDashboardRedamanKritikList"]');
+                    if (btnKritik) btnKritik.textContent = isHidden ? "Munculkan" : "Sembunyikan";
+                }
+
+                const redamanList = document.getElementById("dash-redaman-list") || document.getElementById("dash-widget-redaman-list");
+                if (redamanList) {
+                    const isRedHidden = redamanList.classList.contains("hidden");
+                    const btnRed = Array.from(document.querySelectorAll("button")).find(b => {
+                        const oc = b.getAttribute("onclick") || "";
+                        return oc.toLowerCase().includes("redaman") && oc.toLowerCase().includes("toggle");
+                    });
+                    if (btnRed) btnRed.textContent = isRedHidden ? "Munculkan" : "Sembunyikan";
+                }
+            } catch (_) {}
+        }
+function renderDashboardRedamanKritikBox() {
+            const card = document.getElementById("dash-widget-redaman-kritik-card");
+            const badge = document.getElementById("dash-redaman-kritik-badge");
+            const listBox = document.getElementById("dash-redaman-kritik-list");
+            if (!card || !badge || !listBox) return;
+
+            const kritikList = getKritikTeknisiRedamanCustomers();
+            badge.textContent = `${kritikList.length} Pelanggan Kritis`;
+
+            if (kritikList.length === 0) {
+                card.classList.add("hidden");
+                listBox.innerHTML = "";
+                return;
+            }
+
+            card.classList.remove("hidden");
+            if (!showDashboardRedamanKritikList) {
+                listBox.classList.add("hidden");
+                return;
+            }
+            listBox.classList.remove("hidden");
+            listBox.innerHTML = kritikList.map((item, idx) => `
+                <div class="p-4 rounded-xl border-2 border-amber-400/80 bg-red-950/85 flex flex-col justify-between gap-2">
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <span class="px-1.5 py-0.5 rounded bg-amber-400 text-slate-950 font-mono text-[10px] font-black">${escapeHTML(item.id)}</span>
+                            <span class="font-black text-white text-xs ml-1">${idx + 1}. ${escapeHTML(item.nama)}</span>
+                        </div>
+                        <span class="px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 font-mono text-[10px] font-black shrink-0">${escapeHTML(item.redaman)} dBm</span>
+                    </div>
+                    <div class="text-[10px] text-amber-100 space-y-0.5">
+                        <div>Alamat: <b>${escapeHTML(item.alamat)}</b> &bull; PPPoE: <b class="font-mono">${escapeHTML(item.pppoe)}</b></div>
+                        <div>Petugas: <b class="uppercase">${escapeHTML(item.petugas)}</b> &bull; HP: <b class="font-mono">${escapeHTML(item.hp)}</b></div>
+                        <div class="text-amber-300 font-extrabold pt-0.5">Status: Segera diperbaiki teknisi (-27 s/d -35 dBm)</div>
+                    </div>
+                </div>
+            `).join("");
+                    syncRedamanAlertToggleLabels();
+        }
         function renderPaginationBar(containerId, currentPage, pageSize, totalItems, onPageFnName, onSizeFnName) {
             const el = document.getElementById(containerId);
             if (!el) return;
@@ -4149,6 +4884,53 @@
 
         // ==================== 2. MASTER DATA PELANGGAN ====================
         function renderMasterCustomerTable() {
+            // Sinkronisasi permanen redaman dari monthly_bills ke masterCustomers & localStorage
+            try {
+                const _toValidDbm = (v) => {
+                    if (v === undefined || v === null || v === "") return "";
+                    const n = parseFloat(String(v).replace(/dbm/gi, "").trim());
+                    return (!isNaN(n) && n <= -3 && n >= -45) ? String(n) : "";
+                };
+                const _rawBills = localStorage.getItem("like_billing_monthly_bills");
+                if (_rawBills) {
+                    const _billsObj = JSON.parse(_rawBills);
+                    const _byId = new Map();
+                    const _byPppoe = new Map();
+                    Object.keys(_billsObj || {}).sort().forEach(per => {
+                        const arr = _billsObj[per];
+                        if (!Array.isArray(arr)) return;
+                        arr.forEach(b => {
+                            const d = _toValidDbm(b?.redaman);
+                            if (!d) return;
+                            if (b?.id) _byId.set(String(b.id).trim().toUpperCase(), d);
+                            if (b?.pppoe) _byPppoe.set(String(b.pppoe).trim().toLowerCase(), d);
+                        });
+                    });
+                    if (window.__latestOltRedamanMap && typeof window.__latestOltRedamanMap.forEach === "function") {
+                        window.__latestOltRedamanMap.forEach((val, key) => {
+                            const d = _toValidDbm(val);
+                            const p = String(key || "").trim().toLowerCase();
+                            if (p && d) _byPppoe.set(p, d);
+                        });
+                    }
+                    let _mcChanged = false;
+                    if (typeof masterCustomers !== "undefined" && Array.isArray(masterCustomers)) {
+                        masterCustomers.forEach(c => {
+                            if (!c || typeof c !== "object") return;
+                            const d = _byId.get(String(c.id || "").trim().toUpperCase())
+                                   || _byPppoe.get(String(c.pppoe || "").trim().toLowerCase())
+                                   || "";
+                            if (d && String(c.redaman || "") !== d) {
+                                c.redaman = d;
+                                _mcChanged = true;
+                            }
+                        });
+                        if (_mcChanged) {
+                            localStorage.setItem("like_billing_master_customers", JSON.stringify(masterCustomers));
+                        }
+                    }
+                }
+            } catch (_) {}
             const q = (document.getElementById("mc-search")?.value || "").toLowerCase();
             const rawPtg = document.getElementById("mc-filter-petugas")?.value || "ALL";
             const fPtg = rawPtg.toLowerCase();
@@ -4189,7 +4971,7 @@
                     </td>
                     <td class="px-4 py-3 font-bold text-slate-700">${escapeHTML(c.alamat)}</td>
                     <td class="px-4 py-3 font-mono text-slate-600">${escapeHTML(c.hp || "-")}</td>
-                    <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 font-mono text-[11px] font-semibold">${escapeHTML(c.pppoe || "-")}</span></td>
+                    <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 font-mono text-[11px] font-semibold">${escapeHTML(c.pppoe || "-")}</span></td><td class="px-4 py-3 text-center">${renderRedamanBadgeHTML(c.redaman)}</td>
                     <td class="px-4 py-3 text-right font-extrabold text-slate-900">Rp ${formatRibuan(c.paket)}</td>
                     <td class="px-4 py-3 text-center"><span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 font-extrabold text-[10px] uppercase">${escapeHTML(c.petugas || "-")}</span></td>
                     <td class="px-4 py-3 text-center">
@@ -4214,7 +4996,7 @@
                 document.getElementById("mc-nama").value = c.nama;
                 setSelectValueSafely("mc-alamat", c.alamat);
                 document.getElementById("mc-hp").value = c.hp || "";
-                document.getElementById("mc-pppoe").value = c.pppoe || "";
+                document.getElementById("mc-pppoe").value = c.pppoe || ""; if (document.getElementById("mc-redaman")) document.getElementById("mc-redaman").value = c.redaman || ""; if (document.getElementById("mc-redaman")) document.getElementById("mc-redaman").value = c.redaman || "";
                 setSelectValueSafely("mc-paket", formatRibuan(c.paket), `Paket Khusus — Rp ${formatRibuan(c.paket)}`);
                 setSelectValueSafely("mc-petugas", (c.petugas || "").toLowerCase(), (c.petugas || "").toUpperCase());
             } else {
@@ -4244,7 +5026,7 @@
                 hp: document.getElementById("mc-hp").value.trim(),
                 pppoe: document.getElementById("mc-pppoe").value.trim(),
                 paket: parseNumber(document.getElementById("mc-paket").value),
-                petugas: document.getElementById("mc-petugas").value.toLowerCase()
+                petugas: document.getElementById("mc-petugas").value.toLowerCase(), redaman: normalizeRedamanValue(document.getElementById("mc-redaman")?.value), redaman: normalizeRedamanValue(document.getElementById("mc-redaman")?.value)
             };
             if (idx >= 0) {
                 masterCustomers[idx] = obj;
@@ -4259,7 +5041,7 @@
                     match.hp = obj.hp;
                     match.pppoe = obj.pppoe;
                     match.paket = obj.paket;
-                    match.petugas = obj.petugas;
+                    match.petugas = obj.petugas; match.redaman = obj.redaman; match.redaman = obj.redaman;
                     match.total = Math.max(0, obj.paket - parseNumber(match.diskon) + parseNumber(match.telat));
                     monthlyBillsStore[key] = activeList;
                 }
@@ -4369,6 +5151,7 @@
                         total: parseNumber(mc.paket),
                         status: "BELUM LUNAS",
                         pppoe: mc.pppoe || "",
+                        redaman: mc.redaman || "",
                         ket: `Tagihan ${label}`,
                         petugas: mc.petugas || "arep"
                     }));
@@ -4514,6 +5297,7 @@
         function toggleDashboardDueDoubleNames() {
             showDashboardDueDoubleNames = !showDashboardDueDoubleNames;
             renderDashboardDueDoubleNamesBox();
+            renderDashboardRedamanAlertBox();
         }
 
         function renderCustomerTable() {
@@ -4578,7 +5362,7 @@
                         <td class="px-4 py-3">
                             <span class="px-2 py-0.5 rounded bg-blue-50 text-blue-700 font-mono text-[11px] font-semibold">${escapeHTML(c.pppoe || "-")}</span>
                             <div class="text-[11px] text-slate-500 mt-0.5">Petugas: <b class="uppercase text-slate-700">${escapeHTML(c.petugas || "-")}</b></div>
-                        </td>
+                        </td><td class="px-4 py-3 text-center">${renderRedamanBadgeHTML(c.redaman)}</td>
                         <td class="px-4 py-3 text-right">
                             <div class="font-black text-slate-900">Rp ${formatRibuan(c.total)}</div>
                             <div class="text-[10px] text-slate-500">Paket: ${formatRibuan(c.paket)}${parseNumber(c.diskon) > 0 ? ` • Diskon: -${formatRibuan(c.diskon)}` : ""}</div>
@@ -4659,7 +5443,7 @@
             document.getElementById("inp-hp").value = customer.hp || "";
             setSelectValueSafely("inp-paket", formatRibuan(customer.paket || 0), `Paket Khusus — Rp ${formatRibuan(customer.paket || 0)}`);
             setSelectValueSafely("inp-petugas", (customer.petugas || "").toLowerCase(), (customer.petugas || "").toUpperCase());
-            document.getElementById("inp-pppoe").value = customer.pppoe || "";
+            document.getElementById("inp-pppoe").value = customer.pppoe || ""; if (document.getElementById("inp-redaman")) document.getElementById("inp-redaman").value = customer.redaman || ""; if (document.getElementById("inp-redaman")) document.getElementById("inp-redaman").value = customer.redaman || "";
 
             // Nilai khusus tagihan diinisialisasi; master data saat ini hanya menyimpan profil pelanggan.
             document.getElementById("inp-diskon").value = formatRibuan(customer.diskon || customer.diskonReferal || 0);
@@ -4689,7 +5473,7 @@
                 document.getElementById("inp-total").value = formatRibuan(c.total || 0);
                 document.getElementById("inp-status").value = c.status || "BELUM LUNAS";
                 setSelectValueSafely("inp-petugas", (c.petugas || "arep").toLowerCase(), (c.petugas || "AREP").toUpperCase());
-                document.getElementById("inp-pppoe").value = c.pppoe || "";
+                document.getElementById("inp-pppoe").value = c.pppoe || ""; if (document.getElementById("inp-redaman")) document.getElementById("inp-redaman").value = c.redaman || ""; if (document.getElementById("inp-redaman")) document.getElementById("inp-redaman").value = c.redaman || "";
                 document.getElementById("inp-ket").value = c.ket || "";
             } else {
                 document.getElementById("customer-form").reset();
@@ -4743,7 +5527,7 @@
                 total: Math.max(0, paket - diskon + telat),
                 status: document.getElementById("inp-status").value,
                 petugas: document.getElementById("inp-petugas").value.toLowerCase(),
-                pppoe: document.getElementById("inp-pppoe").value.trim(),
+                pppoe: document.getElementById("inp-pppoe").value.trim(), redaman: normalizeRedamanValue(document.getElementById("inp-redaman")?.value), redaman: normalizeRedamanValue(document.getElementById("inp-redaman")?.value),
                 ket: document.getElementById("inp-ket").value.trim()
             };
 
@@ -4755,6 +5539,7 @@
                 recordUserActivity("TAMBAH", "Tagihan Pelanggan", `${obj.id} - ${obj.nama}`, `Tambah tagihan ${obj.nama} (${getActiveBillingPeriodLabel()} - Rp ${formatRibuan(obj.total)} - ${obj.status})`);
             }
             monthlyBillsStore[key] = list;
+            syncCustomerRedamanAcrossMenus(obj.id, obj.nama, obj.pppoe, obj.redaman);
             closeCustomerModal();
             updateAllSidebarBadges();
             refreshActiveTabOnly();
@@ -4983,7 +5768,16 @@
                         .col-total { text-align: center; font-weight: 700; width: 62px; white-space: nowrap; }
                         .col-hp { text-align: center; width: 125px; white-space: nowrap; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>PETUGAS / KOLEKTOR: ${escapeHTML(kolektorNames)}</div>
@@ -5081,7 +5875,7 @@
                     <td class="px-3.5 py-3">
                         <span class="px-2 py-0.5 rounded bg-blue-50 text-blue-700 font-mono text-[10px]">${escapeHTML(p.pppoe || "-")}</span>
                         <div class="font-bold text-slate-700 mt-0.5">${escapeHTML(p.lokasi)}</div>
-                    </td>
+                    </td><td class="px-3.5 py-3 text-center">${renderRedamanBadgeHTML(p.redaman)}</td>
                     <td class="px-3.5 py-3">
                         <div class="font-bold text-slate-800">${escapeHTML(p.tanggal)}</div>
                         <div class="text-[11px] text-emerald-700 font-semibold">${escapeHTML(p.mulai || "-")}</div>
@@ -5150,7 +5944,7 @@
                 setSelectValueSafely("psb-mulai", p.mulai || "Bulan desember 2026", p.mulai || "Bulan Desember 2026");
                 setSelectValueSafely("psb-paket", formatRibuan(p.paket), `Paket Khusus — Rp ${formatRibuan(p.paket)}`);
                 setSelectValueSafely("psb-petugas", (p.petugas || "").toLowerCase(), (p.petugas || "").toUpperCase());
-                document.getElementById("psb-bonus").value = p.bonus || "";
+                document.getElementById("psb-bonus").value = p.bonus || ""; if (document.getElementById("psb-redaman")) document.getElementById("psb-redaman").value = p.redaman || ""; if (document.getElementById("psb-redaman")) document.getElementById("psb-redaman").value = p.redaman || "";
                 document.getElementById("psb-ket").value = p.ket || "";
             } else {
                 document.getElementById("psb-form").reset();
@@ -5191,7 +5985,7 @@
                 paket: parseNumber(document.getElementById("psb-paket").value),
                 petugas: document.getElementById("psb-petugas").value.toLowerCase(),
                 bonus: document.getElementById("psb-bonus").value.trim().toUpperCase(),
-                teknisi: selectedTek,
+                teknisi: selectedTek, redaman: normalizeRedamanValue(document.getElementById("psb-redaman")?.value), redaman: normalizeRedamanValue(document.getElementById("psb-redaman")?.value),
                 ket: document.getElementById("psb-ket").value.trim()
             };
 
@@ -5211,7 +6005,8 @@
                         hp: obj.hp,
                         pppoe: obj.pppoe,
                         paket: obj.paket,
-                        petugas: obj.petugas
+                        petugas: obj.petugas,
+                        redaman: obj.redaman || ""
                     });
                     const activeKey = getActiveBillingPeriodKey();
                     const activeList = ensureActiveBillingList();
@@ -5226,6 +6021,7 @@
                         total: obj.paket,
                         status: "BARU",
                         pppoe: obj.pppoe,
+                        redaman: obj.redaman || "",
                         ket: obj.ket || obj.mulai,
                         petugas: obj.petugas
                     });
@@ -5233,6 +6029,7 @@
                 }
             }
 
+            syncCustomerRedamanAcrossMenus("", obj.nama, obj.pppoe, obj.redaman);
             closePSBModal();
             updateAllSidebarBadges();
             refreshActiveTabOnly();
@@ -6255,7 +7052,16 @@
                         th, td { border: 1px solid #000; padding: 6px 8px; }
                         th { background: #f1f5f9; font-weight: 800; text-align: center; white-space: nowrap; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -6901,7 +7707,16 @@
                         th, td { border: 1px solid #000; padding: 6px 8px; }
                         th { background: #f1f5f9; font-weight: 800; text-align: center; white-space: nowrap; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -7637,7 +8452,16 @@
                         th, td { border: 1px solid #000; padding: 6px 8px; }
                         th { background: #f1f5f9; font-weight: 800; text-align: center; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -7790,7 +8614,16 @@
                         th, td { border: 1px solid #000; padding: 6px 8px; }
                         th { background: #f1f5f9; font-weight: 800; text-align: center; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -8575,7 +9408,16 @@
                         th { background: #f1f5f9; font-weight: 800; text-align: center; white-space: nowrap; }
                         tfoot td { background: #e2e8f0; font-weight: 900; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -8955,7 +9797,16 @@
                         th { background: #f1f5f9; font-weight: 800; text-align: center; }
                         tfoot td { font-weight: 900; background: #f8fafc; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -9728,7 +10579,16 @@
                         th, td { border: 1px solid #000; padding: 4px 6px; }
                         th { background: #f1f5f9; font-weight: 800; text-align: center; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -10263,7 +11123,16 @@
                         th, td { border: 1px solid #000; padding: 5px 7px; }
                         th { background: #f1f5f9; font-weight: 800; text-align: center; white-space: nowrap; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -10336,7 +11205,16 @@
                         th, td { border: 1px solid #000; padding: 6px 8px; }
                         th { background: #f1f5f9; font-weight: 800; text-align: center; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -10408,7 +11286,16 @@
                         th, td { border: 1px solid #000; padding: 6px 8px; }
                         th { background: #f1f5f9; font-weight: 800; text-align: center; white-space: nowrap; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -10501,7 +11388,16 @@
                         th, td { border: 1px solid #000; padding: 6px 8px; }
                         th { background: #f8fafc; font-weight: 800; text-align: center; white-space: nowrap; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -10552,21 +11448,48 @@
             const m = document.getElementById("ag-month")?.value || getCurrentPeriodMonth();
             const y = document.getElementById("ag-year")?.value || getCurrentPeriodYear();
             const rows = allAgenda.filter(a => matchesMonthYearFilter(a.tanggal, m, y));
-            const html = `<html><head><style>body{font-family:Arial;font-size:11px;margin:20px}table{width:100%;border-collapse:collapse}th,td{border:1px solid #000;padding:6px}</style></head><body><h3>LAPORAN AGENDA TEKNISI — ${MONTH_NAMES_ID[m] || m} ${y}</h3><table><thead><tr><th>No</th><th>Tanggal</th><th>Kegiatan</th><th>Alamat</th><th>Keterangan</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${i + 1}</td><td>${escapeHTML(r.tanggal)}</td><td>${escapeHTML(r.kegiatan)}</td><td>${escapeHTML(r.alamat)}</td><td>${escapeHTML(r.ket)}</td></tr>`).join("")}</tbody></table></body></html>`;
+            const html = `<html><head><style>body{font-family:Arial;font-size:11px;margin:20px}table{width:100%;border-collapse:collapse}th,td{border:1px solid #000;padding:6px}</style><style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head><body><h3>LAPORAN AGENDA TEKNISI — ${MONTH_NAMES_ID[m] || m} ${y}</h3><table><thead><tr><th>No</th><th>Tanggal</th><th>Kegiatan</th><th>Alamat</th><th>Keterangan</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${i + 1}</td><td>${escapeHTML(r.tanggal)}</td><td>${escapeHTML(r.kegiatan)}</td><td>${escapeHTML(r.alamat)}</td><td>${escapeHTML(r.ket)}</td></tr>`).join("")}</tbody></table></body></html>`;
             openPrintPreviewModal(html, `Laporan_Agenda_${m}_${y}`);
         }
 
         function printAlatReport() {
             const key = getActiveAlatPeriodKey();
             const rows = ensureActiveAlatList();
-            const html = `<html><head><style>body{font-family:Arial;font-size:11px;margin:20px}table{width:100%;border-collapse:collapse}th,td{border:1px solid #000;padding:6px}</style></head><body><h3>LAPORAN STOK & ORDER ALAT JARINGAN — PERIODE ${key}</h3><table><thead><tr><th>No</th><th>Nama Alat</th><th>Stok Saat Ini</th><th>Jumlah Order</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${i + 1}</td><td>${escapeHTML(r.nama)}</td><td style="text-align:center">${r.stok}</td><td style="text-align:center">${r.order}</td></tr>`).join("")}</tbody></table></body></html>`;
+            const html = `<html><head><style>body{font-family:Arial;font-size:11px;margin:20px}table{width:100%;border-collapse:collapse}th,td{border:1px solid #000;padding:6px}</style><style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head><body><h3>LAPORAN STOK & ORDER ALAT JARINGAN — PERIODE ${key}</h3><table><thead><tr><th>No</th><th>Nama Alat</th><th>Stok Saat Ini</th><th>Jumlah Order</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${i + 1}</td><td>${escapeHTML(r.nama)}</td><td style="text-align:center">${r.stok}</td><td style="text-align:center">${r.order}</td></tr>`).join("")}</tbody></table></body></html>`;
             openPrintPreviewModal(html, `Laporan_Alat_${key}`);
         }
 
         function printPetugasReport() {
             const m = document.getElementById("ptg-month")?.value || getCurrentPeriodMonth();
             const y = document.getElementById("ptg-year")?.value || getCurrentPeriodYear();
-            const html = `<html><head><style>body{font-family:Arial;font-size:11px;margin:20px}table{width:100%;border-collapse:collapse}th,td{border:1px solid #000;padding:6px}</style></head><body><h3>REKAP PETUGAS / KOLEKTOR — ${MONTH_NAMES_ID[m]} ${y}</h3><table>${document.querySelector("#view-petugas table").innerHTML}</table></body></html>`;
+            const html = `<html><head><style>body{font-family:Arial;font-size:11px;margin:20px}table{width:100%;border-collapse:collapse}th,td{border:1px solid #000;padding:6px}</style><style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head><body><h3>REKAP PETUGAS / KOLEKTOR — ${MONTH_NAMES_ID[m]} ${y}</h3><table>${document.querySelector("#view-petugas table").innerHTML}</table></body></html>`;
             openPrintPreviewModal(html, `Rekap_Petugas_${m}_${y}`);
         }
 
@@ -10687,7 +11610,16 @@
                         th { background: #f1f5f9; font-weight: 800; text-align: center; white-space: nowrap; }
                         tfoot td { background: #e2e8f0; font-weight: 900; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -10811,7 +11743,16 @@
                         th { background: #e2e8f0; font-weight: 800; text-align: center; }
                         tfoot td { background: #f1f5f9; font-weight: 900; }
                     </style>
-                </head>
+                <style id="redaman-wifi-anim-style">
+@keyframes wifiAlertBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.06); }
+}
+.redaman-wifi-animated {
+    animation: wifiAlertBounce 1.1s infinite ease-in-out !important;
+}
+</style>
+</head>
                 <body>
                     <div class="header">
                         <div>
@@ -11000,8 +11941,8 @@
                 return [header, ...rows].join("\n");
             }
             if (fileName === "database_data_pelanggan.csv") {
-                const header = "ID_Pelanggan,NAMA,ALAMAT,NO_HP,USERNAME_PPPoE,PAKET_BULANAN,PETUGAS";
-                const rows = masterCustomers.map(c => [c.id, c.nama, c.alamat, c.hp, c.pppoe, c.paket, c.petugas].map(csvEscape).join(","));
+                const header = "ID_Pelanggan,NAMA,ALAMAT,NO_HP,USERNAME_PPPoE,PAKET_BULANAN,PETUGAS,REDAMAN_DBM";
+                const rows = masterCustomers.map(c => [c.id, c.nama, c.alamat, c.hp, c.pppoe, c.paket, c.petugas, c.redaman || ""].map(csvEscape).join(","));
                 return [header, ...rows].join("\n");
             }
             if (fileName === "database_psb.csv") {
@@ -11273,7 +12214,7 @@
             if (fileName === "database_data_pelanggan.csv") {
                 const list = [];
                 rows.forEach(r => {
-                    const [id, nama, alamat, hp, pppoe, paket, petugas] = r;
+                    const [id, nama, alamat, hp, pppoe, paket, petugas, redaman] = r;
                     if (!nama) return;
                     list.push({
                         id: id || `PLG${String(list.length + 1).padStart(3, "0")}`,
@@ -11282,7 +12223,8 @@
                         hp: hp || "",
                         pppoe: pppoe || "",
                         paket: parseNumber(paket),
-                        petugas: (petugas || "arep").toLowerCase()
+                        petugas: (petugas || "arep").toLowerCase(),
+                        redaman: normalizeRedamanValue(redaman)
                     });
                 });
                 masterCustomers = list;
@@ -12229,6 +13171,8 @@
         };
 
         function switchTab(tabId, preserveFilters = false) {
+            setTimeout(animateRedamanWifiIcon, 180);
+            setTimeout(() => { try { if (typeof renderDashboardRedamanKritikBox === 'function') renderDashboardRedamanKritikBox(); } catch (_) {} }, 120);
             if (currentLoggedUser && currentLoggedUser.role === "Finance" && tabId !== "pengeluaran" && tabId !== "kewajiban") {
                 showToast("Akses ditolak: Role Finance hanya dapat membuka menu Catatan Pengeluaran & Kewajiban Rutin!", "error");
                 return;
@@ -12729,6 +13673,7 @@
                 }
             }
             renderDashboardDueDoubleNamesBox();
+            renderDashboardRedamanAlertBox();
 
             // Render Pengingat Catatan Janji Bayar di Dashboard Analitik (Sesuai Bulan & Tahun Kalender PC)
             const janjiPeriodBadgeEl = document.getElementById("dash-janji-period-badge");
@@ -13101,6 +14046,8 @@
             setTimeout(() => {
                 autoDetectGitHubRepoAndSync(false);
             }, 600);
+            setTimeout(() => { autoPullRedamanFromLocalBridge(false); }, 1800);
+            setInterval(() => { autoPullRedamanFromLocalBridge(false); }, 30000);
 
             setInterval(() => {
                 const activeEl = document.activeElement;
@@ -13347,6 +14294,164 @@
             );
         }
 
-</script>
+        // ==================== TABEL RAPI & CETAK PRIORITAS TEKNISI / PERINGATAN REDAMAN ====================
+        const __likeRedamanViewMode = { priority: "table", warning: "table" };
+
+        function __extractCustomerRedamanRows(modeKey) {
+            const mc = Array.isArray(window.masterCustomers)
+                ? window.masterCustomers
+                : JSON.parse(localStorage.getItem("like_billing_master_customers") || "[]");
+
+            return mc
+                .map((c) => {
+                    const raw = String(c?.redaman ?? "").replace(/dbm/gi, "").trim();
+                    const num = parseFloat(raw);
+                    return {
+                        id: String(c?.id || "").trim(),
+                        nama: String(c?.nama || "").trim(),
+                        alamat: String(c?.alamat || c?.lokasi || c?.area || "").trim(),
+                        pppoe: String(c?.pppoe || "").trim(),
+                        petugas: String(c?.petugas || c?.kolektor || "").trim(),
+                        hpPetugas: String(c?.hpPetugas || c?.noHpPetugas || "").trim(),
+                        dbmNum: Number.isNaN(num) ? null : num,
+                        dbmText: raw
+                    };
+                })
+                .filter((item) => {
+                    if (item.dbmNum === null) return false;
+                    if (modeKey === "priority") {
+                        return item.dbmNum <= -27 && item.dbmNum >= -35;
+                    }
+                    return item.dbmNum < -27;
+                })
+                .sort((a, b) => a.dbmNum - b.dbmNum);
+        }
+
+        function __buildRedamanTableHtml(titleText, rows) {
+            if (!rows.length) {
+                return `<div class="like-redaman-table-wrap" style="padding:14px;">Tidak ada data pelanggan pada kategori <b>${titleText}</b>.</div>`;
+            }
+            const trs = rows.map((r, idx) => `
+                <tr>
+                    <td>${idx + 1}</td>
+                    <td>${r.id || "-"}</td>
+                    <td><b>${r.nama || "-"}</b></td>
+                    <td>${r.alamat || "-"}</td>
+                    <td>${r.pppoe || "-"}</td>
+                    <td>${r.petugas || "-"}${r.hpPetugas ? ` (${r.hpPetugas})` : ""}</td>
+                    <td><b>${r.dbmText} dBm</b></td>
+                </tr>
+            `).join("");
+
+            return `
+                <div class="like-redaman-table-wrap">
+                    <table class="like-redaman-print-table">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>ID</th>
+                                <th>Nama Pelanggan</th>
+                                <th>Alamat / Lokasi</th>
+                                <th>PPPoE</th>
+                                <th>Petugas</th>
+                                <th>Redaman</th>
+                            </tr>
+                        </thead>
+                        <tbody>${trs}</tbody>
+                    </table>
+                </div>
+            `;
+        }
+
+        function printRedamanPrioritySection(modeKey = "priority") {
+            const isPriority = modeKey === "priority";
+            const titleText = isPriority
+                ? "PRIORITAS TEKNISI (-27 S/D -35 dBm)"
+                : "PERINGATAN REDAMAN TINGGI";
+            const rows = __extractCustomerRedamanRows(modeKey);
+
+            let zone = document.getElementById("__like_redaman_print_zone");
+            if (!zone) {
+                zone = document.createElement("div");
+                zone.id = "__like_redaman_print_zone";
+                document.body.appendChild(zone);
+            }
+
+            const nowStr = new Date().toLocaleString("id-ID");
+            zone.innerHTML = `
+                <h2 style="margin:0 0 4px 0;font-size:18px;">${titleText}</h2>
+                <div style="margin-bottom:10px;font-size:12px;">LIKE Billing PRO — Dicetak: ${nowStr} | Total: ${rows.length} pelanggan</div>
+                ${__buildRedamanTableHtml(titleText, rows)}
+            `;
+
+            document.body.classList.add("like-printing-redaman");
+            window.print();
+            setTimeout(() => {
+                document.body.classList.remove("like-printing-redaman");
+            }, 600);
+        }
+
+        function enhanceRedamanSectionsWithTableAndPrint() {
+            const allHeaders = Array.from(document.querySelectorAll("h1, h2, h3, h4, div, span, button"));
+            const targets = [
+                { key: "priority", label: "PRIORITAS TEKNISI", title: "PRIORITAS TEKNISI (-27 S/D -35 dBm)" },
+                { key: "warning", label: "PERINGATAN REDAMAN TINGGI", title: "PERINGATAN REDAMAN TINGGI" }
+            ];
+
+            targets.forEach((t) => {
+                const headingEl = allHeaders.find((el) => {
+                    const txt = (el.innerText || "").toUpperCase();
+                    return txt.includes(t.label) && txt.length < 180 && el.children.length <= 6;
+                });
+                if (!headingEl) return;
+
+                const container = headingEl.closest("section, .card, [class*='card'], [class*='panel'], [class*='box']") || headingEl.parentElement;
+                if (!container || container.querySelector(`[data-like-redaman-box="${t.key}"]`)) return;
+
+                const rows = __extractCustomerRedamanRows(t.key);
+                const box = document.createElement("div");
+                box.setAttribute("data-like-redaman-box", t.key);
+                box.style.marginTop = "10px";
+
+                const bar = document.createElement("div");
+                bar.style.display = "flex";
+                bar.style.flexWrap = "wrap";
+                bar.style.gap = "8px";
+                bar.style.alignItems = "center";
+
+                const btnToggle = document.createElement("button");
+                btnToggle.type = "button";
+                btnToggle.className = "like-redaman-action-btn";
+                btnToggle.textContent = "Mode Tabel / Kartu";
+
+                const btnPrint = document.createElement("button");
+                btnPrint.type = "button";
+                btnPrint.className = "like-redaman-action-btn";
+                btnPrint.textContent = "Cetak Daftar";
+                btnPrint.onclick = () => printRedamanPrioritySection(t.key);
+
+                const contentHolder = document.createElement("div");
+                contentHolder.innerHTML = __buildRedamanTableHtml(t.title, rows);
+
+                btnToggle.onclick = () => {
+                    __likeRedamanViewMode[t.key] = __likeRedamanViewMode[t.key] === "table" ? "cards" : "table";
+                    contentHolder.style.display = __likeRedamanViewMode[t.key] === "table" ? "block" : "none";
+                };
+
+                bar.appendChild(btnToggle);
+                bar.appendChild(btnPrint);
+                box.appendChild(bar);
+                box.appendChild(contentHolder);
+                container.appendChild(box);
+            });
+        }
+
+        setTimeout(enhanceRedamanSectionsWithTableAndPrint, 1200);
+        setInterval(enhanceRedamanSectionsWithTableAndPrint, 6000);
+    </script>
+
+
+<style id="__like_redaman_exact_st">#__lr_ex_print_area{display:none!important}#dash-widget-redaman-kritik-card button[onclick*="toggleDashboardRedamanKritikList"],#dash-widget-redaman-kritik-card button[onclick*="switchTab"],#dash-widget-redaman-card button[onclick*="toggleDashboardRedaman"],#dash-widget-redaman-card button[onclick*="switchTab"]{display:none!important}#dash-redaman-kritik-list,#dash-redaman-list{display:none!important}.lr-ex-wrap{margin-top:12px;padding:12px;border-radius:12px;background:rgba(2,6,23,.82);border:1px solid rgba(255,255,255,.16);overflow-x:auto}table.lr-ex-tbl{width:100%;border-collapse:collapse;font-size:12px;color:#f8fafc}table.lr-ex-tbl th,table.lr-ex-tbl td{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.12);text-align:left;vertical-align:middle}table.lr-ex-tbl th{background:rgba(255,255,255,.1);font-weight:800;white-space:nowrap}.lr-ex-btn{padding:7px 12px;border-radius:10px;font-size:12px;font-weight:800;cursor:pointer;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.16);color:#fff}@media print{body.lr-ex-printing *{visibility:hidden!important}body.lr-ex-printing #__lr_ex_print_area{display:block!important;position:fixed!important;left:0!important;top:0!important;width:100%!important;background:#fff!important;color:#0f172a!important;padding:16px!important;z-index:999999!important}body.lr-ex-printing #__lr_ex_print_area *{visibility:visible!important}body.lr-ex-printing table.lr-ex-tbl th,body.lr-ex-printing table.lr-ex-tbl td{color:#0f172a!important;border:1px solid #64748b!important;background:#fff!important}}</style><script id="__like_redaman_exact_sc">(()=>{if(window.__likeRedamanExactMounted)return;window.__likeRedamanExactMounted=true;const hid={kritik:true,merah:true};const hideBtns=()=>{["dash-widget-redaman-kritik-card","dash-widget-redaman-card"].forEach(id=>{const c=document.getElementById(id);if(!c)return;c.querySelectorAll("button").forEach(b=>{if(b.dataset.lrKeep==="1")return;const t=(b.textContent||"").trim().toLowerCase();if(t.indexOf("sembunyikan")>=0||t.indexOf("tampilkan")>=0||t.indexOf("buka agenda")>=0||t.indexOf("buka data pelanggan")>=0)b.style.setProperty("display","none","important");});});};const readC=()=>{try{if(typeof masterCustomers!=="undefined"&&Array.isArray(masterCustomers))return masterCustomers;if(Array.isArray(window.masterCustomers))return window.masterCustomers;return JSON.parse(localStorage.getItem("like_billing_master_customers")||"[]");}catch(_){return[];}};const rows=(m)=>readC().map(c=>{const raw=String((c&&c.redaman!=null)?c.redaman:"").replace(/dbm/gi,"").trim();const val=parseFloat(raw);return{id:String((c&&c.id)||"").trim(),nama:String((c&&c.nama)||"").trim(),alamat:String((c&&(c.alamat||c.lokasi||c.area))||"").trim(),pppoe:String((c&&c.pppoe)||"").trim(),petugas:String((c&&(c.petugas||c.kolektor))||"").trim(),hp:String((c&&(c.hp||c.noHp||c.telepon))||"").trim(),val:Number.isNaN(val)?null:val,raw};}).filter(r=>r.val!==null&&(m==="kritik"?(r.val<=-27&&r.val>=-35):(r.val<-27))).sort((a,b)=>a.val-b.val);const tbl=(title,rs)=>{const w=document.createElement("div");w.className="lr-ex-wrap";if(!rs.length){w.textContent="Tidak ada data pelanggan pada daftar "+title+".";return w;}const t=document.createElement("table");t.className="lr-tbl lr-ex-tbl";const thd=document.createElement("thead");const hr=document.createElement("tr");["No","ID","Nama Pelanggan","Alamat","PPPoE","Petugas","Redaman"].forEach(col=>{const th=document.createElement("th");th.textContent=col;hr.appendChild(th);});thd.appendChild(hr);t.appendChild(thd);const tb=document.createElement("tbody");rs.forEach((r,i)=>{const tr=document.createElement("tr");const pet=r.petugas?(r.hp?r.petugas+" / "+r.hp:r.petugas):"-";[String(i+1),r.id||"-",r.nama||"-",r.alamat||"-",r.pppoe||"-",pet,r.raw+" dBm"].forEach(val=>{const td=document.createElement("td");td.textContent=val;tr.appendChild(td);});tb.appendChild(tr);});t.appendChild(tb);w.appendChild(t);return w;};window.printRedamanExact=(m)=>{const title=m==="kritik"?"PRIORITAS TEKNISI (-27 S/D -35 dBm)":"PERINGATAN REDAMAN TINGGI";const rs=rows(m);let a=document.getElementById("__lr_ex_print_area");if(!a){a=document.createElement("div");a.id="__lr_ex_print_area";document.body.appendChild(a);}a.textContent="";const h2=document.createElement("h2");h2.style.cssText="margin:0 0 4px 0;font-size:18px";h2.textContent=title;const mt=document.createElement("div");mt.style.cssText="margin-bottom:10px;font-size:12px";mt.textContent="LIKE Billing PRO | Dicetak: "+new Date().toLocaleString("id-ID")+" | Total: "+rs.length+" pelanggan";a.appendChild(h2);a.appendChild(mt);a.appendChild(tbl(title,rs));document.body.classList.add("lr-ex-printing");window.print();setTimeout(()=>document.body.classList.remove("lr-ex-printing"),600);};const sync=()=>{hideBtns();[{id:"dash-widget-redaman-kritik-card",m:"kritik",ti:"PRIORITAS TEKNISI (-27 S/D -35 dBm)"},{id:"dash-widget-redaman-card",m:"merah",ti:"PERINGATAN REDAMAN TINGGI"}].forEach(cfg=>{const c=document.getElementById(cfg.id);if(!c)return;let p=c.querySelector("[data-lr-ex-panel=\""+cfg.m+"\"]");const rs=rows(cfg.m);if(!p){p=document.createElement("div");p.setAttribute("data-lr-ex-panel",cfg.m);p.style.cssText="padding:12px 20px 18px 20px;border-top:1px solid rgba(255,255,255,.15);background:rgba(2,6,23,.45)";const bar=document.createElement("div");bar.style.cssText="display:flex;flex-wrap:wrap;align-items:center;gap:8px";const bT=document.createElement("button");bT.type="button";bT.className="lr-ex-btn";bT.dataset.lrKeep="1";bT.textContent="Tampilkan Tabel";const bP=document.createElement("button");bP.type="button";bP.className="lr-ex-btn";bP.dataset.lrKeep="1";bP.textContent="Cetak Tabel "+(cfg.m==="kritik"?"Prioritas Teknisi":"Peringatan Redaman");bP.onclick=()=>window.printRedamanExact(cfg.m);const hd=document.createElement("div");hd.className="lr-ex-holder";hd.style.display="none";hd.appendChild(tbl(cfg.ti,rs));bT.onclick=()=>{hid[cfg.m]=!hid[cfg.m];hd.style.display=hid[cfg.m]?"none":"block";bT.textContent=hid[cfg.m]?"Tampilkan Tabel":"Sembunyikan Tabel";};bar.appendChild(bT);bar.appendChild(bP);p.appendChild(bar);p.appendChild(hd);c.appendChild(p);}else{const hd=p.querySelector(".lr-ex-holder");const bT=p.querySelector("button[data-lr-keep=\"1\"]");if(hd){hd.textContent="";hd.appendChild(tbl(cfg.ti,rs));hd.style.display=hid[cfg.m]?"none":"block";}if(bT)bT.textContent=hid[cfg.m]?"Tampilkan Tabel":"Sembunyikan Tabel";}});};setTimeout(sync,600);setInterval(sync,3000);})();</script>
+<script id="__like_github_olt_sync">(()=>{if(window.__likeGithubOltSyncMounted)return;window.__likeGithubOltSyncMounted=true;const applyOltPayload=(payload)=>{try{const arr=Array.isArray(payload)?payload:(Array.isArray(payload&&payload.data)?payload.data:[]);if(!arr.length)return;const map=new Map();arr.forEach(item=>{const k=String((item&&(item.pppoe||item.id||item.nama))||"").trim().toLowerCase();const r=String((item&&item.redaman)!=null?item.redaman:"").trim();if(k&&r)map.set(k,r);});if(!map.size)return;let list=[];try{if(typeof masterCustomers!=="undefined"&&Array.isArray(masterCustomers))list=masterCustomers;else if(Array.isArray(window.masterCustomers))list=window.masterCustomers;else list=JSON.parse(localStorage.getItem("like_billing_master_customers")||"[]");}catch(_){list=[];}if(!Array.isArray(list)||!list.length)return;let changed=false;list.forEach(c=>{const keys=[c&&c.pppoe,c&&c.id,c&&c.nama].map(x=>String(x||"").trim().toLowerCase()).filter(Boolean);for(const k of keys){if(map.has(k)){const val=map.get(k);if(String(c.redaman||"")!==val){c.redaman=val;changed=true;}break;}}});if(changed){try{localStorage.setItem("like_billing_master_customers",JSON.stringify(list));}catch(_){}if(typeof window.renderDashboard==="function")try{window.renderDashboard();}catch(_){}if(typeof window.renderAll==="function")try{window.renderAll();}catch(_){}}}catch(_){}};const pullFromGithubOlt=async()=>{try{const url="./olt-redaman.json?v="+Date.now();const res=await fetch(url,{cache:"no-store"});if(!res.ok)return;const data=await res.json();applyOltPayload(data);}catch(_){}};setTimeout(pullFromGithubOlt,700);setInterval(pullFromGithubOlt,30000);})();</script>
 </body>
 </html>

@@ -1,0 +1,3402 @@
+{
+    "updatedAt":  "2026-12-16 10:02:02",
+    "total":  566,
+    "data":  [
+                 {
+                     "pppoe":  "031@farikbaratgudang",
+                     "redaman":  "-17.7469",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "061@pakhernikselatan",
+                     "redaman":  "-23.4679",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "375@pakdanilkarangpaitonutara",
+                     "redaman":  "-18.76",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "321@fidasumbermalang",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "372@linaajungutaraptp",
+                     "redaman":  "-18.48",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "bridgeutarasawah",
+                     "redaman":  "-18.3863",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "275@badrusajung",
+                     "redaman":  "-25.3760",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "267@ahongajungtengah",
+                     "redaman":  "-23.9794",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "173@bukrevadawuhan",
+                     "redaman":  "-19.87",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "305@bukadisumberanget",
+                     "redaman":  "-23.37",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "418@buknoniajungtengah",
+                     "redaman":  "-22.9243",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "104@paksisehplalangan",
+                     "redaman":  "-14.6597",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "294@bukfarelajungtengah",
+                     "redaman":  "-22.5181",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "483@yusufstasiun",
+                     "redaman":  "-22.84",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "000@paktinggisukorejo",
+                     "redaman":  "-17.40",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "311@putrasumberanget",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "352@fadkarangpaitonutara",
+                     "redaman":  "-21.87",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "239@yayangilangajung",
+                     "redaman":  "-11.9997",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "497@nurstasiun",
+                     "redaman":  "-22.29",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "405@fifaajungtengah",
+                     "redaman":  "-25.8503",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "543@yatikkarangpaitonutara",
+                     "redaman":  "-11.99",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "291@franutara",
+                     "redaman":  "-9.44",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "515@buanggunajungtengah",
+                     "redaman":  "-23.77",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "322@fianajung5",
+                     "redaman":  "-10.20",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "553@novitasarisumberanget",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "243@pakwulanajungtimur",
+                     "redaman":  "-21.49",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "127@wafilajung5",
+                     "redaman":  "-11.59",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "048@riska",
+                     "redaman":  "-14.0450",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "356@pakwilkarangpaitonutara",
+                     "redaman":  "-23.98",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "062@hermanajungtengah",
+                     "redaman":  "-15.3910",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "341@pakmaiajungtengah",
+                     "redaman":  "-14.7366",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "181@rismaajung5",
+                     "redaman":  "-18.21",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "227@cakyonoajung",
+                     "redaman":  "-20.1773",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "297@pakmilasumberanget",
+                     "redaman":  "-15.29",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "195@andriyaniselatan",
+                     "redaman":  "-23.9794",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "391@pakhamdanajungtengah",
+                     "redaman":  "-17.28",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "006@amelajung",
+                     "redaman":  "-19.2812",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "551@putriajungselatan",
+                     "redaman":  "-23.8722",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "289@pakindiajungtengah",
+                     "redaman":  "-22.2915",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "540@warungpaknanikplalangan",
+                     "redaman":  "-26.3827",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "265@wahyuniselatan",
+                     "redaman":  "-21.4267",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "168@sukronajungtengah",
+                     "redaman":  "-23.2790",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "197@tohipakrtajungtengah",
+                     "redaman":  "-24.8149",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "328@kikikarangpaitonutara",
+                     "redaman":  "-10.93",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "357@danikstasiun",
+                     "redaman":  "-25.09",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "430@wafiqutaraptp",
+                     "redaman":  "-18.86",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "561@jihankarangpaiton",
+                     "redaman":  "-23.28",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "288@destaajungutara",
+                     "redaman":  "-14.7366",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "499@duwikstasiun",
+                     "redaman":  "-21.80",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "064@amelajungtengah",
+                     "redaman":  "-24.9485",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "447@buksofisukorejo",
+                     "redaman":  "-17.01",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "382@sukiajung",
+                     "redaman":  "-23.7675",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "301@elmitahuanajungtengah",
+                     "redaman":  "-21.8709",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "295@hasbiajung5",
+                     "redaman":  "-11.31",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "038@andreajungtengah",
+                     "redaman":  "-24.32",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "545@lilabukrehanajungtengah",
+                     "redaman":  "-23.1876",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "075@budiutara",
+                     "redaman":  "-19.8297",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "034@samhadiutara",
+                     "redaman":  "-25.0864",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "073@restubaratgudang",
+                     "redaman":  "-20.7572",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "192@bucicikkarangpaiton",
+                     "redaman":  "-20.46",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "209@ayusumberanget",
+                     "redaman":  "-23.77",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "016@saikoni",
+                     "redaman":  "-23.01",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "238@destamaharanikarangpaiton",
+                     "redaman":  "-24.69",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "285@afiksumberanget",
+                     "redaman":  "-25.85",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "230@noviplalangan",
+                     "redaman":  "-20.9691",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "014@bahrulajungtimur",
+                     "redaman":  "-16.56",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "004@holipajungtimur",
+                     "redaman":  "-18.57",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "312@hajiwares",
+                     "redaman":  "-23.28",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "283@febriptputara",
+                     "redaman":  "-21.25",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "023@rezadaryatik",
+                     "redaman":  "-8.8572",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "399@aressukorejo",
+                     "redaman":  "-21.74",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "019@lutfipakroni",
+                     "redaman":  "-16.7778",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "449@meliplalangan",
+                     "redaman":  "-16.1083",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "216@fandikdawuhan",
+                     "redaman":  "-17.72",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "280@rudipakrtsumbermalang",
+                     "redaman":  "-22.22",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "367@raisaajungtengah",
+                     "redaman":  "-22.6761",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "156@susipakdilaplalangan",
+                     "redaman":  "-16.9680",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "530@faisolitaajungtengah",
+                     "redaman":  "-24.5593",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "454@faridasukorejo",
+                     "redaman":  "-20.56",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "400@bukkulsumsumberanget",
+                     "redaman":  "-15.93",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "193@alexajungtimur",
+                     "redaman":  "-19.14",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "219@bukdimassumberanget",
+                     "redaman":  "-23.10",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "426@novalajungtengah",
+                     "redaman":  "-18.4466",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "170@imroncahaya",
+                     "redaman":  "-24.5593",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "488@edistasiun",
+                     "redaman":  "-25.09",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "043@redidawuhan",
+                     "redaman":  "-21.37",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "519@pakhabiplalangan",
+                     "redaman":  "-15.1286",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "314@alfinsumberanget",
+                     "redaman":  "-25.85",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "416@edihanipkarangpaitonutara",
+                     "redaman":  "-12.77",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "531@silviajungtengah",
+                     "redaman":  "-23.19",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "558@pakvitaajungtenga",
+                     "redaman":  "-20.0000",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "229@sugikplalangan",
+                     "redaman":  "-27.9588",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "157@voniajungselatan",
+                     "redaman":  "-23.1876",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "415@faiqdawuhan",
+                     "redaman":  "-18.12",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "378@paklitaajungtengah",
+                     "redaman":  "-15.20",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "092@adelajungselatan",
+                     "redaman":  "-22.5964",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "424@paknanikplalangan",
+                     "redaman":  "-24.3180",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "423@laniutarasawah",
+                     "redaman":  "-25.0864",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "512@dimassumbermalang",
+                     "redaman":  "-25.23",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "152@bukdewiplalangan",
+                     "redaman":  "-25.8503",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "412@ramautara",
+                     "redaman":  "-16.2893",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "232@holip",
+                     "redaman":  "-14.80",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "001@diralajungtimur",
+                     "redaman":  "-22.15",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "549@weniplalangan",
+                     "redaman":  "-18.3863",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "408@paknabilkarangpaiton",
+                     "redaman":  "-23.98",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "237@suwarnoutara",
+                     "redaman":  "-13.04",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "554@risalkarangpaiton",
+                     "redaman":  "-25.53",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "480@ansoristasiun",
+                     "redaman":  "-25.53",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "332@holipkarangpaitonutara",
+                     "redaman":  "-15.36",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "368@pakdidinajungutara",
+                     "redaman":  "-14.11",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "002@nitalekjokoajung",
+                     "redaman":  "-22.1467",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "532@bukdilandawuhan",
+                     "redaman":  "-19.21",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "461@ilhamsumberanget",
+                     "redaman":  "-23.67",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "221@holiyehsumberanget",
+                     "redaman":  "-21.87",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "560@buksanusiutaraptp",
+                     "redaman":  "-22.92",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "200@sayitkarangpaiton",
+                     "redaman":  "-20.76",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "051@har",
+                     "redaman":  "-16.2709",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "126@riskiajung5",
+                     "redaman":  "-11.51",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "517@holeksumberanget",
+                     "redaman":  "-25.69",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "026@pakfanggisumberanget",
+                     "redaman":  "-18.70",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "533@yudiutaraptp",
+                     "redaman":  "-23.19",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "151@karinaplalangan",
+                     "redaman":  "-19.3930",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "179@farhanajungselatan",
+                     "redaman":  "-22.4413",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "427@bukradit2plalangan",
+                     "redaman":  "-23.0103",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "272@fathorutaragudangptp",
+                     "redaman":  "-23.47",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "569@bukandindawuhan",
+                     "redaman":  "-17.17",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "246@lekhadariajungtengah",
+                     "redaman":  "-22.76",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "176@pakrayhansumbermalang",
+                     "redaman":  "-26.99",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "443@rosisumberanget",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "385@paksulfiajungtengah",
+                     "redaman":  "-25.3760",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "172@hendrautara1sumberketempa",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "290@pakadisumberanget",
+                     "redaman":  "-26.38",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "000@likehome",
+                     "redaman":  "-20.4576",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "055@babunkarangpaiton",
+                     "redaman":  "-20.56",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "350@bukindahrowokarangpaitonut",
+                     "redaman":  "-17.50",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "109@pakheruselatan",
+                     "redaman":  "-16.1083",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "241@pakaudisumbermalang",
+                     "redaman":  "-24.56",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "136@diahsumbermalang",
+                     "redaman":  "-28.24",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "212@ayubselatan",
+                     "redaman":  "-22.5181",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "309@pakhepajungselatan",
+                     "redaman":  "-23.5655",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "121@bukanggadawuhan",
+                     "redaman":  "-13.67",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "505@misajungtimur",
+                     "redaman":  "-10.96",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "342@lindadawuhan",
+                     "redaman":  "-26.38",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "251@cakmuhipsofiaajung",
+                     "redaman":  "-16.0033",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "032@rahmiutara",
+                     "redaman":  "-10.29",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "422@firmanutarasawah",
+                     "redaman":  "-24.9485",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "330@sanahkarangpaitonutara",
+                     "redaman":  "-18.33",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "535@samsulkarangpaiton",
+                     "redaman":  "-24.56",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "137@asessumberanget",
+                     "redaman":  "-24.81",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "279@arissuardisumbermalang",
+                     "redaman":  "-25.38",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "456@pakzafirkarangpaitonutara",
+                     "redaman":  "-21.31",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "503@bukanastasiun",
+                     "redaman":  "-19.79",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "534@aseskarangpaitonutara",
+                     "redaman":  "-19.79",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "388@pakelajungtengah",
+                     "redaman":  "-18.5699",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "081@bukamarajungtengah",
+                     "redaman":  "-24.4370",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "316@irmasumbermalang",
+                     "redaman":  "-26.78",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "307@pakaripsumberanget",
+                     "redaman":  "-18.86",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "217@fiki2karangpaiton",
+                     "redaman":  "-25.23",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "186@bukyulkarangpaitonutara",
+                     "redaman":  "-21.08",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "274@dokterferriyalajung",
+                     "redaman":  "-21.6749",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "000@masjidajung5",
+                     "redaman":  "-22.6761",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "474@renastasiun",
+                     "redaman":  "-15.65",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "251@denonoselatan",
+                     "redaman":  "-23.1876",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "477@paknarkostasiun",
+                     "redaman":  "-23.37",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "347@nurulselatan",
+                     "redaman":  "-19.0658",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "253@suherpakaisutara",
+                     "redaman":  "-16.50",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "557@cakhasanplalangan",
+                     "redaman":  "-21.5490",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "277@wulanajung",
+                     "redaman":  "-23.0980",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "027@bahrulbaratgudang",
+                     "redaman":  "-24.8149",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "410@pakwahedplalangan",
+                     "redaman":  "-22.8400",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "564@rusdikarangpaiton",
+                     "redaman":  "-23.77",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "245@bufifinsumberanget",
+                     "redaman":  "-21.61",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "568@uuksukorejo",
+                     "redaman":  "-23.57",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "141@afanajungtengah",
+                     "redaman":  "-16.3078",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "060@suyatno",
+                     "redaman":  "-16.1798",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "441@pakclarakarangpaiton",
+                     "redaman":  "-18.24",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "439@leksamsulajungselatan",
+                     "redaman":  "-19.5468",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "000@arepteknisi",
+                     "redaman":  "-19.8297",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "528@winaajungtengah",
+                     "redaman":  "-25.0864",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "527@kenplalangan",
+                     "redaman":  "-24.8149",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "119@masdayatcahaya",
+                     "redaman":  "-23.4679",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "248@yolanajung",
+                     "redaman":  "-16.6555",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "207@hafidajungtengah",
+                     "redaman":  "-24.0894",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "057@nisinkarangpaiton",
+                     "redaman":  "-24.09",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "088@udaisumberanget",
+                     "redaman":  "-23.87",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "247@pakakbarajung",
+                     "redaman":  "-23.0103",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "394@pakrafidawuhan",
+                     "redaman":  "-19.91",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "334@bukfaqihkarangpaitonutara",
+                     "redaman":  "-23.57",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "542@buksehajungutara",
+                     "redaman":  "-9.5078",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "222@bukwiyahsumberanget",
+                     "redaman":  "-24.09",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "494@buktrikstasiun",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "096@paksafranajungutara",
+                     "redaman":  "-8.8773",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "235@iisbaratgudang",
+                     "redaman":  "-19.2082",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "417@yumunasumberanget",
+                     "redaman":  "-22.60",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "003@lekherajung",
+                     "redaman":  "-20.2228",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "326@umarutara",
+                     "redaman":  "-8.3209",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "135@hengkiajungtimur",
+                     "redaman":  "-19.32",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "523@rezaplalangan",
+                     "redaman":  "-16.6354",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "070@reni",
+                     "redaman":  "-12.7737",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "000@masyuli",
+                     "redaman":  "-17.88",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "296@danaajung5",
+                     "redaman":  "-11.40",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "160@bunda",
+                     "redaman":  "-20.0436",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "124@bayuutara",
+                     "redaman":  "-14.1680",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "343@ripahajung",
+                     "redaman":  "-23.6653",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "262@pakfahmisumberanget",
+                     "redaman":  "-22.15",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "331@buksirikarangpaiton",
+                     "redaman":  "-19.43",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "155@hotimplalangan",
+                     "redaman":  "-26.0206",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "547@bukitakarangpaitonutara",
+                     "redaman":  "-26.58",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "432@hajiilyaskarangpaiton",
+                     "redaman":  "-22.29",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "030@jarotselatan",
+                     "redaman":  "-22.9243",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "438@proyekkarangpaitonutara",
+                     "redaman":  "-24.09",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "024@afandiajung5",
+                     "redaman":  "-23.01",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "033@kulsumsumbermalang",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "361@novalbukom2selatan",
+                     "redaman":  "-24.9485",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "495@firmanstasiun",
+                     "redaman":  "-24.95",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "300@frengkyajungtimur",
+                     "redaman":  "-9.64",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "258@jainsumberanget",
+                     "redaman":  "-22.84",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "005@pakbambangajungtengah",
+                     "redaman":  "-24.3180",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "552@kurnia2ajungutara",
+                     "redaman":  "-17.75",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "185@pakvivi2",
+                     "redaman":  "-28.24",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "518@zhianajungtimur",
+                     "redaman":  "-21.80",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "304@prisumberanget",
+                     "redaman":  "-21.49",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "145@wahyuplalangan",
+                     "redaman":  "-23.0103",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "459@sarikarangpaitonutara",
+                     "redaman":  "-22.29",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "052@novalbukomselatan",
+                     "redaman":  "-25.5284",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "310@royajung",
+                     "redaman":  "-16.5170",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "506@hawakicoyajungselatan",
+                     "redaman":  "-19.3930",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "029@faisalsumberanget",
+                     "redaman":  "-22.68",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "040@anyakarangpaitonutara",
+                     "redaman":  "-15.56",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "393@sakdiyahkarangpaitonutara",
+                     "redaman":  "-24.44",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "538@pakfendiajungtengah",
+                     "redaman":  "-21.1351",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "513@pakalexajungtengah",
+                     "redaman":  "-11.3312",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "049@mbakrenis",
+                     "redaman":  "-19.83",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "028@wafabaratgudang",
+                     "redaman":  "-20.4576",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "260@kafkaajungtengah",
+                     "redaman":  "-22.6761",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "315@bukronisumberanget",
+                     "redaman":  "-24.95",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "536@amel2ajungtengah",
+                     "redaman":  "-26.38",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "329@deqikarangpaitonutara",
+                     "redaman":  "-24.32",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "201@hanajung",
+                     "redaman":  "-14.9757",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "537@pakdebiajungtengah",
+                     "redaman":  "-26.78",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "292@cahayakosputra",
+                     "redaman":  "-23.5655",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "419@bukyuliplalangan",
+                     "redaman":  "-21.3077",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "000@afanplalangan",
+                     "redaman":  "-18.6967",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "407@vitaajungtengah",
+                     "redaman":  "-23.5655",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "053@felisautara",
+                     "redaman":  "-21.25",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "338@aniskarangpaiton",
+                     "redaman":  "-21.49",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "107@nurullekrediajungtengah",
+                     "redaman":  "-23.0980",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "000@caklutsukorejo",
+                     "redaman":  "-16.70",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "411@alfintahuan",
+                     "redaman":  "-23.5655",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "344@wafilsukorejo",
+                     "redaman":  "-20.92",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "339@saipolkarangpaiton",
+                     "redaman":  "-21.31",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "159@belasalsabilaplalangan",
+                     "redaman":  "-23.8722",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "466@irmaajungtengah",
+                     "redaman":  "-24.0894",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "544@giokarangpaiton",
+                     "redaman":  "-26.38",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "376@pakanggaplalangan",
+                     "redaman":  "-20.0436",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "013@wahyuajung",
+                     "redaman":  "-20.4576",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "063@retautara",
+                     "redaman":  "-17.50",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "147@nasirplalangan",
+                     "redaman":  "-24.9485",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "085@qoyyimsumberanget",
+                     "redaman":  "-23.10",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "180@sugiksumbermalang",
+                     "redaman":  "-20.09",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "521@paksarnokarangpaitonutara",
+                     "redaman":  "-19.47",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "134@rifkiselatan",
+                     "redaman":  "-22.1467",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "403@paksilasumberanget",
+                     "redaman":  "-25.09",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "onu02/32",
+                     "redaman":  "-18.4164",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "496@garbostasiun",
+                     "redaman":  "-20.18",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "349@hermankarangpaitonutara",
+                     "redaman":  "-22.44",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "489@windastasiun",
+                     "redaman":  "-21.49",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "460@firdakarangpaitonutara",
+                     "redaman":  "-23.19",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "100@linaajung",
+                     "redaman":  "-21.4874",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "224@soniajungtengah",
+                     "redaman":  "-21.6749",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "306@pakrikoplalangan",
+                     "redaman":  "-16.8825",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "455@holiprabehkarangpaitonutar",
+                     "redaman":  "-13.06",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "435@pakus2karangpaitonutara",
+                     "redaman":  "-19.67",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "010@hofiajungtimur",
+                     "redaman":  "-23.10",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "000@routerkantor",
+                     "redaman":  "-20.7572",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "191@agussumbermalang",
+                     "redaman":  "-20.92",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "556@belvaajungtengah",
+                     "redaman":  "-23.8722",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "390@naurakarangpaiton",
+                     "redaman":  "-26.58",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "259@pakdanilsumberanget",
+                     "redaman":  "-23.10",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "263@bahriajungtengah",
+                     "redaman":  "-25.2288",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "453@pakaspiksumbermalang",
+                     "redaman":  "-27.21",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "036@anisaajungutara",
+                     "redaman":  "-23.28",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "566@wiwindawuhan",
+                     "redaman":  "-20.56",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "000@paktinggikarangpaiton",
+                     "redaman":  "-21.49",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "108@bustomikarangpaitonutar",
+                     "redaman":  "-13.25",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "213@sitihasanahkarangpaiton",
+                     "redaman":  "-24.20",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "278@bukbalkisselatan",
+                     "redaman":  "-18.8941",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "493@anistasiun",
+                     "redaman":  "-21.08",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "478@pakrianstasiun",
+                     "redaman":  "-25.38",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "046@bukabaskarangpaiton",
+                     "redaman":  "-19.59",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "091@faruksumberanget",
+                     "redaman":  "-19.21",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "389@elakarangpaiton",
+                     "redaman":  "-24.69",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "379@milaajung",
+                     "redaman":  "-26.0206",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "359@eris1karangpaiton",
+                     "redaman":  "-18.21",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "087@samsumbermalang",
+                     "redaman":  "-23.37",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "017@ayudawuhan",
+                     "redaman":  "-28.24",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "270@nanikstasiun",
+                     "redaman":  "-23.01",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "516@sahruldawuhan",
+                     "redaman":  "-23.19",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "467@zenalrabehkarangpaitonutar",
+                     "redaman":  "-18.33",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "129@ilhamajungtengah",
+                     "redaman":  "-26.1979",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "287@umiajungtengah",
+                     "redaman":  "-20.9151",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "458@pakmitasokaankarangpaitonu",
+                     "redaman":  "-19.32",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "000@kantordesaajung",
+                     "redaman":  "-23.0980",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "171@pakabelsumbermalang",
+                     "redaman":  "-24.09",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "428@kiyaifadilplalangan",
+                     "redaman":  "-23.0980",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "146@matplalangan",
+                     "redaman":  "-23.4679",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "559@ivaplalangantimur",
+                     "redaman":  "-25.5284",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "281@harisalisdawuhan",
+                     "redaman":  "-23.37",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "169@bukraditplalangan",
+                     "redaman":  "-18.4164",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "396@pakamelsumberanget",
+                     "redaman":  "-21.61",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "299@ratnastasiun",
+                     "redaman":  "-25.53",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "402@imronplalangan",
+                     "redaman":  "-24.0894",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "445@arepsumbermalang",
+                     "redaman":  "-24.56",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "000@rendi",
+                     "redaman":  "-15.1999",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "204@lila2ajung5",
+                     "redaman":  "-22.0761",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "463@warisrabehkarangpaitonutar",
+                     "redaman":  "-16.09",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "500@auliaplalangan",
+                     "redaman":  "-25.5284",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "351@ustsefikarangpaitonutara",
+                     "redaman":  "-22.15",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "377@viaajungtengah",
+                     "redaman":  "-20.66",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "464@yunitasumbermalang",
+                     "redaman":  "-21.61",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "015@risalajungtengah",
+                     "redaman":  "-16.5561",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "240@pakagusutara",
+                     "redaman":  "-17.01",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "363@eris2karangpaiton",
+                     "redaman":  "-19.14",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "406@basriutarasumberketempa",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "562@pakulimbronplalangan",
+                     "redaman":  "-16.5170",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "354@bukselfiutarasawah",
+                     "redaman":  "-19.9568",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "276@samhadiajungtengah",
+                     "redaman":  "-22.2185",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "484@puristasiun",
+                     "redaman":  "-18.54",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "470@rukinstasiun",
+                     "redaman":  "-14.42",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "508@wahyunikarangpaitonutara",
+                     "redaman":  "-12.06",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "066@sucik",
+                     "redaman":  "-10.31",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "371@halilikarangpaitonutara",
+                     "redaman":  "-20.09",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "122@lukman2utaraptp",
+                     "redaman":  "-13.61",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "163@hendracaksorsumberketempa",
+                     "redaman":  "-19.39",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "142@pakharisajung5",
+                     "redaman":  "-20.32",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "086@alinsumberanget",
+                     "redaman":  "-21.49",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "381@tiyasumbermalang",
+                     "redaman":  "-25.85",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "099@kurniautara",
+                     "redaman":  "-16.97",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "068@massobriselatan",
+                     "redaman":  "-15.1570",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "401@elasukorejo",
+                     "redaman":  "-23.01",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "269@sisehajungtengah",
+                     "redaman":  "-20.5552",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "386@febriptp2utara",
+                     "redaman":  "-14.51",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "166@yuniselatan",
+                     "redaman":  "-22.2185",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "548@gudangrukin2stasiun",
+                     "redaman":  "-22.44",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "333@ropekkarangpaitonutara",
+                     "redaman":  "-9.76",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "007@erdinajungtimur",
+                     "redaman":  "-11.28",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "440@solihinkarangpaiton",
+                     "redaman":  "-18.86",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "491@basrisumberanget",
+                     "redaman":  "-28.54",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "520@mosplalangan",
+                     "redaman":  "-17.0115",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "225@pakalbiajungtengah",
+                     "redaman":  "-25.23",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "125@pakdanirowokarangpaitonuta",
+                     "redaman":  "-13.83",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "199@pakhasbitahuan",
+                     "redaman":  "-23.7675",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "340@paknafiskarangpaiton",
+                     "redaman":  "-15.20",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "183@intanselatan",
+                     "redaman":  "-22.8400",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "079@leknapikarangpaiton",
+                     "redaman":  "-23.37",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "365@pakuuskarangpaitonutara",
+                     "redaman":  "-22.29",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "397@pakalfindawuhan",
+                     "redaman":  "-24.56",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "486@pepengstasiun",
+                     "redaman":  "-26.58",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "098@muzammilutara",
+                     "redaman":  "-14.26",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "353@aliwafasukorejo",
+                     "redaman":  "-22.22",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "358@haikalsukorejo",
+                     "redaman":  "-21.25",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "479@bukidastasiun",
+                     "redaman":  "-23.57",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "206@pakyantokarangpaiton",
+                     "redaman":  "-24.81",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "112@dilasumberanget",
+                     "redaman":  "-23.47",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "465@anabsumbermalang",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "214@endangditasumberanget",
+                     "redaman":  "-24.20",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "011@rosiajungtimur",
+                     "redaman":  "-21.74",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "369@rofekajungtengah",
+                     "redaman":  "-22.9243",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "190@rikaajungselatan",
+                     "redaman":  "-19.8297",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "335@rinamardianaselatan",
+                     "redaman":  "-20.7572",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "123@leliajung",
+                     "redaman":  "-12.4489",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "118@titikkarangpaiton",
+                     "redaman":  "-21.94",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "153@pakheridimasplalangan",
+                     "redaman":  "-18.0134",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "203@midasumbermalang",
+                     "redaman":  "-26.20",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "268@ifanajungtengah",
+                     "redaman":  "-19.6257",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "021@pakvivisumbermalang",
+                     "redaman":  "-26.20",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "501@buksumiatistasiun",
+                     "redaman":  "-22.44",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "103@risallekrediajungtengah",
+                     "redaman":  "-22.2185",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "468@pakfadilsumbermalang",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "429@yusufutaraptp",
+                     "redaman":  "-12.13",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "056@nilamselatan",
+                     "redaman":  "-19.7469",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "039@yutri",
+                     "redaman":  "-28.5387",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "374@pakfadilkarangpaitonutara",
+                     "redaman":  "-22.84",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "448@bukpikstasiun",
+                     "redaman":  "-22.60",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "084@pakfahrisumberanget",
+                     "redaman":  "-15.78",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "256@jihmaykarangpaiton",
+                     "redaman":  "-23.98",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "373@lindautara",
+                     "redaman":  "-8.4134",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "313@riskasumberanget",
+                     "redaman":  "-25.85",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "089@farhankarangpaiton",
+                     "redaman":  "-23.77",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "473@bevistasiun",
+                     "redaman":  "-27.96",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "392@holisehkarangpaiton",
+                     "redaman":  "-23.67",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "148@edisokaankarangpaitonutara",
+                     "redaman":  "-24.44",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "539@fahriajung5",
+                     "redaman":  "-18.42",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "383@cakharajungtimur",
+                     "redaman":  "-20.81",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "563@alexstasiun",
+                     "redaman":  "-21.25",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "223@buknuvalsumberanget",
+                     "redaman":  "-24.81",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "101@tututkarangpaitonutara",
+                     "redaman":  "-24.56",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "097@bukyosiutara",
+                     "redaman":  "-25.09",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "336@slametriyadiplalangantimur",
+                     "redaman":  "-23.5655",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "255@alifiakarangpaiton",
+                     "redaman":  "-20.66",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "308@pakfaiksumberanget",
+                     "redaman":  "-22.37",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "264@pakruliajungtimur",
+                     "redaman":  "-16.60",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "182@abdulhafidawuhan",
+                     "redaman":  "-25.23",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "067@rahmankarangpaiton",
+                     "redaman":  "-22.68",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "095@itagunajungtengah",
+                     "redaman":  "-18.1816",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "196@davidajung",
+                     "redaman":  "-16.9037",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "078@nurhanifahselatan",
+                     "redaman":  "-17.5449",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "370@yantidawuhan",
+                     "redaman":  "-15.67",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "094@jamalajungtimur",
+                     "redaman":  "-19.71",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "431@ririntahuan",
+                     "redaman":  "-21.6115",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "498@paktusostasiun",
+                     "redaman":  "-25.53",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "187@bukdevaajungtengah",
+                     "redaman":  "-20.4576",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "161@heruajungtimur",
+                     "redaman":  "-17.62",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "511@pakdewikarangpaitonutara",
+                     "redaman":  "-27.21",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "364@devanajungutara",
+                     "redaman":  "-14.20",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "234@nurilafandidawuhan",
+                     "redaman":  "-22.92",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "202@putrikarangpaiton",
+                     "redaman":  "-19.96",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "008@daniqobe",
+                     "redaman":  "-15.3760",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "250@qobeajung",
+                     "redaman":  "-14.2597",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "366@bukmilaselatan",
+                     "redaman":  "-18.8606",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "133@cahayakosputri",
+                     "redaman":  "-21.0791",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "189@lekndenajungtengah",
+                     "redaman":  "-20.3152",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "175@bululuksumbermalang",
+                     "redaman":  "-18.48",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "550@ustadaureltahuan",
+                     "redaman":  "-23.8722",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "421@pakdesisukorejo",
+                     "redaman":  "-23.37",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "059@pakbambang",
+                     "redaman":  "-18.36",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "413@holelkarangpaitonutara",
+                     "redaman":  "-10.95",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "044@lekmisstasiun",
+                     "redaman":  "-13.37",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "482@bukekostasiun",
+                     "redaman":  "-22.08",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "384@azrilsokaankarangpaitonuta",
+                     "redaman":  "-24.44",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "567@husnulajungtimur",
+                     "redaman":  "-20.32",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "446@sppgcahaya",
+                     "redaman":  "-19.8716",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "054@bujangsanti",
+                     "redaman":  "-19.28",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "211@mbakulilajung",
+                     "redaman":  "-15.7187",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "286@buklailautaraptp",
+                     "redaman":  "-12.27",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "077@ayuselatan",
+                     "redaman":  "-19.6658",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "526@pakadinkarangpaitonutara",
+                     "redaman":  "-11.01",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "476@santistasiun",
+                     "redaman":  "-22.15",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "158@rasuliplalangan",
+                     "redaman":  "-19.2445",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "131@hajijariajung",
+                     "redaman":  "-23.1876",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "164@iwangsumberanget",
+                     "redaman":  "-19.43",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "362@fitrisumberanget",
+                     "redaman":  "-26.20",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "149@andaiplalangan",
+                     "redaman":  "-23.0103",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "546@imamajungtengah",
+                     "redaman":  "-24.9485",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "502@paksulikarangpaiton",
+                     "redaman":  "-23.37",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "485@mbakucikstasiun",
+                     "redaman":  "-22.22",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "450@hambaliajung",
+                     "redaman":  "-17.0774",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "093@mulyadiajungtengah",
+                     "redaman":  "-20.2228",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "009@sayatiplalangan",
+                     "redaman":  "-18.9279",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "436@nanangsukorejo",
+                     "redaman":  "-23.28",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "132@ivaqobeselatan",
+                     "redaman":  "-19.9568",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "042@eni",
+                     "redaman":  "-15.8336",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "050@abduh",
+                     "redaman":  "-28.24",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "327@sayadikarangpaitonutara",
+                     "redaman":  "-16.13",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "472@ifastasiun",
+                     "redaman":  "-19.32",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "210@pakikbalajungtengah",
+                     "redaman":  "-25.8503",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "035@hendracaksor",
+                     "redaman":  "-17.1670",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "071@echawedding",
+                     "redaman":  "-8.2827",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "076@warungsarlaselatan",
+                     "redaman":  "-14.0121",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "273@pakfarokajungtengah",
+                     "redaman":  "-22.37",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "345@bukrafiajungtengah",
+                     "redaman":  "-24.0894",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "106@sdnajung6sumbermalang",
+                     "redaman":  "-12.42",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "037@holelkarangpaiton",
+                     "redaman":  "-20.22",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "414@rijalajungutara",
+                     "redaman":  "-25.53",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 09:14:45"
+                 },
+                 {
+                     "pppoe":  "olt karang paiton",
+                     "redaman":  "-12.87",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "457@denikarangpaitonutara",
+                     "redaman":  "-22.52",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "105@yogasumberanget",
+                     "redaman":  "-23.37",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "348@pakyusrilutarasawah",
+                     "redaman":  "-25.0864",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "271@bukbalgikarangpaiton",
+                     "redaman":  "-27.96",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "111@rohmansumbermalang",
+                     "redaman":  "-20.92",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "492@bukmujistasiun",
+                     "redaman":  "-20.76",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "252@buklindasumberanget",
+                     "redaman":  "-23.01",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "194@farhan2ajungselatan",
+                     "redaman":  "-20.3152",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "025@farukutara",
+                     "redaman":  "-13.3068",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "233@pakwildasumberanget",
+                     "redaman":  "-25.85",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "184@hasimajungtengah",
+                     "redaman":  "-25.8503",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "cak holip selatan",
+                     "redaman":  "-21.3077",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "529@bahrulajungselatan",
+                     "redaman":  "-23.0980",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "162@wiwinajungtimur",
+                     "redaman":  "-20.13",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "150@wawanplalangan",
+                     "redaman":  "-22.4413",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "524@lutajungselatan",
+                     "redaman":  "-24.4370",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "420@bukdavaplalangan",
+                     "redaman":  "-18.8606",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "380@krissumbermalang",
+                     "redaman":  "-26.58",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "409@pakdelfiajungtengah",
+                     "redaman":  "-19.67",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "218@pakadefajung",
+                     "redaman":  "-21.25",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "487@pakadistasiun",
+                     "redaman":  "-22.22",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "205@puputajung",
+                     "redaman":  "-16.8613",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "231@kevinsumberanget",
+                     "redaman":  "-26.38",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "249@pakriskonajungtengah",
+                     "redaman":  "-22.5181",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "114@ameldawuhan",
+                     "redaman":  "-14.75",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "437@yogautara",
+                     "redaman":  "-11.3490",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "481@paknawawistasiun",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "541@zalfakarangpaiton",
+                     "redaman":  "-17.72",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "433@imamwahyudiselatan",
+                     "redaman":  "-24.8149",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "130@dilabukdinikarangpaiton",
+                     "redaman":  "-18.36",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "355@pakqoisutarasawah",
+                     "redaman":  "-17.3049",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "442@cherylajungtimur",
+                     "redaman":  "-18.04",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "242@agossumberanget",
+                     "redaman":  "-26.02",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "434@yogakarangpaiton",
+                     "redaman":  "-15.47",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "220@firmansumberanget",
+                     "redaman":  "-27.21",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "471@gudangrukinstasiun",
+                     "redaman":  "-26.58",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "462@mamakstasiun",
+                     "redaman":  "-20.27",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "303@dellastasiun",
+                     "redaman":  "-15.29",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "514@haniajungtengah",
+                     "redaman":  "-10.7366",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "045@witaajungtengah",
+                     "redaman":  "-24.8149",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "469@pakdanilplalangantimur",
+                     "redaman":  "-21.7393",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "065@dimas",
+                     "redaman":  "-12.1325",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "012@mbaktatikajung",
+                     "redaman":  "-15.9176",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "475@bramastasiun",
+                     "redaman":  "-14.60",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "120@khofikarangpaiton",
+                     "redaman":  "-18.24",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "525@hjsarbinikarangpaitonutara",
+                     "redaman":  "-18.39",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "047@masekobukeka",
+                     "redaman":  "-17.2125",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "302@aniskarangpaitonutara",
+                     "redaman":  "-17.06",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "444@bela2ajungselatan",
+                     "redaman":  "-27.4473",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "000@hotspotdefebri",
+                     "redaman":  "-17.54",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "083@pakvinaajungselatan",
+                     "redaman":  "-24.0894",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "398@rusniakarangpaiton",
+                     "redaman":  "-27.70",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "425@santitahuan",
+                     "redaman":  "-22.5964",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "116@fikikarangpaitonutara",
+                     "redaman":  "-20.71",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "451@riasumbermalang",
+                     "redaman":  "-20.71",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "082@paknovi",
+                     "redaman":  "-19.1009",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "387@oktakarangpaiton",
+                     "redaman":  "-26.20",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "140@nurulsumberanget",
+                     "redaman":  "-15.69",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "325@paksofanplalangan",
+                     "redaman":  "-18.8606",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "143@totoktopanplalangan",
+                     "redaman":  "-13.4104",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "144@ilhamnindiplalangan",
+                     "redaman":  "-23.6653",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "018@aditajungtengah",
+                     "redaman":  "-13.1695",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "261@andreselatan",
+                     "redaman":  "-14.3180",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "000@leksugik",
+                     "redaman":  "-24.95",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "165@taufikselatan",
+                     "redaman":  "-24.6852",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "154@clarapakgunturplalangan",
+                     "redaman":  "-24.0894",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "509@edisidkarangpaitonutara",
+                     "redaman":  "-22.52",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "058@cakrezasumbermalang",
+                     "redaman":  "-18.36",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "208@leksugikajungtengah",
+                     "redaman":  "-23.6653",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "178@indraajungtengah",
+                     "redaman":  "-19.43",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "337@hareskarangpaitonutara",
+                     "redaman":  "-22.84",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "395@pakyoyokajungtengah",
+                     "redaman":  "-16.62",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "074@jamilasumbermalang",
+                     "redaman":  "-28.86",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "138@bukulmariksumberanget",
+                     "redaman":  "-26.20",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "113@adeliasumberanget",
+                     "redaman":  "-25.85",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "257@abrorkarangpaiton",
+                     "redaman":  "-25.85",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "000@ferditeknisi",
+                     "redaman":  "-16.3451",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "490@bukcicikstasiun",
+                     "redaman":  "-19.17",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "236@irwankarangpaitonutara",
+                     "redaman":  "-19.36",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "565@iqbalstasiun",
+                     "redaman":  "-20.18",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "072@riskiajungtengah",
+                     "redaman":  "-23.6653",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:25"
+                 },
+                 {
+                     "pppoe":  "215@novalsumbermalang",
+                     "redaman":  "-27.21",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "000@hotspotdesor",
+                     "redaman":  "-23.01",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "522@hikmatulkarangpaitonutara",
+                     "redaman":  "-19.28",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "404@napibaratgudang",
+                     "redaman":  "-19.2082",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "266@silaselatan",
+                     "redaman":  "-22.6761",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "346@metastasiun",
+                     "redaman":  "-22.22",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "284@lutfiasumbermalang",
+                     "redaman":  "-24.95",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "360@maufirohkarangpaitonutara",
+                     "redaman":  "-21.87",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:24"
+                 },
+                 {
+                     "pppoe":  "177@nyakpan",
+                     "redaman":  "-17.75",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:31:43"
+                 },
+                 {
+                     "pppoe":  "000@tiarajung",
+                     "redaman":  "-18.1531",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "319@buklutselatan",
+                     "redaman":  "-20.0000",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "504@harstasiun",
+                     "redaman":  "-21.87",
+                     "olt":  "192.168.98.3",
+                     "updatedAt":  "2026-12-16 09:13:28"
+                 },
+                 {
+                     "pppoe":  "323@bukpreiguruajung",
+                     "redaman":  "-16.0730",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "324@bukhildasukorejo",
+                     "redaman":  "-23.67",
+                     "olt":  "192.168.101.4",
+                     "updatedAt":  "2026-12-16 09:14:13"
+                 },
+                 {
+                     "pppoe":  "318@paknafasumbermalang",
+                     "redaman":  "-27.96",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 },
+                 {
+                     "pppoe":  "080@lukman1ajung",
+                     "redaman":  "-20.6550",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:37"
+                 },
+                 {
+                     "pppoe":  "452@pakvitaplalangan",
+                     "redaman":  "-21.3668",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "510@wardahplalangan",
+                     "redaman":  "-14.6725",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 09:12:45"
+                 },
+                 {
+                     "pppoe":  "293@holelajung",
+                     "redaman":  "-14.1454",
+                     "olt":  "192.168.103.66",
+                     "updatedAt":  "2026-12-16 10:01:16"
+                 },
+                 {
+                     "pppoe":  "282@hajiwinkarangpaiton",
+                     "redaman":  "-17.06",
+                     "olt":  "192.168.98.5",
+                     "updatedAt":  "2026-12-16 10:02:02"
+                 }
+             ]
+}
