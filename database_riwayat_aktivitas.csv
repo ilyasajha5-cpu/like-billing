@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797411575031-905","16/12/2026","15:59:35","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1797408533830-330","16/12/2026","15:08:53","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1797403931407-858","16/12/2026","13:52:11","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","16-12-2026 (Desember 2026)","Tambah pengeluaran Rp 25.000 — Beli bakso ayah bunda"
 "LOG-1797403895852-951","16/12/2026","13:51:35","RENDI","RENDI","Admin","TAMBAH","Absensi & Perizinan","RENDI (13/12/2026)","Tambah absensi & perizinan RENDI: TIDAK MASUK KERJA"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795327844700-431","22/11/2026","13:10:44","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
 "LOG-1795327842509-817","22/11/2026","13:10:42","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
 "LOG-1795327838196-242","22/11/2026","13:10:38","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
-"LOG-1795327836445-506","22/11/2026","13:10:36","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
