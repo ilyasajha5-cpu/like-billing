@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797403292261-759","16/12/2026","13:41:32","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","16-12-2026 (Desember 2026)","Tambah pengeluaran Rp 25.000 — bensin tim"
 "LOG-1797403286726-437","16/12/2026","13:41:26","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","16-12-2026 (Desember 2026)","Tambah pengeluaran Rp 25.000 — belanja harian"
 "LOG-1797403268643-563","16/12/2026","13:41:08","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1797403263419-438","16/12/2026","13:41:03","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795327758508-224","22/11/2026","13:09:18","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
 "LOG-1795327755077-71","22/11/2026","13:09:15","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
 "LOG-1795327745893-322","22/11/2026","13:09:05","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
-"LOG-1795327741421-401","22/11/2026","13:09:01","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual default; tema default"
