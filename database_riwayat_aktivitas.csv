@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797654664005-561","19/12/2026","11:31:04","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","19-12-2026 (Desember 2026)","Tambah pengeluaran Rp 40.000 — Belanja harian"
 "LOG-1797654650319-212","19/12/2026","11:30:50","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1797607613980-213","18/12/2026","22:26:53","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1797607587694-709","18/12/2026","22:26:27","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","18-12-2026 (Desember 2026)","Tambah bon Rp 100.000 — Tiar"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795328094746-863","22/11/2026","13:14:54","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
 "LOG-1795328089810-730","22/11/2026","13:14:49","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual bento; tema default"
 "LOG-1795328087874-693","22/11/2026","13:14:47","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual bento; tema default"
-"LOG-1795328086002-83","22/11/2026","13:14:46","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual bento; tema default"
