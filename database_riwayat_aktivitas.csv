@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797662106975-617","19/12/2026","13:35:06","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG478 - PAK MILA SUMBERANGET","Ubah status tagihan PAK MILA SUMBERANGET (Desember 2026) dari ISOLIR menjadi LUNAS"
 "LOG-1797662087970-808","19/12/2026","13:34:47","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1797654664005-561","19/12/2026","11:31:04","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","19-12-2026 (Desember 2026)","Tambah pengeluaran Rp 40.000 — Belanja harian"
 "LOG-1797654650319-212","19/12/2026","11:30:50","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795328100169-582","22/11/2026","13:15:00","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout spacious; visual bento; tema default"
 "LOG-1795328098055-234","22/11/2026","13:14:58","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual bento; tema default"
 "LOG-1795328094746-863","22/11/2026","13:14:54","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
-"LOG-1795328089810-730","22/11/2026","13:14:49","ILYAS","ILYAS","Super Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual bento; tema default"
