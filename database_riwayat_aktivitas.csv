@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797750399503-745","20/12/2026","14:06:39","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1797746641216-580","20/12/2026","13:04:01","RENDI","RENDI","Admin","TAMBAH","Data Laporan Gangguan","FARIQ (20/12/2026)","Tambah gangguan pelanggan FARIQ: KABEL PUTUS"
 "LOG-1797746612290-957","20/12/2026","13:03:32","RENDI","RENDI","Admin","TAMBAH","Data Laporan Gangguan","RIJAL (20/12/2026)","Tambah gangguan pelanggan RIJAL: REDAMAN NAIK"
 "LOG-1797746581809-310","20/12/2026","13:03:01","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PSB HAMZAH (20/12/2026)","Tambah agenda teknisi: PSB HAMZAH - AJUNG TENGAH"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795496911994-179","24/11/2026","12:08:31","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1795496776287-845","24/11/2026","12:06:16","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795491712640-439","24/11/2026","10:41:52","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1795491709606-345","24/11/2026","10:41:49","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","24-11-2026 (November 2026)","Tambah pengeluaran Rp 50.000 — Token rumah"
