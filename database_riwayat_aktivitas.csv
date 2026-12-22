@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797910545829-261","22/12/2026","10:35:45","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","22-12-2026 (Desember 2026)","Tambah pengeluaran Rp 245.000 — sedekah telur ke bu ji imron"
 "LOG-1797910490715-693","22/12/2026","10:34:50","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1797910484671-805","22/12/2026","10:34:44","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1797876887813-675","22/12/2026","01:14:47","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795593284944-479","25/11/2026","14:54:44","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1795592796360-494","25/11/2026","14:46:36","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1795592543154-576","25/11/2026","14:42:23","RENDI","RENDI","Admin","EDIT","Bonus Referal Pelanggan","ABDUL HAFI DAWUHAN","Menerapkan diskon bonus referal Rp 25.000 ke tagihan ABDUL HAFI DAWUHAN periode Desember 2026"
-"LOG-1795592490972-253","25/11/2026","14:41:30","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
