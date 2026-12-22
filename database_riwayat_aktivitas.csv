@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797910633163-134","22/12/2026","10:37:13","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","22-12-2026 (Desember 2026)","Tambah pengeluaran Rp 100.000 — sedekah mie sedaap soto ke bu ji imron"
 "LOG-1797910618844-958","22/12/2026","10:36:58","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","22-12-2026 (Desember 2026)","Tambah pengeluaran Rp 245.000 — belanja camilan, dll bulanan adit"
 "LOG-1797910586500-345","22/12/2026","10:36:26","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","22-12-2026 (Desember 2026)","Tambah pengeluaran Rp 140.000 — beli baju hem hitam adit + sorban"
 "LOG-1797910557964-482","22/12/2026","10:35:57","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","22-12-2026 (Desember 2026)","Tambah pengeluaran Rp 30.000 — beli salak pondo"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795593344734-207","25/11/2026","14:55:44","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","25-11-2026 (November 2026)","Tambah pengeluaran Rp 70.000 — Cod skincare wajah"
 "LOG-1795593330254-145","25/11/2026","14:55:30","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","25-11-2026 (November 2026)","Tambah pengeluaran Rp 30.000 — Cod roda kursi"
 "LOG-1795593307289-35","25/11/2026","14:55:07","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","25-11-2026 (November 2026)","Tambah pengeluaran Rp 10.000 — Saku aira"
-"LOG-1795593299798-785","25/11/2026","14:54:59","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","25-11-2026 (November 2026)","Tambah pengeluaran Rp 20.000 — Belanja makan"
