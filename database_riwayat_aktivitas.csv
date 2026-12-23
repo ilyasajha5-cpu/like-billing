@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1797988280274-471","23/12/2026","08:11:20","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1797988247295-383","23/12/2026","08:10:47","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","23-12-2026 (Desember 2026)","Tambah pengeluaran Rp 60.000 — Indomart (pasput)"
 "LOG-1797988199249-777","23/12/2026","08:09:59","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","23-12-2026 (Desember 2026)","Tambah pengeluaran Rp 115.000 — Cod bundah"
 "LOG-1797988174122-621","23/12/2026","08:09:34","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","23-12-2026 (Desember 2026)","Tambah pengeluaran Rp 200.000 — Bensin mobil (pasput)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795681250010-302","26/11/2026","15:20:50","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG465 - ILHAM SUMBERANGET","Ubah status tagihan ILHAM SUMBERANGET (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1795681225764-31","26/11/2026","15:20:25","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795666472249-911","26/11/2026","11:14:32","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","26-11-2026 (November 2026)","Tambah pengeluaran Rp 30.000 — Buat kunci cadangan kantor"
-"LOG-1795666448794-859","26/11/2026","11:14:08","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
