@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798073883899-996","24/12/2026","07:58:03","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","24-12-2026 (Desember 2026)","Tambah pengeluaran Rp 60.000 — Beli camilan bunda aira ayah (pasput)"
 "LOG-1798073861353-16","24/12/2026","07:57:41","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1798040756288-92","23/12/2026","22:45:56","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1798040670353-45","23/12/2026","22:44:30","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795703042514-18","26/11/2026","21:24:02","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","26-11-2026 (November 2026)","Tambah pengeluaran Rp 150.000 — Beli kue ulang tahun adek"
 "LOG-1795703016032-499","26/11/2026","21:23:36","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1795702716135-553","26/11/2026","21:18:36","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1795702697006-702","26/11/2026","21:18:17","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","26-11-2026 (November 2026)","Tambah pengeluaran Rp 85.000 — Beli rokok topas 3 pak"
