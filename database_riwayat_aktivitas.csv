@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798154801636-68","25/12/2026","06:26:41","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1798154798113-281","25/12/2026","06:26:38","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","25-12-2026 (Desember 2026)","Tambah pengeluaran Rp 50.000 — Token rumah"
 "LOG-1798154782081-385","25/12/2026","06:26:22","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","24-12-2026 (Desember 2026)","Tambah pengeluaran Rp 250.000 — Sedekah makan di warung gizi pulangnya (pasput)"
 "LOG-1798154720738-469","25/12/2026","06:25:20","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795767923359-884","27/11/2026","15:25:23","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1795767895762-160","27/11/2026","15:24:55","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795767155502-691","27/11/2026","15:12:35","RENDI","RENDI","Admin","HAPUS","Data Pelanggan","PLG242 - WARUNG BANGDUT AJUNGUTARA","Menghapus pelanggan WARUNG BANGDUT AJUNGUTARA (AJUNGUTARA)"
-"LOG-1795767135630-837","27/11/2026","15:12:15","RENDI","RENDI","Admin","HAPUS","Tagihan Pelanggan","PLG242 - WARUNG BANGDUT AJUNGUTARA","Menghapus tagihan WARUNG BANGDUT AJUNGUTARA (Desember 2026)"
