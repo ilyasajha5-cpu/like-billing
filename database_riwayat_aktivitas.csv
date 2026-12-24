@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798114779321-871","24/12/2026","19:19:39","RENDI","RENDI","Admin","TAMBAH","Catatan Janji Bayar","BUK DIMAS AJUNGSELATAN","Tambah janji bayar BUK DIMAS AJUNGSELATAN (Bayar tgl 20 tiap Bulan - Periode 12-2026)"
 "LOG-1798114691423-621","24/12/2026","19:18:11","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG482 - PUTRA SUMBERANGET","Ubah status tagihan PUTRA SUMBERANGET (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798114676591-244","24/12/2026","19:17:56","RENDI","RENDI","Admin","RESET","Tagihan Pelanggan","Periode Januari 2027","Generate / Reset 572 tagihan pelanggan periode Januari 2027 ke status BELUM LUNAS"
 "LOG-1798114613501-738","24/12/2026","19:16:53","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG014 - BUK DIMAS AJUNGSELATAN","Ubah status tagihan BUK DIMAS AJUNGSELATAN (Desember 2026) dari ISOLIR menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795761444387-829","27/11/2026","13:37:24","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795761433949-573","27/11/2026","13:37:13","ILYAS","ILYAS","Finance","HAPUS","Catatan Pengeluaran","18-11-2026 (11-2026)","Menghapus pengeluaran Rp 500.000 — RENDI BON"
 "LOG-1795761401272-265","27/11/2026","13:36:41","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
-"LOG-1795761372134-15","27/11/2026","13:36:12","RENDI","RENDI","Admin","TAMBAH","Daftar Pelanggan Off","BANGDUT","Input pelanggan off BANGDUT (AJUNG - Alasan: -)"
