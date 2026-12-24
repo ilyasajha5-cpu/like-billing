@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798105226719-142","24/12/2026","16:40:26","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1798104825449-531","24/12/2026","16:33:45","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1798104151591-783","24/12/2026","16:22:31","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1798077653444-92","24/12/2026","09:00:53","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG003 - FATHOR PTP AJUNGUTARA","Ubah status tagihan FATHOR PTP AJUNGUTARA (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795757574332-394","27/11/2026","12:32:54","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795705290750-663","26/11/2026","22:01:30","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1795705274834-158","26/11/2026","22:01:14","RENDI","RENDI","Admin","EDIT","Data Laporan Gangguan","ISP Pusat (26/11/2026)","Edit gangguan ISP: KABEL PUTUS JEMBER - KALISAT"
-"LOG-1795705265273-198","26/11/2026","22:01:05","RENDI","RENDI","Admin","TAMBAH","Data Laporan Gangguan","ISP Pusat (26/11/2026)","Tambah gangguan ISP: KABEL PUTUS JEMBER - KALISAT"
