@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798256809287-816","26/12/2026","10:46:49","RENDI","RENDI","Admin","EDIT","Daftar PSB & Bonus","PAK DAVIN SUMBERMALANG","Mengubah data PSB PAK DAVIN SUMBERMALANG (STASIUN, Tgl: 26-12-2026, Teknisi: AREP, FERDI, ERVAN, TIAR)"
 "LOG-1798256780134-517","26/12/2026","10:46:20","RENDI","RENDI","Admin","TAMBAH","Daftar PSB & Bonus","PAK DAVIN SUMBERMALANG","Menambahkan PSB baru PAK DAVIN SUMBERMALANG (STASIUN, Tgl: 26-12-2026, Teknisi: AREP, FERDI, ERVAN, TIAR)"
 "LOG-1798256634404-208","26/12/2026","10:43:54","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1798256577504-705","26/12/2026","10:42:57","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796010417692-674","30/11/2026","10:46:57","ILYAS","ILYAS","Super Admin","HAPUS","Catatan Pengeluaran","15-11-2026 (11-2026)","Menghapus pengeluaran Rp 100.000 — CAK NONO PINJAM (buat bayar arisan keluarga dirumah de dodik kretek)"
 "LOG-1796010405854-961","30/11/2026","10:46:45","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1796010396172-488","30/11/2026","10:46:36","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1796010355180-708","30/11/2026","10:45:55","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
