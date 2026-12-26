@@ -1,4 +1,6 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798253416901-64","26/12/2026","09:50:16","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
+"LOG-1798253414794-318","26/12/2026","09:50:14","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
 "LOG-1798253412710-700","26/12/2026","09:50:12","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
 "LOG-1798253405619-557","26/12/2026","09:50:05","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
 "LOG-1798253401418-781","26/12/2026","09:50:01","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout icons; visual bento; tema default"
@@ -997,5 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795896868514-730","29/11/2026","03:14:28","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1795873601245-914","28/11/2026","20:46:41","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1795873423675-208","28/11/2026","20:43:43","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1795873405311-4","28/11/2026","20:43:25","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 460.000 — belanja bulanan adit di pondok"
-"LOG-1795873387559-31","28/11/2026","20:43:07","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 380.000 — sedekah beras ke pondok adit"
