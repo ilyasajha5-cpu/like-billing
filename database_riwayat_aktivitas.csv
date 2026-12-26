@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798253564236-839","26/12/2026","09:52:44","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual glass; tema default"
 "LOG-1798253560796-430","26/12/2026","09:52:40","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
 "LOG-1798253556053-842","26/12/2026","09:52:36","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual glass; tema default"
 "LOG-1798253553428-894","26/12/2026","09:52:33","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual default; tema default"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795951007042-40","29/11/2026","18:16:47","RENDI","RENDI","Admin","EDIT","Data Pelanggan","PLG559 - LINA AJUNGUTARAPTP","Mengubah master pelanggan LINA AJUNGUTARAPTP (AJUNGUTARA, Paket Rp 100.000, Petugas: AREP)"
 "LOG-1795950993759-517","29/11/2026","18:16:33","RENDI","RENDI","Admin","EDIT","Daftar PSB & Bonus","LINA AJUNGUTARAPTP","Mengubah data PSB LINA AJUNGUTARAPTP (AJUNGUTARA, Tgl: 29-11-2026, Teknisi: RENDI, TIAR)"
 "LOG-1795950879275-41","29/11/2026","18:14:39","RENDI","RENDI","Admin","HAPUS","Data Pelanggan","PLG013 - BELA-1 AJUNGSELATAN","Menghapus pelanggan BELA-1 AJUNGSELATAN (AJUNGSELATAN)"
-"LOG-1795950820161-940","29/11/2026","18:13:40","RENDI","RENDI","Admin","EDIT","Daftar Pelanggan Off","BELA1","Edit data pelanggan off BELA1 (AJUNGSELATAN - 29-11-2026)"
