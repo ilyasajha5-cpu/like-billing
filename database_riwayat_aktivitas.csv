@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798256552470-321","26/12/2026","10:42:32","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","26-12-2026 (Desember 2026)","Tambah bon Rp 100.000 — TIAR"
 "LOG-1798256531270-125","26/12/2026","10:42:11","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1798253667544-693","26/12/2026","09:54:27","RENDI","RENDI","Admin","SIMPAN","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Menyimpan pengaturan tampilan menu navigasi"
 "LOG-1798253661186-761","26/12/2026","09:54:21","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual gradient; tema default"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796010345381-641","30/11/2026","10:45:45","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796005711176-59","30/11/2026","09:28:31","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796001332147-505","30/11/2026","08:15:32","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
-"LOG-1796001305447-584","30/11/2026","08:15:05","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
