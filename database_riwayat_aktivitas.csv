@@ -1,4 +1,6 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798253397098-735","26/12/2026","09:49:57","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual bento; tema default"
+"LOG-1798253395267-201","26/12/2026","09:49:55","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout spacious; visual bento; tema default"
 "LOG-1798253392255-367","26/12/2026","09:49:52","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout icons; visual bento; tema default"
 "LOG-1798248690584-134","26/12/2026","08:31:30","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","26-12-2026 (Desember 2026)","Tambah pengeluaran Rp 25.000 — Bensin tim"
 "LOG-1798248672951-189","26/12/2026","08:31:12","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","26-12-2026 (Desember 2026)","Tambah pengeluaran Rp 20.000 — Belanja harian"
@@ -997,5 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795864835118-475","28/11/2026","18:20:35","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1795864831594-72","28/11/2026","18:20:31","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 100.000 — AREP BON"
 "LOG-1795864820504-561","28/11/2026","18:20:20","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
-"LOG-1795863739435-373","28/11/2026","18:02:19","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1795863734525-410","28/11/2026","18:02:14","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","28-11-2026 (November 2026)","Tambah pengeluaran Rp 25.000 — Beli manggis adek"
