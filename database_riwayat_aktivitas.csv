@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798253512403-331","26/12/2026","09:51:52","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
 "LOG-1798253510443-683","26/12/2026","09:51:50","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
 "LOG-1798253503620-874","26/12/2026","09:51:43","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
 "LOG-1798253501491-939","26/12/2026","09:51:41","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual bento; tema default"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1795942515692-684","29/11/2026","15:55:15","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PINDAH ROOTER BUK SILVI (29/11/2026)","Tambah agenda teknisi: PINDAH ROOTER BUK SILVI - AJUNG UTARA"
 "LOG-1795942483325-85","29/11/2026","15:54:43","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PSB LINA (29/11/2026)","Tambah agenda teknisi: PSB LINA - AJUNG UTARA PTP"
 "LOG-1795942450717-632","29/11/2026","15:54:10","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","MONITORING PELANGGAN (28/11/2026)","Tambah agenda teknisi: MONITORING PELANGGAN -"
-"LOG-1795942419862-114","29/11/2026","15:53:39","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PERBAIKAN MOS (28/11/2026)","Tambah agenda teknisi: PERBAIKAN MOS - PLALANGAN"
