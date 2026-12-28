@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798449424926-324","28/12/2026","16:17:04","RENDI","RENDI","Admin","TAMBAH","Absensi & Perizinan","TIAR (28/12/2026)","Tambah absensi & perizinan TIAR: TIDAK BISA ABSEN , PADAM"
 "LOG-1798449396876-539","28/12/2026","16:16:36","RENDI","RENDI","Admin","TAMBAH","Absensi & Perizinan","RENDI (28/12/2026)","Tambah absensi & perizinan RENDI: TIDAK BISA ABSEN , PADAM"
 "LOG-1798449350309-371","28/12/2026","16:15:50","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1798447715574-688","28/12/2026","15:48:35","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796053195684-460","30/11/2026","22:39:55","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796053190008-729","30/11/2026","22:39:50","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","30-11-2026 (November 2026)","Tambah pengeluaran Rp 50.000 — Isi token rumah"
 "LOG-1796053168252-216","30/11/2026","22:39:28","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
-"LOG-1796046547261-924","30/11/2026","20:49:07","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
