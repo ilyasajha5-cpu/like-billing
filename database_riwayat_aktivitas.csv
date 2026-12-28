@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798454642597-142","28/12/2026","17:44:02","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","28-12-2026 (Desember 2026)","Tambah pengeluaran Rp 150.000 — Belanja basmalah"
 "LOG-1798454629550-336","28/12/2026","17:43:49","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","28-12-2026 (Desember 2026)","Tambah pengeluaran Rp 25.000 — Bakwan ayah bunda"
 "LOG-1798454617745-36","28/12/2026","17:43:37","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","28-12-2026 (Desember 2026)","Tambah pengeluaran Rp 50.000 — Belanja rasit bunda"
 "LOG-1798454598198-197","28/12/2026","17:43:18","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796105370580-507","01/12/2026","13:09:30","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Tambah pengeluaran Rp 180.000 — Beli pathcored 20 biji"
 "LOG-1796105346846-809","01/12/2026","13:09:06","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Tambah pengeluaran Rp 25.000 — Bensin tim"
 "LOG-1796105336559-0","01/12/2026","13:08:56","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Tambah pengeluaran Rp 500.000 — Sedekah belanja bulanan bunda"
-"LOG-1796105315232-987","01/12/2026","13:08:35","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Tambah pengeluaran Rp 60.000 — Beli nasi pecel tim 7 bungkus"
