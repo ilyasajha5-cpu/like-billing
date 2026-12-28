@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798447686608-955","28/12/2026","15:48:06","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1798447679848-571","28/12/2026","15:47:59","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","28-12-2026 (Desember 2026)","Tambah bon Rp 150.000 — Arep"
 "LOG-1798447649464-951","28/12/2026","15:47:29","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1798439187067-914","28/12/2026","13:26:27","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796044621936-768","30/11/2026","20:17:01","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","30-11-2026 (November 2026)","Tambah pengeluaran Rp 50.000 — Token ac"
 "LOG-1796044610313-767","30/11/2026","20:16:50","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","30-11-2026 (November 2026)","Tambah pengeluaran Rp 15.000 — Beli qobe bunda"
 "LOG-1796044591855-188","30/11/2026","20:16:31","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","30-11-2026 (November 2026)","Tambah pengeluaran Rp 20.000 — Bensin tim"
-"LOG-1796044574501-276","30/11/2026","20:16:14","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
