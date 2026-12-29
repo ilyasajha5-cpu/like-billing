@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798558508366-118","29/12/2026","22:35:08","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Edit pengeluaran Rp 55.000 — beli rokok toppas 3 pak ayah"
 "LOG-1798558492509-611","29/12/2026","22:34:52","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","12-12-2026 (Desember 2026)","Edit pengeluaran Rp 270.000 — rokok 1 press ayah + es krim aira"
 "LOG-1798558474753-627","29/12/2026","22:34:34","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","22-12-2026 (Desember 2026)","Edit pengeluaran Rp 260.000 — rokok toppas 1 pres ayah"
 "LOG-1798558270206-213","29/12/2026","22:31:10","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796128710583-360","01/12/2026","19:38:30","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796124398764-845","01/12/2026","18:26:38","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","PATCHORED (11-2026)","Update stok = 12 (Stok: 12, Order: 0)"
 "LOG-1796124398516-790","01/12/2026","18:26:38","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","PATCHORED (11-2026)","Update stok = 11 (Stok: 11, Order: 0)"
-"LOG-1796124397204-950","01/12/2026","18:26:37","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","PATCHORED (11-2026)","Update stok = 10 (Stok: 10, Order: 0)"
