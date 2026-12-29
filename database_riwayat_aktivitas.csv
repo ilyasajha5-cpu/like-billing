@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798558619065-499","29/12/2026","22:36:59","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Edit pengeluaran Rp 140.000 — Rokok ayah toppas 5 pak"
 "LOG-1798558610561-768","29/12/2026","22:36:50","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Edit pengeluaran Rp 55.000 — rokok ayah toppas 3 pak"
 "LOG-1798558597033-364","29/12/2026","22:36:37","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Edit pengeluaran Rp 260.000 — rokok ayah toppas 1 pres"
 "LOG-1798558579993-24","29/12/2026","22:36:19","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","12-12-2026 (Desember 2026)","Edit pengeluaran Rp 270.000 — rokok ayah 1 press + es krim aira"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796132912671-631","01/12/2026","20:48:32","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG275 - BUK CICIK KARANGPAITON","Ubah status tagihan BUK CICIK KARANGPAITON (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796132910590-497","01/12/2026","20:48:30","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG005 - BUK CICIK STASIUN","Ubah status tagihan BUK CICIK STASIUN (Desember 2026) dari LUNAS menjadi BELUM LUNAS"
 "LOG-1796132905614-861","01/12/2026","20:48:25","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG005 - BUK CICIK STASIUN","Ubah status tagihan BUK CICIK STASIUN (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1796132870471-996","01/12/2026","20:47:50","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG297 - GIO KARANGPAITON","Ubah status tagihan GIO KARANGPAITON (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
