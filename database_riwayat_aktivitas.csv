@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798558270206-213","29/12/2026","22:31:10","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
 "LOG-1798558264693-765","29/12/2026","22:31:04","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1798558253637-265","29/12/2026","22:30:53","ILYAS","ILYAS","Super Admin","TAMBAH","Manajemen User Login","aaii","Menambahkan akun user baru aaii (AAII - Role: Finance)"
 "LOG-1798558181292-171","29/12/2026","22:29:41","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796124397204-950","01/12/2026","18:26:37","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","PATCHORED (11-2026)","Update stok = 10 (Stok: 10, Order: 0)"
 "LOG-1796124394340-268","01/12/2026","18:26:34","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","PATCHORED (11-2026)","Update stok = 11 (Stok: 11, Order: 0)"
 "LOG-1796124393454-849","01/12/2026","18:26:33","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","PATCHORED (11-2026)","Update stok = 12 (Stok: 12, Order: 0)"
-"LOG-1796124363190-790","01/12/2026","18:26:03","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","ROUTER/ ONT (11-2026)","Update order = 10 (Stok: 0, Order: 10)"
