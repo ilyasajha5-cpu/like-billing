@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798558597033-364","29/12/2026","22:36:37","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Edit pengeluaran Rp 260.000 — rokok ayah toppas 1 pres"
 "LOG-1798558579993-24","29/12/2026","22:36:19","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","12-12-2026 (Desember 2026)","Edit pengeluaran Rp 270.000 — rokok ayah 1 press + es krim aira"
 "LOG-1798558566274-921","29/12/2026","22:36:06","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","22-12-2026 (Desember 2026)","Edit pengeluaran Rp 260.000 — rokok ayah toppas 1 pres"
 "LOG-1798558517268-569","29/12/2026","22:35:17","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Edit pengeluaran Rp 140.000 — Rokok toppas 5 pak ayah"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796132905614-861","01/12/2026","20:48:25","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG005 - BUK CICIK STASIUN","Ubah status tagihan BUK CICIK STASIUN (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796132870471-996","01/12/2026","20:47:50","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG297 - GIO KARANGPAITON","Ubah status tagihan GIO KARANGPAITON (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796132857575-860","01/12/2026","20:47:37","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG409 - DELLA STASIUN","Ubah status tagihan DELLA STASIUN (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1796128729243-485","01/12/2026","19:38:49","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Tambah bon Rp 400.000 — Ervan bon"
