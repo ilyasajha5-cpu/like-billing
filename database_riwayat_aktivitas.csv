@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798558172245-236","29/12/2026","22:29:32","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1798558166725-326","29/12/2026","22:29:26","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","29-12-2026 (Desember 2026)","Tambah pengeluaran Rp 100.000 — Beli baju telek ke mas febtu + alfamart camilan aira"
 "LOG-1798558124185-547","29/12/2026","22:28:44","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1798551545314-187","29/12/2026","20:39:05","RENDI","RENDI","Admin","TAMBAH","Absensi & Perizinan","TIAR (29/12/2026)","Tambah absensi & perizinan TIAR: TIDAK BISA ABSEN , PADAM"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796124329956-923","01/12/2026","18:25:29","RENDI","RENDI","Admin","TAMBAH","Data Laporan Gangguan","JALUR KARANG PAITON (01/12/2026)","Tambah gangguan pelanggan JALUR KARANG PAITON: REDAMAN NAIK"
 "LOG-1796124305620-698","01/12/2026","18:25:05","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PSB JIHAN (01/12/2026)","Tambah agenda teknisi: PSB JIHAN - KARANG PAITON"
 "LOG-1796124277429-107","01/12/2026","18:24:37","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PSB BUK.SANUSI (01/12/2026)","Tambah agenda teknisi: PSB BUK.SANUSI - AJUNG UTARA PTP"
-"LOG-1796124244330-869","01/12/2026","18:24:04","RENDI","RENDI","Admin","TAMBAH","Agenda Teknisi","PSB IVA (01/12/2026)","Tambah agenda teknisi: PSB IVA - PLALANGAN"
