@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798626022653-585","30/12/2026","17:20:22","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","30-12-2026 (Desember 2026)","Tambah pengeluaran Rp 20.000 — Belanja harian"
 "LOG-1798626010141-882","30/12/2026","17:20:10","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
 "LOG-1798558925625-779","29/12/2026","22:42:05","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) keluar / logout dari aplikasi"
 "LOG-1798558619065-499","29/12/2026","22:36:59","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Edit pengeluaran Rp 140.000 — Rokok ayah toppas 5 pak"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796133097350-141","01/12/2026","20:51:37","RENDI","RENDI","Admin","EDIT","Daftar PSB & Bonus","IVA PLALANGANTIMUR","Mengubah data PSB IVA PLALANGANTIMUR (PLALANGAN, Tgl: 01-12-2026, Teknisi: RENDI, AREP, FERDI, TIAR)"
 "LOG-1796133008645-427","01/12/2026","20:50:08","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG559 - JIHAN KARANGPAITON","Ubah status tagihan JIHAN KARANGPAITON (Desember 2026) dari BARU menjadi LUNAS"
 "LOG-1796132922142-341","01/12/2026","20:48:42","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG525 - YUNITA SUMBERMALANG","Ubah status tagihan YUNITA SUMBERMALANG (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1796132912671-631","01/12/2026","20:48:32","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG275 - BUK CICIK KARANGPAITON","Ubah status tagihan BUK CICIK KARANGPAITON (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
