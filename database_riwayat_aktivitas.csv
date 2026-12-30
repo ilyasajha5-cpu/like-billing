@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798626069518-978","30/12/2026","17:21:09","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","30-12-2026 (Desember 2026)","Tambah pengeluaran Rp 50.000 — Mie jebew untuk tim efel"
 "LOG-1798626043057-847","30/12/2026","17:20:43","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","30-12-2026 (Desember 2026)","Tambah pengeluaran Rp 20.000 — Beli geprek 3 bungkus"
 "LOG-1798626022653-585","30/12/2026","17:20:22","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","30-12-2026 (Desember 2026)","Tambah pengeluaran Rp 20.000 — Belanja harian"
 "LOG-1798626010141-882","30/12/2026","17:20:10","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796133191764-750","01/12/2026","20:53:11","RENDI","RENDI","Admin","EDIT","Bonus Referal Pelanggan","PAK MILA SUMBERANGET","Menerapkan diskon bonus referal Rp 25.000 ke tagihan PAK MILA SUMBERANGET periode Desember 2026"
 "LOG-1796133139755-388","01/12/2026","20:52:19","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG374 - PAK ANGGA PLALANGAN","Edit tagihan PAK ANGGA PLALANGAN (Desember 2026 - Rp 75.000 - BELUM LUNAS)"
 "LOG-1796133097350-141","01/12/2026","20:51:37","RENDI","RENDI","Admin","EDIT","Daftar PSB & Bonus","IVA PLALANGANTIMUR","Mengubah data PSB IVA PLALANGANTIMUR (PLALANGAN, Tgl: 01-12-2026, Teknisi: RENDI, AREP, FERDI, TIAR)"
-"LOG-1796133008645-427","01/12/2026","20:50:08","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG559 - JIHAN KARANGPAITON","Ubah status tagihan JIHAN KARANGPAITON (Desember 2026) dari BARU menjadi LUNAS"
