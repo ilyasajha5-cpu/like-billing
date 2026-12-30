@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798636360291-122","30/12/2026","20:12:40","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) keluar / logout dari aplikasi"
 "LOG-1798636326572-577","30/12/2026","20:12:06","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","30-12-2026 (Desember 2026)","Tambah pengeluaran Rp 210.000 — Beli ayam, beras, extrajoss, susu acara bakar bakar"
 "LOG-1798636290184-970","30/12/2026","20:11:30","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
 "LOG-1798630467881-382","30/12/2026","18:34:27","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796140272195-97","01/12/2026","22:51:12","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","01-12-2026 (Desember 2026)","Tambah pengeluaran Rp 250.000 — bayar jasa orang pintar temannya bapak"
 "LOG-1796140247523-712","01/12/2026","22:50:47","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
 "LOG-1796134138059-433","01/12/2026","21:08:58","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
-"LOG-1796133920262-262","01/12/2026","21:05:20","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG012 - ASARI SELATAN","Ubah status tagihan ASARI SELATAN (Desember 2026) dari BELUM LUNAS menjadi ISOLIR"
