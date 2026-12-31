@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798704072315-716","31/12/2026","15:01:12","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) keluar / logout dari aplikasi"
 "LOG-1798704066688-294","31/12/2026","15:01:06","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","31-12-2026 (Desember 2026)","Tambah pengeluaran Rp 50.000 — Beli ikan gurami"
 "LOG-1798704056087-749","31/12/2026","15:00:56","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","31-12-2026 (Desember 2026)","Tambah pengeluaran Rp 110.000 — Cod lemari tempat lauk"
 "LOG-1798703993034-303","31/12/2026","14:59:53","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796140486579-305","01/12/2026","22:54:46","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG011 - QOYYIM SUMBERANGET","Edit tagihan QOYYIM SUMBERANGET (Desember 2026 - Rp 150.000 - BELUM LUNAS)"
 "LOG-1796140394544-398","01/12/2026","22:53:14","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG558 - AYU SUMBERANGET","Ubah status tagihan AYU SUMBERANGET (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796140304419-902","01/12/2026","22:51:44","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
-"LOG-1796140291855-833","01/12/2026","22:51:31","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
