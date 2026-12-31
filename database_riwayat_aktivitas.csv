@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798680946541-122","31/12/2026","08:35:46","RENDI","RENDI","Admin","EDIT","Bonus Referal Pelanggan","JIHAN KARANGPAITON","Menerapkan diskon bonus referal Rp 25.000 ke tagihan JIHAN KARANGPAITON periode Januari 2027"
 "LOG-1798680835319-885","31/12/2026","08:33:55","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG203 - PAK JAMAL AJUNGTIMUR","Ubah status tagihan PAK JAMAL AJUNGTIMUR (Januari 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798680784120-23","31/12/2026","08:33:04","RENDI","RENDI","Admin","EDIT","Daftar PSB & Bonus","BUK UL IMBRON PLALANGAN","Mengubah data PSB BUK UL IMBRON PLALANGAN (AJUNG, Tgl: 04-12-2026, Teknisi: -)"
 "LOG-1798680632544-994","31/12/2026","08:30:32","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG561 - ANISA AJUNGUTARA","Ubah status tagihan ANISA AJUNGUTARA (Januari 2026) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796177349570-61","02/12/2026","09:09:09","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","02-12-2026 (Desember 2026)","Tambah pengeluaran Rp 10.000 — saku aira"
 "LOG-1796177340549-284","02/12/2026","09:09:00","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","02-12-2026 (Desember 2026)","Tambah pengeluaran Rp 70.000 — beli paket data + paket telp nomor ayah"
 "LOG-1796177319114-79","02/12/2026","09:08:39","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
-"LOG-1796140538845-460","01/12/2026","22:55:38","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
