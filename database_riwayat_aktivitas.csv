@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798770192252-249","01/01/2027","09:23:12","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","ISOLASI KABEL HITAM (01-2027)","Update order = 4 (Stok: 1, Order: 4)"
 "LOG-1798770185540-496","01/01/2027","09:23:05","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","PROTECTION SLEVE BESAR (01-2027)","Update order = 5 (Stok: 0, Order: 5)"
 "LOG-1798770160797-591","01/01/2027","09:22:40","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","SPLITERBOX 1:4 (01-2027)","Update order = 3 (Stok: 0, Order: 3)"
 "LOG-1798770157644-48","01/01/2027","09:22:37","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","SPLITERBOX 1:4 TANPA BOX (01-2027)","Update order = 2 (Stok: 0, Order: 2)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796268085293-607","03/12/2026","10:21:25","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796268052831-868","03/12/2026","10:20:52","RENDI","RENDI","Admin","EDIT","Catatan Janji Bayar","Massal (23 Pelanggan)","Menerapkan 23 catatan janji bayar ke Tagihan Pelanggan (Desember 2026)"
 "LOG-1796268046182-717","03/12/2026","10:20:46","RENDI","RENDI","Admin","TAMBAH","Catatan Janji Bayar","November 2026 → Desember 2026","Menyalin 23 catatan janji bayar dari November 2026 ke Desember 2026"
-"LOG-1796268040737-450","03/12/2026","10:20:40","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
