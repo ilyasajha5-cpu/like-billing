@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798807549911-342","01/01/2027","19:45:49","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) keluar / logout dari aplikasi"
 "LOG-1798807545379-139","01/01/2027","19:45:45","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","01-01-2027 (Januari 2027)","Tambah pengeluaran Rp 10.000 — Beli sempol aira"
 "LOG-1798807526261-923","01/01/2027","19:45:26","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
 "LOG-1798800071009-234","01/01/2027","17:41:11","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) keluar / logout dari aplikasi"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796299885655-923","03/12/2026","19:11:25","ILYAS","ILYAS","Finance","TAMBAH","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Tambah bon Rp 50.000 — Ferdi bon"
 "LOG-1796299871882-369","03/12/2026","19:11:11","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Finance"
 "LOG-1796291154805-136","03/12/2026","16:45:54","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
-"LOG-1796290389983-333","03/12/2026","16:33:09","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
