@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798772918099-25","01/01/2027","10:08:38","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1798771921589-306","01/01/2027","09:52:01","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1798771887578-588","01/01/2027","09:51:27","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG424 - PAK NARKO STASIUN","Ubah status tagihan PAK NARKO STASIUN (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798771044853-42","01/01/2027","09:37:24","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG016 - PROYEK K.U","Ubah status tagihan PROYEK K.U (Januari 2027) dari BELUM LUNAS menjadi OFF"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796273708500-345","03/12/2026","11:55:08","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796273674668-801","03/12/2026","11:54:34","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796273650422-123","03/12/2026","11:54:10","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
-"LOG-1796273075217-276","03/12/2026","11:44:35","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG033 - LEK WAHYU AJUNG","Ubah status tagihan LEK WAHYU AJUNG (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
