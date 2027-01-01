@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798770134420-339","01/01/2027","09:22:14","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","ROUTER/ ONT (01-2027)","Update order = 15 (Stok: 0, Order: 15)"
 "LOG-1798770130837-16","01/01/2027","09:22:10","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","PATCHORED (01-2027)","Update order = 30 (Stok: 0, Order: 30)"
 "LOG-1798770119773-201","01/01/2027","09:21:59","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","PAKU KLEM TEMBOK (01-2027)","Update stok = 3 (Stok: 3, Order: 0)"
 "LOG-1798770101828-816","01/01/2027","09:21:41","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","ISOLASI KABEL HITAM (01-2027)","Update stok = 1 (Stok: 1, Order: 0)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796225472178-289","02/12/2026","22:31:12","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG313 - IRWAN K.U","Ubah status tagihan IRWAN K.U (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796225465186-31","02/12/2026","22:31:05","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG338 - PUTRI KARANGPAITON","Ubah status tagihan PUTRI KARANGPAITON (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796225458218-470","02/12/2026","22:30:58","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG206 - ROSI AJUNG AJUNGTIMUR","Ubah status tagihan ROSI AJUNG AJUNGTIMUR (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
-"LOG-1796225452122-421","02/12/2026","22:30:52","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG010 - AFIK SUMBERANGET","Ubah status tagihan AFIK SUMBERANGET (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
