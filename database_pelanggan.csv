@@ -1146,7 +1146,7 @@ ID_Pelanggan,NAMA,ALAMAT,NO.HP,PAKET,DISKON,DISKON_REFERAL,TELAT,TOTAL,STATUS,US
 "PLG009","BUK ADI SUMBERANGET","SUMBERANGET","085706794420","100000","0","0","0","100000","BELUM LUNAS","305@bukadisumberanget","Tagihan Januari 2027 | Bayar tgl 25 tiap Bulan","rendi","01-2027"
 "PLG010","AFIK SUMBERANGET","SUMBERANGET","085189374709","100000","0","0","0","100000","BELUM LUNAS","285@afiksumberanget","Tagihan Januari 2027","rendi","01-2027"
 "PLG011","QOYYIM SUMBERANGET","SUMBERANGET","085607339929","75000","0","0","0","75000","BELUM LUNAS","085@qoyyimsumberanget","Tagihan Januari 2027","ferdi","01-2027"
-"PLG012","ASARI SELATAN","AJUNGSELATAN","","100000","0","0","0","100000","BELUM LUNAS","188@asariajungselatan","Tagihan Januari 2027","arep","01-2027"
+"PLG012","ASARI SELATAN","AJUNGSELATAN","","100000","0","0","0","100000","OFF","188@asariajungselatan","Tagihan Januari 2027","arep","01-2027"
 "PLG014","BUK DIMAS AJUNGSELATAN","AJUNGSELATAN","0895395320099","100000","0","0","0","100000","BELUM LUNAS","320@bukdimasselatan","Tagihan Januari 2027 | Bayar tgl 20 tiap Bulan","arep","01-2027"
 "PLG015","SAHRUL DAWUHAN","DAWUHAN","085608403691","100000","0","0","0","100000","BELUM LUNAS","516@sahruldawuhan","Tagihan Januari 2027","ferdi","01-2027"
 "PLG016","PROYEK K.U","KARANGPAITON","082331227352","100000","0","0","0","100000","BELUM LUNAS","438@proyekkarangpaitonutara","Tagihan Januari 2027","ferdi","01-2027"
