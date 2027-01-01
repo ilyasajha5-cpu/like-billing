@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798797960775-108","01/01/2027","17:06:00","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
 "LOG-1798784891700-373","01/01/2027","13:28:11","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1798781902165-556","01/01/2027","12:38:22","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1798781708185-307","01/01/2027","12:35:08","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG179 - SONI AJUNGTENGAH","Ubah status tagihan SONI AJUNGTENGAH (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796280994071-700","03/12/2026","13:56:34","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG124 - AMEL-2 AJUNGTENGAH","Ubah status tagihan AMEL-2 AJUNGTENGAH (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796280983640-574","03/12/2026","13:56:23","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG488 - BASRI SUMBERKETEMPA","Ubah status tagihan BASRI SUMBERKETEMPA (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796280944178-799","03/12/2026","13:55:44","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
-"LOG-1796274463550-786","03/12/2026","12:07:43","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
