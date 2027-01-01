@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798807949648-320","01/01/2027","19:52:29","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG398 - BRAMA STASIUN","Ubah status tagihan BRAMA STASIUN (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798807940800-257","01/01/2027","19:52:20","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG559 - MAUFIROH KARANGPAITON UTARA","Ubah status tagihan MAUFIROH KARANGPAITON UTARA (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798807934368-156","01/01/2027","19:52:14","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG073 - AYU AJUNGSELATAN","Ubah status tagihan AYU AJUNGSELATAN (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798807924137-407","01/01/2027","19:52:04","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG152 - MULYADI AJUNGTENGAH","Ubah status tagihan MULYADI AJUNGTENGAH (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796316184134-522","03/12/2026","23:43:04","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Tambah pengeluaran Rp 30.000 — bensin tim (tagihan)"
 "LOG-1796315920897-987","03/12/2026","23:38:40","ILYAS","ILYAS","Super Admin","SIMPAN","Gaji Tim","Periode 12-2026","Menyimpan & memperbarui perhitungan Gaji Tim periode 12-2026"
 "LOG-1796315845359-367","03/12/2026","23:37:25","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Tambah pengeluaran Rp 100.000 — sedekah ke bunda hasil jual program 1jt"
-"LOG-1796315819456-650","03/12/2026","23:36:59","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Tambah pengeluaran Rp 90.000 — beli2 di alfamart adek, ayah, bunda"
