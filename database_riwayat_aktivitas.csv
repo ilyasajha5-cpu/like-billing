@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798800022926-655","01/01/2027","17:40:22","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
 "LOG-1798798046758-777","01/01/2027","17:07:26","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) keluar / logout dari aplikasi"
 "LOG-1798798012516-373","01/01/2027","17:06:52","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","01-01-2027 (Januari 2027)","Tambah pengeluaran Rp 240.000 — Cod modem f477 2 unit"
 "LOG-1798797984612-607","01/01/2027","17:06:24","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","01-01-2027 (Januari 2027)","Tambah pengeluaran Rp 200.000 — Cod printer kasir"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796281830032-909","03/12/2026","14:10:30","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1796281804853-152","03/12/2026","14:10:04","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796281507074-519","03/12/2026","14:05:07","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
-"LOG-1796281001751-665","03/12/2026","13:56:41","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG157 - PAK DEBI AJUNGTENGAH","Ubah status tagihan PAK DEBI AJUNGTENGAH (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
