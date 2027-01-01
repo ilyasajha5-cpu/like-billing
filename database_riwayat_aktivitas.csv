@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798770101828-816","01/01/2027","09:21:41","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","ISOLASI KABEL HITAM (01-2027)","Update stok = 1 (Stok: 1, Order: 0)"
 "LOG-1798770089132-57","01/01/2027","09:21:29","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","BOX ODP 16CORE KOSONGAN (01-2027)","Update stok = 1 (Stok: 1, Order: 0)"
 "LOG-1798770085357-24","01/01/2027","09:21:25","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","BOX ODP 8CORE KOSONGAN (01-2027)","Update stok = 1 (Stok: 1, Order: 0)"
 "LOG-1798770056070-260","01/01/2027","09:20:56","ILYAS","ILYAS","Super Admin","EDIT","Order Alat Jaringan","RATIO 20:80 (01-2027)","Update stok = 1 (Stok: 1, Order: 0)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796225452122-421","02/12/2026","22:30:52","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG010 - AFIK SUMBERANGET","Ubah status tagihan AFIK SUMBERANGET (Desember 2026) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1796225427248-720","02/12/2026","22:30:27","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","02-12-2026 (Desember 2026)","Tambah pengeluaran Rp 10.000 — adek beli-beli"
 "LOG-1796225411645-694","02/12/2026","22:30:11","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
-"LOG-1796204342819-3","02/12/2026","16:39:02","ILYAS","ILYAS","Finance","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
