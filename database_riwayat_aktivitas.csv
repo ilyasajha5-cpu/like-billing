@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798854265050-604","02/01/2027","08:44:25","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1798854229706-992","02/01/2027","08:43:49","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
 "LOG-1798854212263-814","02/01/2027","08:43:32","RENDI","RENDI","Admin","TAMBAH","Tagihan Pelanggan","PLG375 - PAK DANIL PLALANGANTIMUR","Tambah tagihan PAK DANIL PLALANGANTIMUR (Maret 2027 - Rp 100.000 - LUNAS)"
 "LOG-1798854193208-867","02/01/2027","08:43:13","RENDI","RENDI","Admin","TAMBAH","Tagihan Pelanggan","PLG375 - PAK DANIL PLALANGANTIMUR","Tambah tagihan PAK DANIL PLALANGANTIMUR (Februari 2027 - Rp 100.000 - LUNAS)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796347181878-347","04/12/2026","08:19:41","ILYAS","ILYAS","Super Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
 "LOG-1796347174109-938","04/12/2026","08:19:34","ILYAS","ILYAS","Super Admin","UPDATE","Tagihan Pelanggan","Terima Data Tagihan","0 data baru dan 82 data diperbarui dari modul Terima Data Tagihan."
 "LOG-1796346870102-160","04/12/2026","08:14:30","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) masuk sebagai Super Admin"
-"LOG-1796346861918-209","04/12/2026","08:14:21","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
