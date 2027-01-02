@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798867089300-440","02/01/2027","12:18:09","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG525 - YUNITA SUMBERMALANG","Ubah status tagihan YUNITA SUMBERMALANG (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798867081028-871","02/01/2027","12:18:01","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG109 - RINA MARDIANA AJUNGSELATAN","Ubah status tagihan RINA MARDIANA AJUNGSELATAN (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798867027740-865","02/01/2027","12:17:07","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual glass; tema default"
 "LOG-1798867025132-88","02/01/2027","12:17:05","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual neumorphism; tema default"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796360692864-126","04/12/2026","12:04:52","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","PATCHORED (11-2026)","Update order = 9 (Stok: 12, Order: 9)"
 "LOG-1796360269674-401","04/12/2026","11:57:49","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796358619592-785","04/12/2026","11:30:19","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) keluar / logout dari aplikasi"
-"LOG-1796358002277-56","04/12/2026","11:20:02","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG561 - ANISA AJUNGUTARA","Ubah status tagihan ANISA AJUNGUTARA (Desember 2026) dari BARU menjadi LUNAS"
