@@ -1,4 +1,6 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798866936417-773","02/01/2027","12:15:36","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout classic; visual gradient; tema default"
+"LOG-1798866934980-655","02/01/2027","12:15:34","RENDI","RENDI","Admin","EDIT","Setting Aplikasi & User","Kustomisasi Menu Navigasi","Layout compact; visual gradient; tema default"
 "LOG-1798866891428-48","02/01/2027","12:14:51","RENDI","RENDI","Admin","HAPUS","Data Pelanggan","PLG016 - PROYEK K.U","Menghapus pelanggan PROYEK K.U (KARANGPAITON)"
 "LOG-1798866865220-432","02/01/2027","12:14:25","RENDI","RENDI","Admin","HAPUS","Data Pelanggan","PLG112 - SPPG CAHAYA AJUNGSELATAN","Menghapus pelanggan SPPG CAHAYA AJUNGSELATAN (AJUNGSELATAN)"
 "LOG-1798866858724-868","02/01/2027","12:14:18","RENDI","RENDI","Admin","HAPUS","Data Pelanggan","PLG012 - ASARI SELATAN","Menghapus pelanggan ASARI SELATAN (AJUNGSELATAN)"
@@ -997,5 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796351564229-932","04/12/2026","09:32:44","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG276 - BUK FAQIH K.U","Ubah status tagihan BUK FAQIH K.U (Desember 2026) dari ISOLIR menjadi BELUM LUNAS"
 "LOG-1796351427471-812","04/12/2026","09:30:27","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
 "LOG-1796351423508-648","04/12/2026","09:30:23","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
-"LOG-1796351420217-577","04/12/2026","09:30:20","ILYAS","ILYAS","Super Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
-"LOG-1796351316171-422","04/12/2026","09:28:36","ILYAS","ILYAS","Super Admin","EDIT","Data Pelanggan","PLG551 - RISAL KARANGPAITON","Mengubah master pelanggan RISAL KARANGPAITON (KARANGPAITON, Paket Rp 50.000, Petugas: FERDI)"
