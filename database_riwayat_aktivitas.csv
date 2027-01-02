@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798861852252-887","02/01/2027","10:50:52","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","01-01-2027 (Januari 2027)","Edit pengeluaran Rp 200.000 — Cod printer kasir (bunda)"
 "LOG-1798861819695-514","02/01/2027","10:50:19","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","02-01-2027 (Januari 2027)","Tambah pengeluaran Rp 25.000 — Bensin tim"
 "LOG-1798861808216-559","02/01/2027","10:50:08","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","02-01-2027 (Januari 2027)","Tambah pengeluaran Rp 50.000 — Bensin pcx"
 "LOG-1798861775668-807","02/01/2027","10:49:35","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796348285780-777","04/12/2026","08:38:05","ILYAS","ILYAS","Super Admin","HAPUS","Data Pelanggan","PLG327 - PAK HOLIS K.U","Menghapus pelanggan PAK HOLIS K.U (KARANGPAITON)"
 "LOG-1796348275749-619","04/12/2026","08:37:55","ILYAS","ILYAS","Super Admin","EDIT","Tagihan Pelanggan","PLG327 - PAK HOLIS K.U","Ubah status tagihan PAK HOLIS K.U (Desember 2026) dari BELUM LUNAS menjadi OFF"
 "LOG-1796347373935-97","04/12/2026","08:22:53","ILYAS","ILYAS","Super Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
-"LOG-1796347225663-416","04/12/2026","08:20:25","ILYAS","ILYAS","Super Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
