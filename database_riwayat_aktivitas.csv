@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798888946805-157","02/01/2027","18:22:26","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","31-12-2026 (Desember 2026)","Tambah bon Rp 100.000 — Arep bon tgl 2-1-2027"
 "LOG-1798888914600-817","02/01/2027","18:21:54","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
 "LOG-1798888811270-507","02/01/2027","18:20:11","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG175 - ROPEK AJUNGTENGAH","Ubah status tagihan ROPEK AJUNGTENGAH (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798888803927-479","02/01/2027","18:20:03","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG466 - IWANG SUMBERANGET","Ubah status tagihan IWANG SUMBERANGET (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796360786656-399","04/12/2026","12:06:26","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","SPLITERBOX 1:4 (11-2026)","Update order = 1 (Stok: 4, Order: 1)"
 "LOG-1796360785103-131","04/12/2026","12:06:25","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","SPLITERBOX 1:4 (11-2026)","Update stok = 4 (Stok: 4, Order: 0)"
 "LOG-1796360784439-75","04/12/2026","12:06:24","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","SPLITERBOX 1:4 (11-2026)","Update stok = 3 (Stok: 3, Order: 0)"
-"LOG-1796360784208-457","04/12/2026","12:06:24","RENDI","RENDI","Admin","EDIT","Order Alat Jaringan","SPLITERBOX 1:4 (11-2026)","Update stok = 2 (Stok: 2, Order: 0)"
