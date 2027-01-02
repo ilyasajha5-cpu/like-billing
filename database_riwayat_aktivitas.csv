@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798862001302-949","02/01/2027","10:53:21","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) keluar / logout dari aplikasi"
 "LOG-1798861989031-413","02/01/2027","10:53:09","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","02-01-2027 (Januari 2027)","Tambah pengeluaran Rp 500.000 — Modem, patchored, split 1:4 .jaringan."
 "LOG-1798861934178-120","02/01/2027","10:52:14","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","01-01-2027 (Januari 2027)","Edit pengeluaran Rp 60.000 — Pulsa data hp .ayah."
 "LOG-1798861927429-3","02/01/2027","10:52:07","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","01-01-2027 (Januari 2027)","Edit pengeluaran Rp 200.000 — Cod printer kasir .bunda."
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796350739378-778","04/12/2026","09:18:59","ILYAS","ILYAS","Super Admin","LOGIN","Autentikasi Sistem","ILYAS","User ILYAS (@ILYAS) keluar / logout dari aplikasi"
 "LOG-1796350610645-933","04/12/2026","09:16:50","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","04-12-2026 (Desember 2026)","Tambah pengeluaran Rp 200.000 — sedekah ke orang tua + pekerja untuk yang bantu perbaiki rumah orang tua di situbondo"
 "LOG-1796349749937-97","04/12/2026","09:02:29","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","04-12-2026 (Desember 2026)","Tambah pengeluaran Rp 50.000 — beli bensin tim + rokok tim"
-"LOG-1796349713393-971","04/12/2026","09:01:53","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","03-12-2026 (Desember 2026)","Tambah pengeluaran Rp 260.000 — beli rokok toppas ayah 1 pres"
