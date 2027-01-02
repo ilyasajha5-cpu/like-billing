@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798861808216-559","02/01/2027","10:50:08","aaii","AAII","Finance","TAMBAH","Catatan Pengeluaran","02-01-2027 (Januari 2027)","Tambah pengeluaran Rp 50.000 — Bensin pcx"
 "LOG-1798861775668-807","02/01/2027","10:49:35","aaii","AAII","Finance","LOGIN","Autentikasi Sistem","aaii","User AAII (@aaii) masuk sebagai Finance"
 "LOG-1798854280218-945","02/01/2027","08:44:40","RENDI","RENDI","Admin","EDIT","Tagihan Pelanggan","PLG465 - ILHAM SUMBERANGET","Ubah status tagihan ILHAM SUMBERANGET (Januari 2027) dari BELUM LUNAS menjadi LUNAS"
 "LOG-1798854265050-604","02/01/2027","08:44:25","RENDI","RENDI","Admin","LOGIN","Autentikasi Sistem","RENDI","User RENDI (@RENDI) masuk sebagai Admin"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796347373935-97","04/12/2026","08:22:53","ILYAS","ILYAS","Super Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
 "LOG-1796347225663-416","04/12/2026","08:20:25","ILYAS","ILYAS","Super Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
 "LOG-1796347213256-493","04/12/2026","08:20:13","ILYAS","ILYAS","Super Admin","UPDATE","Tagihan Pelanggan","Terima Data Tagihan","0 data baru dan 174 data diperbarui dari modul Terima Data Tagihan."
-"LOG-1796347181878-347","04/12/2026","08:19:41","ILYAS","ILYAS","Super Admin","HAPUS","Terima Data Tagihan","Semua Data","Mengosongkan seluruh data penerimaan tagihan."
