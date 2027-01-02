@@ -1,4 +1,5 @@
 ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AKTIVITAS
+"LOG-1798861895298-919","02/01/2027","10:51:35","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","02-01-2027 (Januari 2027)","Edit pengeluaran Rp 30.000 — Belanja harian"
 "LOG-1798861888000-8","02/01/2027","10:51:28","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","01-01-2027 (Januari 2027)","Edit pengeluaran Rp 10.000 — Beli sempol .aira."
 "LOG-1798861878013-988","02/01/2027","10:51:18","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","01-01-2027 (Januari 2027)","Edit pengeluaran Rp 60.000 — Pulsa data hp (ayah)"
 "LOG-1798861868376-400","02/01/2027","10:51:08","aaii","AAII","Finance","EDIT","Catatan Pengeluaran","01-01-2027 (Januari 2027)","Edit pengeluaran Rp 240.000 — Cod modem f477 2 unit (jaringan)"
@@ -998,4 +999,3 @@ ID_LOG,TANGGAL,WAKTU,USERNAME,NAMA_USER,ROLE,TINDAKAN,MENU,TARGET_DATA,DETAIL_AK
 "LOG-1796349659460-416","04/12/2026","09:00:59","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","04-12-2026 (Desember 2026)","Tambah pengeluaran Rp 2.000.000 — sedekah belanja bunda"
 "LOG-1796349641881-330","04/12/2026","09:00:41","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","04-12-2026 (Desember 2026)","Tambah pengeluaran Rp 250.000 — sedekah ke bapak kalisat"
 "LOG-1796349631694-684","04/12/2026","09:00:31","ILYAS","ILYAS","Super Admin","TAMBAH","Catatan Pengeluaran","04-12-2026 (Desember 2026)","Tambah pengeluaran Rp 500.000 — sedekah ke ibu kalisat"
-"LOG-1796348387076-87","04/12/2026","08:39:47","ILYAS","ILYAS","Super Admin","TAMBAH","Daftar Pelanggan Off","PAK HOLIS K.U","Input pelanggan off PAK HOLIS K.U (KARANGPAITON - Alasan: tidak ada yang pakai alasan merantau ke kalimantan)"
